@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2020.11**.*
+*This reference was built for **Armory 2020.12**.*
 
 ---
 ## Node Categories
@@ -46,7 +46,7 @@ Logic nodes are used to control execution flow using branching, loops, gates etc
 
 ### Alternate Output
 
-Activates the outputs "0" and "1" alternating every time it is active.
+Activates the outputs `0` and `1` alternating every time it is active.
 
 
 ![Alternate Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNAlternateNode.jpg)
@@ -139,7 +139,7 @@ Passes through its activation only if the plugged-in value is not `null`.
 
 **See also:**
 
-- *[`Is None`](#is-none)*
+- *[`Is Null`](#is-null)*
 
 
 ![Is Not Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsNotNoneNode.jpg)
@@ -152,7 +152,7 @@ Passes through its activation only if the plugged-in value is `null` (no value).
 
 **See also:**
 
-- *[`Is Not None`](#is-not-none)*
+- *[`Is Not Null`](#is-not-null)*
 
 
 ![Is Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsNoneNode.jpg)
@@ -234,14 +234,23 @@ A `null` value that can be used in comparisons and conditions.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/NoneNode.hx)
 
-### Sequence
+### Output Sequence
 
 Activates the outputs one by one sequentially and repeatedly.
 
 
-![Sequence node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNSequenceNode.jpg)
+![Output Sequence node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNSequenceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SequenceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SequenceNode.hx)
+
+### Output to Boolean
+
+Converts a signal to a boolean value. If the input signal is active, the boolean is `true`; if not, the boolean is `false`.
+
+
+![Output to Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNToBoolNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ToBoolNode.hx)
 
 ### Switch Output
 
@@ -256,16 +265,16 @@ Activates the outputs depending of the value. If the "value" is equal to "case 1
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_switch_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SwitchNode.hx)
 
-### To Boolean
+### Value Changed
 
-Converts a signal to a boolean value. If the input signal is active, the boolean is `true`; if not, the boolean is `false`.
+Sends a signal to `Changed` output whether the connected value is changed and a signal to `Unchanged` if the connected value returns to initial. Does not works with `null` value.
 
 
-![To Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNToBoolNode.jpg)
+![Value Changed node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNValueChangedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ToBoolNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_value_changed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ValueChangedNode.hx)
 
-### While
+### While True
 
 Loops while the condition is `true`.
 
@@ -275,7 +284,7 @@ Loops while the condition is `true`.
 - *[`Loop Break`](#loop-break)*
 
 
-![While node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNWhileNode.jpg)
+![While True node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNWhileNode.jpg)
 
 **Inputs:**
 
@@ -286,7 +295,7 @@ Loops while the condition is `true`.
 - `Loop`: Activated on every iteration step
 - `Done`: Activated when the loop is done executing
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_while.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WhileNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_while_true.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WhileNode.hx)
 
 ## Event
 
@@ -305,7 +314,7 @@ Activates the output when the given event is received.
 
 **See also:**
 
-- *[`Send Event To Object`](#send-event-to-object)*
+- *[`Send Event to Object`](#send-event-to-object)*
 - *[`Send Event`](#send-event)*
 
 
@@ -351,9 +360,9 @@ Activates the output on every frame.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_update.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnUpdateNode.hx)
 
-### Send Event To Object
+### Send Event to Object
 
-Sends the given event to the given object.
+Sends a event to the given object.
 
 **See also:**
 
@@ -361,7 +370,7 @@ Sends the given event to the given object.
 - *[`On Event`](#on-event)*
 
 
-![Send Event To Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNSendEventNode.jpg)
+![Send Event to Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNSendEventNode.jpg)
 
 **Inputs:**
 
@@ -376,7 +385,7 @@ Sends the given event to all objects in the scene.
 
 **See also:**
 
-- *[`Send Event To Object`](#send-event-to-object)*
+- *[`Send Event to Object`](#send-event-to-object)*
 - *[`On Event`](#on-event)*
 
 
@@ -392,7 +401,7 @@ Sends the given event to all objects in the scene.
 
 ### Gamepad
 
-Activates the output when there is a gamepad event.
+Activates the output on the given gamepad event.
 
 **See also:**
 
@@ -470,7 +479,7 @@ Deprecated. It is recommended to use the 'Get Cursor State' node instead.
 
 ### Get Mouse Movement
 
-Returns the movement coordinates of the mouse.
+Get the movement coordinates of the mouse and the mouse wheel delta. The multiplied output variants default to -1 to invert the values.
 
 
 ![Get Mouse Movement node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseMovementNode.jpg)
@@ -508,7 +517,7 @@ Returns the movement values of the current touch event.
 
 ### Keyboard
 
-Activates the output when the given keyboard action is done.
+Activates the output on the given keyboard button event.
 
 
 ![Keyboard node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedKeyboardNode.jpg)
@@ -517,7 +526,7 @@ Activates the output when the given keyboard action is done.
 
 ### Mouse
 
-Activates the output when the given mouse action is done.
+Activates the output on the given mouse event.
 
 
 ![Mouse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedMouseNode.jpg)
@@ -581,7 +590,7 @@ Deprecated. Is recommended to use the 'Surface' node instead.
 
 ### On Swipe
 
-Activates the output when the given swipe action is done.
+Activates the output on the given swipe event.
 
 
 ![On Swipe node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnSwipeNode.jpg)
@@ -590,10 +599,23 @@ Activates the output when the given swipe action is done.
 
 ### On Tap Screen
 
-Activates the output when the given tap action is done.
+Activates the output on tap screen event.
 
 
 ![On Tap Screen node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnTapScreen.jpg)
+
+**Inputs:**
+
+- `Duration`: touching time
+- `Interval`: interval between taps
+- `Repeat`: repetitions amount to validate
+
+**Outputs:**
+
+- `Done`: the sequence success
+- `Fail`: the the sequence failure
+- `Tap Number`: number of the last tap
+- `Coords`: the coordinates of the last tap
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_on_tap_screen.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnTapScreen.hx)
 
@@ -631,9 +653,6 @@ Sets the state of the mouse cursor.
 **Options:**
 
 - `Hide Locked`: hide and lock or unhide and unlock the mouse cursor.
-
-**Outputs:**
-
 - `Hide`: hide/unhide the mouse cursor.
 - `Lock`: lock/unlock the mouse cursor.
 
@@ -661,15 +680,6 @@ Deprecated. It is recommended to use the 'Set Cursor State' node instead.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_set_mouse_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ShowMouseNode.hx)
 
-### Surface
-
-Activates the output when the given action over the screen is done.
-
-
-![Surface node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedSurfaceNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_surface.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedSurfaceNode.hx)
-
 ### Surface Coords (Deprecated)
 
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Touch Movement`](#get-touch-movement), [`Get Touch Location`](#get-touch-location). 
@@ -681,9 +691,18 @@ Deprecated. Is recommended to use 'Get Touch Location' and 'Get Touch Movement' 
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_surface_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SurfaceCoordsNode.hx)
 
+### Touch
+
+Activates the output on the given touch event.
+
+
+![Touch node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedSurfaceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_touch.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedSurfaceNode.hx)
+
 ### Virtual Button
 
-Activates the output when the given action over the virtual button is done.
+Activates the output on the given virtual button event.
 
 
 ![Virtual Button node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedVirtualButtonNode.jpg)
@@ -1057,15 +1076,6 @@ Returns the euclidian distance between the two given objects.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_distance.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetDistanceNode.hx)
 
-### Get Object By Name
-
-Searches for a object that uses the given name and returns it.
-
-
-![Get Object By Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectNode.hx)
-
 ### Get Object Child
 
 Returns the child of the given object by the child object's name.
@@ -1149,6 +1159,15 @@ Returns whether the given object or its visual components are visible.
 ![Get Object Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetVisibleNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetVisibleNode.hx)
+
+### Get Object by Name
+
+Searches for a object that uses the given name and returns it.
+
+
+![Get Object by Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectNode.hx)
 
 ### Mesh
 
@@ -1393,12 +1412,12 @@ Spawns the given scene.
 
 ## Trait
 
-### Add Trait To Object
+### Add Trait to Object
 
 Adds trait to the given object.
 
 
-![Add Trait To Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNAddTraitNode.jpg)
+![Add Trait to Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNAddTraitNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_add_trait_to_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddTraitNode.hx)
 
@@ -1428,6 +1447,15 @@ Returns the name and the class type of the given trait.
 ![Get Trait Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetTraitNameNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_trait_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTraitNameNode.hx)
+
+### Get Trait Paused
+
+Returns whether the given trait is paused.
+
+
+![Get Trait Paused node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetTraitPausedNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_trait_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTraitPausedNode.hx)
 
 ### Pause Trait (Deprecated)
 
@@ -1672,12 +1700,12 @@ Sets the tilesheet paused state of the given object.
 
 ## Navmesh
 
-### Go To Location
+### Go to Location
 
 Makes a NavMesh agent go to location.
 
 
-![Go To Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGoToLocationNode.jpg)
+![Go to Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGoToLocationNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_go_to_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GoToLocationNode.hx)
 
@@ -1766,21 +1794,12 @@ Returns the world orientation of the given object.
 
 ### Look At
 
-TO DO.
+Converts the two given coordinates to a quaternion rotation.
 
 
 ![Look At node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNLookAtNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_look_at.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LookAtNode.hx)
-
-### Quaternion
-
-TO DO.
-
-
-![Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNQuaternionNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
 
 ### Rotate Object
 
@@ -1812,15 +1831,6 @@ Deprecated. 'Use Set Object Scale' instead.
 ![Scale Object (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNScaleObjectNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_scale_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScaleObjectNode.hx)
-
-### Separate Quaternion
-
-TO DO.
-
-
-![Separate Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSeparateQuaternionNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
 
 ### Separate Transform
 
@@ -1885,6 +1895,15 @@ Operates the two given transform values.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_transform_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TransformMathNode.hx)
 
+### Transform to Vector
+
+Returns vector from the given transform.
+
+
+![Transform to Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorFromTransformNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_transform_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromTransformNode.hx)
+
 ### Translate Object
 
 Translates (moves) the given object using the given vector in world coordinates.
@@ -1903,18 +1922,9 @@ Translates (moves) the given object using the given vector in the local coordina
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_translate_on_local_axis.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TranslateOnLocalAxisNode.hx)
 
-### Vector From Transform
+### Vector to Object Orientation
 
-Returns vector from the given transform.
-
-
-![Vector From Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorFromTransformNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_vector_from_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromTransformNode.hx)
-
-### Vector To Object Orientation
-
-Converts a world oriented vector to a given object oriented vector. Works similarly to 'On Local Axis' checkboxes.
+Converts the given world oriented vector to an object oriented vector. The object scale is taken in count.
 
 **See also:**
 
@@ -1922,11 +1932,50 @@ Converts a world oriented vector to a given object oriented vector. Works simila
 - *[`Vector From Transform`](#vector-from-transform)*
 
 
-![Vector To Object Orientation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorToObjectOrientationNode.jpg)
+![Vector to Object Orientation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorToObjectOrientationNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_vector_to_object_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorToObjectOrientationNode.hx)
 
 ## Physics
+
+### Add Rigid Body
+
+Adds a rigid body to an object if not already present.
+
+
+![Add Rigid Body node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNAddRigidBodyNode.jpg)
+
+**Options:**
+
+- `Advanced`: Shows optional advanced options for rigid body.
+- `Shape`: Shape of the rigid body including Box, Sphere, Capsule, Cone, Cylinder, Convex Hull and Mesh
+
+**Inputs:**
+
+- `Object`: Object to which rigid body is added.
+- `Mass`: Mass of the rigid body. Must be > 0.
+- `Active`: Rigid body actively participates in the physics world and will be affected by collisions
+- `Animated`: Rigid body follows animation and will affect other active non-animated rigid bodies.
+- `Trigger`: Rigid body behaves as a trigger and detects collision. However, rigd body does not contribute to or receive collissions.
+- `Friction`: Surface friction of the rigid body. Minimum value = 0, Preferred max value = 1.
+- `Bounciness`: How elastic is the surface of the rigid body. Minimum value = 0, Preferred max value = 1.
+- `Continuous Collision Detection (CCD)`: Detects for collisions in between frames. Use only for very fast moving objects.
+- `Collision Margin`: Enable an external margin for collision detection
+- `Margin`: Length of the collision margin. Must be > 0.
+- `Linear Damping`: Damping for linear translation. Recommended range 0 to 1.
+- `Angular Damping`: Damping for angular translation. Recommended range 0 to 1.
+- `Use Deactivation`: Deactive this rigid body when below the Linear and Angular velocity threshold. Enable to improve performance.
+- `Linear Velocity Threshold`: Velocity below which decativation occurs if enabled.
+- `Angular Velocity Threshold`: Velocity below which decativation occurs if enabled.
+- `Collision Group`: A set of rigid bodies that can interact with each other
+- `Collision Mask`: Bitmask to filter collisions. Collision can occur between two rigid bodies if they have atleast one bit in common.
+
+**Outputs:**
+
+- `Rigid body`: Object to which rigid body was added.
+- `Out`: activated after rigid body is added.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_Add_rigid_body.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddRigidBodyNode.hx)
 
 ### Apply Force
 
@@ -2136,6 +2185,11 @@ Activates the output when the given rigid body enter, overlap or leave the given
 
 ![On Volume Trigger node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNOnVolumeTriggerNode.jpg)
 
+**Inputs:**
+
+- `RB`: this object is taken as the entering object
+- `Trigger`: this object is used as the volume trigger
+
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_on_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnVolumeTriggerNode.hx)
 
 ### Pick RB
@@ -2162,11 +2216,11 @@ Casts a physics ray and returns the first object that is hit by this ray.
 
 - `From`: the location from where to start the ray, in world coordinates
 - `To`: the target location of the ray, in world coordinates
-- `Collision Group Mask`: A bit mask value to specify which objects are considered
+- `Mask`: a bit mask value to specify which objects are considered
 
 **Outputs:**
 
-- `Rigid Body`: the object that was hit
+- `RB`: the object that was hit
 - `Hit`: the hit position in world coordinates
 - `Normal`: the surface normal of the hit position relative to the world
 
@@ -2183,7 +2237,7 @@ Removes the rigid body from the given object.
 
 ### Set RB Activation State
 
-Sets the activation state of the given rigid body.
+Sets the rigid body simulation state of the given object.
 
 
 ![Set RB Activation State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetActivationStateNode.jpg)
@@ -2239,8 +2293,8 @@ Returns `true` if the given rigid body enters, overlaps or leaves the given volu
 
 **Inputs:**
 
-- `Object`: this object is taken as the entering object
-- `Volume`: this object is used as the volume
+- `RB`: this object is taken as the entering object
+- `Trigger`: this object is used as the volume trigger
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VolumeTriggerNode.hx)
 
@@ -2364,31 +2418,31 @@ Removes the last element of the given array.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_pop.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayPopNode.hx)
 
-### Array Remove By Index
+### Array Remove by Index
 
 Removes the element from the given array by its index.
 
 **See also:**
 
-- *[`Array Remove By Value`](#array-remove-by-value)*
+- *[`Array Remove by Value`](#array-remove-by-value)*
 
 
-![Array Remove By Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveNode.jpg)
+![Array Remove by Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_index.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_index.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveNode.hx)
 
-### Array Remove By Value
+### Array Remove by Value
 
 Removes the element from the given array by its value.
 
 **See also:**
 
-- *[`Array Remove By Index`](#array-remove-by-index)*
+- *[`Array Remove by Index`](#array-remove-by-index)*
 
 
-![Array Remove By Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveValueNode.jpg)
+![Array Remove by Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveValueNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
 
 ### Array Set
 
@@ -2458,6 +2512,19 @@ Stores an array of vector elements as a variable.
 
 ## Math
 
+### Clamp
+
+Keeps the value inside the given bound.
+
+**See also:**
+
+- *[`Map Range`](#map-range)*
+
+
+![Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNClampNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ClampNode.hx)
+
 ### Compare
 
 Compares values.
@@ -2476,6 +2543,19 @@ Converts degrees to radians.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_deg_to_rad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DegToRadNode.hx)
 
+### Map Range
+
+Converts the given value from a range to another range.
+
+**See also:**
+
+- *[`Clamp`](#clamp)*
+
+
+![Map Range node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMapRangeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_map_range.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MapRangeNode.hx)
+
 ### Math
 
 Mathematical operations on values.
@@ -2484,6 +2564,15 @@ Mathematical operations on values.
 ![Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathNode.hx)
+
+### Math Expression
+
+Mathematical operations on values.
+
+
+![Math Expression node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathExpressionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathExpressionNode.hx)
 
 ### Matrix Math
 
@@ -2512,6 +2601,15 @@ Interpolates between the two given vectors.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_mix_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMixNode.hx)
 
+### Quaternion Math
+
+Mathematical operations on quaternions.
+
+
+![Quaternion Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNQuaternionMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_quaternion_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionMathNode.hx)
+
 ### Rad to Deg
 
 Converts radians to degrees.
@@ -2521,18 +2619,27 @@ Converts radians to degrees.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rad_to_deg.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RadToDegNode.hx)
 
-### Screen To World Space
+### Screen to World Space
 
 Transforms the given screen coordinates into world coordinates.
 
 
-![Screen To World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
+![Screen to World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
 
+### Separate Quaternion
+
+Splits the given quaternion into X, Y, Z and W.
+
+
+![Separate Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
+
 ### Separate RGB
 
-Splits the given color into RGB values.
+Splits the given color into RGB (red, green and blue).
 
 
 ![Separate RGB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorNode.jpg)
@@ -2541,37 +2648,37 @@ Splits the given color into RGB values.
 
 ### Separate XYZ
 
-Splits the given vector into XYZ values.
+Splits the given vector into X, Y and Z.
 
 
 ![Separate XYZ node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateVectorNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_xyz.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateVectorNode.hx)
 
-### Vector Clamp To Size
+### Vector Clamp
 
 Keeps the vector value inside the given range.
 
 
-![Vector Clamp To Size node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorClampToSizeNode.jpg)
+![Vector Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorClampToSizeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_clamp_to_size.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorClampToSizeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorClampToSizeNode.hx)
 
 ### Vector Math
 
-Operates vectors. Some operations uses only the first input.
+Mathematical operations on vectors.
 
 
 ![Vector Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMathNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMathNode.hx)
 
-### World To Screen Space
+### World to Screen Space
 
 Transforms the given world coordinates into screen coordinates.
 
 
-![World To Screen Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNWorldToScreenSpaceNode.jpg)
+![World to Screen Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNWorldToScreenSpaceNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_world_to_screen_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WorldToScreenSpaceNode.hx)
 
@@ -2718,7 +2825,7 @@ Returns a part of the given string.
 
 ### Boolean
 
-Stores the given boolean as a variable. A boolean value has just two states: `True` and `False`.
+Stores the given boolean as a variable. A boolean value has just two states: `true` and `false`.
 
 
 ![Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNBooleanNode.jpg)
@@ -2769,6 +2876,15 @@ TO DO.
 ![Mask node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNMaskNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaskNode.hx)
+
+### Quaternion
+
+TO DO.
+
+
+![Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
 
 ### Set Variable
 
@@ -3271,6 +3387,15 @@ Stops playback of the given speaker object. The playback position will be reset 
 
 ## Miscellaneous
 
+### Boolean to Vector
+
+Returns a vector depending on the respective boolean state.
+
+
+![Boolean to Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNVectorFromBooleanNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_boolean_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromBooleanNode.hx)
+
 ### Call Node Group
 
 Calls the given group of nodes.
@@ -3280,12 +3405,17 @@ Calls the given group of nodes.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_call_group.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CallGroupNode.hx)
 
-### Default If Null
+### Default if Null
 
-Returns the value in `Value In` if it is not `null`, otherwise the value in `Default` will be returned.
+Returns the connected value only if it is not `null`, otherwise the `default` value is returned.
 
 
-![Default If Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNDefaultIfNullNode.jpg)
+![Default if Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNDefaultIfNullNode.jpg)
+
+**Inputs:**
+
+- `Value`: the one that will be eventually null
+- `Default`: will be returned in case the primary value is null
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_default_if_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DefaultIfNullNode.hx)
 
@@ -3300,7 +3430,7 @@ Returns the application execution time and the delta time.
 
 ### Get Debug Console Settings
 
-Get Debug Console Settings
+Returns the debug console settings.
 
 
 ![Get Debug Console Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGetDebugConsoleSettings.jpg)
@@ -3353,7 +3483,7 @@ Sets the connected chain of nodes as a group of nodes.
 
 ### Set Debug Console Settings
 
-Set Debug Console Settings
+Sets the debug console settings.
 
 
 ![Set Debug Console Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNSetDebugConsoleSettings.jpg)
@@ -3386,15 +3516,6 @@ Creates a timer.
 ![Timer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNTimerNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TimerNode.hx)
-
-### Vector From Boolean
-
-Returns a vector depending on the respective boolean state.
-
-
-![Vector From Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNVectorFromBooleanNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_vector_from_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromBooleanNode.hx)
 
 ## Layout
 
