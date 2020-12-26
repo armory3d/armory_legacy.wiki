@@ -1,13 +1,39 @@
 # Logic Node Development
 
-This page shows how to create custom logic nodes in a node package. The same approach is used to edit or add new nodes to Armory itself. In this case, don't create a library as described on this page and use the `blender/arm/logicnode/` folder for Python node definitions and `Sources/armory/logicnode` for the node's Haxe source code.
+This page shows how to create your own custom logic nodes from scratch in a node package. A similar approach is used to edit or add new nodes to Armory itself. In this case, don't create a library as described on this page and please use the following paths for node sources instead:
 
-**Content**:
+- Python definitions of Armory nodes: https://github.com/armory3d/armory/tree/master/blender/arm/logicnode
+- Haxe implementation: https://github.com/armory3d/armory/tree/master/Sources/armory/logicnode
+
+> Browsing Armory's node sources is a good reference point for creating new logic nodes! The same applies for Armory's material nodes (Python/GLSL), the sources can be found [here](https://github.com/armory3d/armory/tree/master/blender/arm/material/arm_nodes).
+
+There also exists an [example project for creating logic node libraries](https://github.com/armory3d/armory_examples/tree/master/dev_logicnode).
+
+## Table of Content:
+- [Anatomy of a logic node](#anatomy-of-a-logic-node)
 - [Create a library](#create-a-library)
 - [Python](#python)
   - [Python API](#python-api)
 - [Haxe](#haxe)
-- [Next steps](#next-steps)
+
+## Anatomy of a logic node
+
+Each logic node needs two source files:
+
+1. A **Python** file that describes the node's UI and functionality in Blender itself. Here you define the header (title) of the node, it's category (where it is found in the Blender menu) and all of its attributes like input/output sockets and various properties the user can set in the node UI. If you add [properties](https://docs.blender.org/api/2.83/bpy.props.html) called `property0` - `property9` to the node, those properties are accessible during the node's execution while running the game.
+
+   **Helpful links:**
+   - [Blender API Documentation: `bpy.types.Node`](https://docs.blender.org/api/2.83/bpy.types.Node.html)
+   - [Armory Python logic node files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode)
+   - [Armory Python node API](#python-api)
+
+2. A **Haxe** file that describes the node's functionality in the game. When exporting the game, all logic nodes in a node tree are parsed into a Haxe script that executes the individual nodes ([source](https://github.com/armory3d/armory/blob/master/blender/arm/make_logic.py#L34)). The only code that is included in the game is the Haxe code, there is no Python code used during execution.
+
+   The Haxe file of a logic node consists of a class (with the same name as in `bl_idname` without the `LN` prefix), so each logic node Haxe file name ***must*** be named the same as the class. If there are properties in the Python code named `property0` - `property9`, you must add `public` attributes in the class for them. You may add more attributes with other names as you want.
+
+   **Helpful links:**
+   - [Armory Haxe logic node files](https://github.com/armory3d/armory/tree/master/Sources/armory/logicnode)
+   - [Armory API documentation](https://armory3d.org/api/armory/logicnode/LogicNode.html) (out-of-date)
 
 ## Create a library
 
@@ -36,6 +62,9 @@ class TestNode(ArmLogicTreeNode):
     bl_idname = 'LNTestNode'
     bl_label = 'Test'
 
+    # Register this custom node into the `Action` category
+    arm_category = 'Action'
+
     # Use this as a tooltip in the add node menu.
     # If `bl_description` does not exist, the docstring of this node is used instead.
     bl_description = 'This is a test node'
@@ -43,19 +72,18 @@ class TestNode(ArmLogicTreeNode):
     def init(self, context):
         self.add_input('ArmNodeSocketAction', 'In')
         self.add_output('ArmNodeSocketAction', 'Out')
-
-
-# Register this custom node into the `Action` category
-add_node(TestNode, category='Action')
 ```
 
 Restarting Blender and loading the project again, the new logic node is available for placement.
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/dev/logicnodes/0.png)
 
+Each logic node Python file name should start with with the prefix `LN_` and each [`bl_idname`](https://docs.blender.org/api/2.83/bpy.types.Node.html?highlight=bl_idname#bpy.types.Node.bl_idname) attribute of a logic node ***must*** start with `LN` (without an underscore). The rest of the `bl_idname` attribute must be the same as the class name used in the Haxe part of the node.
+
+
 ### Python API
 
-Armory provides a small API in [`arm_nodes.py`](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/arm_nodes.py) to ease working with logic nodes.
+Armory provides a small API defined in [`arm_nodes.py`](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/arm_nodes.py) to ease working with logic nodes.
 
 #### Methods for `ArmLogicTreeNode`
 
@@ -148,15 +176,11 @@ class TestNode extends LogicNode {
 }
 ```
 
-## Next steps
+A subclass of [`armory.logicnode.Logicnode`](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LogicNode.hx) may override the following functions:
 
-- Example project:
-https://github.com/armory3d/armory_examples/tree/master/dev_logicnode
+   - `run(from: Int): Void`: Called when the logic node is activated by an impulse input socket. `from` contains the index of the activated socket. To activate an impulse output socket, call `runOutput(i)` where `i` is the index of the output socket you want to activate.
+   - `get(from: Int): Dynamic`: Called when another node requests the value of a non-impulse (data) output socket. `from` contains the index of the requested socket. To retrieve the value of an input socket, call `inputs[0].get(i)` where `i` is the index of the input socket.
 
-When implementing new logic nodes, browse the sources of existing nodes as a reference:
+   > Impulse type sockets (red in Blender's UI) and boolean type sockets (yellow) **are not the same thing!** Impulses manage the execution flow of the tree whereas boolean sockets hold boolean (true/false) data.
 
-- Python definitions of Armory nodes:
-https://github.com/armory3d/armory/tree/master/blender/arm/logicnode
-
-- Haxe implementation:
-https://github.com/armory3d/armory/tree/master/Sources/armory/logicnode
+   Logic trees ([`armory.logicnode.LogicTree`](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LogicTree.hx)) are subclasses of `iron.Trait`, so you are able to use all trait related methods on them as well. You can access a node's tree with `this.tree`.
