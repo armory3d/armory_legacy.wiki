@@ -7,25 +7,27 @@ Thank you for contributing to Armory! Armory is an open source project and depen
 
   If you have an idea for a new feature or found a bug you can fix (also take a look on the [currently opened issues](https://github.com/armory3d/armory/issues?q=is%3Aopen+is%3Aissue)), feel free to implement that feature or fix that bug by yourself and open a new [pull request](#creating-a-pull-request).
 
+  > There are a few issues having a [`good first contribution`](https://github.com/armory3d/armory/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+contribution%22) label. If you are a new contributor, look out for those issues as they might be more easy than others and implementing them might help you to get a better understanding of Armory's internals.
+
   Also, check out the excellent [Best practices for engine contributors](https://docs.godotengine.org/en/stable/community/contributing/best_practices_for_engine_contributors.html) document published by Godot engine.
 - **Engage in the community**:
 
   Every active user helps to spread the word about Armory:
   - [Armory Forums](https://forums.armory3d.org/)
   - [Discord Channel](https://discordapp.com/invite/axq6qWV)
-  - You can add the hashtag [#armory3d](https://twitter.com/hashtag/armory3d) to your tweets about Armory
+  - Add the hashtag [#armory3d](https://twitter.com/hashtag/armory3d) to your tweets about Armory
 - **[Improve this wiki](#contributing-docs)**:
   
-  For new users, the wiki is an important place to get information about Armory, so it is important that this place is kept up to date and improved.
+  For new users, the wiki is an important place to get information about Armory, so it is crucial that this place is kept up to date and improved.
 
 
 ## Creating a pull request
 
 - Install [Git](https://git-scm.com/download/win)
-- Click the `Fork` button on [GitHub](https://github.com/armory3d/armory):
+- Click the `Fork` button on top of the [GitHub repository page](https://github.com/armory3d/armory):
 
   !["Fork" button](https://github.com/armory3d/armory_wiki_images/raw/master/dev/contribute/fork_button.jpg)
-- Pick a location, open a command line here and clone **your forked** repository
+- Pick a location, open a command line in that location and clone **your forked** repository
   ```batch
   git clone https://github.com/my_username/armory
   ```
