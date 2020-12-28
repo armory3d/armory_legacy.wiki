@@ -14,6 +14,7 @@ There also exists an [example project for creating logic node libraries](https:/
 - [Create a library](#create-a-library)
 - [Python](#python)
   - [Python API](#python-api)
+  - [Node versioning](#node-versioning)
 - [Haxe](#haxe)
 
 ## Anatomy of a logic node
@@ -27,7 +28,7 @@ Each logic node needs two source files:
    - [Armory Python logic node files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode)
    - [Armory Python node API](#python-api)
 
-2. A **Haxe** file that describes the node's functionality in the game. When exporting the game, all logic nodes in a node tree are parsed into a Haxe script that executes the individual nodes ([source](https://github.com/armory3d/armory/blob/master/blender/arm/make_logic.py#L34)). The only code that is included in the game is the Haxe code, there is no Python code used during execution.
+2. A **Haxe** file that describes the node's functionality in the game. When exporting the game, all logic nodes in a node tree are parsed into a Haxe script that executes the individual nodes ([source](https://github.com/armory3d/armory/blob/3e819d7e99f2ed9cf4cc751eda4754cd371550a7/blender/arm/make_logic.py#L34)). The only code that is included in the game is the Haxe code, there is no Python code used during execution.
 
    The Haxe file of a logic node consists of a class (with the same name as in `bl_idname` without the `LN` prefix), so each logic node Haxe file name ***must*** be named the same as the class. If there are properties in the Python code named `property0` - `property9`, you must add `public` attributes in the class for them. You may add more attributes with other names as you want.
 
@@ -103,7 +104,7 @@ Armory provides a small API defined in [`arm_nodes.py`](https://github.com/armor
   ```python
   def get_replacement_node(self, node_tree: bpy.types.NodeTree) -> arm.logicnode.arm_nodes.NodeReplacement:
   ```
-  Todo.
+  See [Node versioning](#node-versioning).
 
 #### Static methods
 
@@ -146,6 +147,28 @@ There are a bunch of static methods that allow you to register nodes and create 
   def add_category_section(name: str) -> None:
   ```
   Adds a section of categories to the node menu to group multiple categories visually together. The given name only acts as an ID and is not displayed in the user inferface.
+
+### Node versioning
+Armory provides you with a node replacement system that updates all nodes when opening old files in a newer SDK version. If you change the functionality of a node, you should implement an update procedure so that old nodes can be updated.
+
+> You can trigger updates manually by typing `Replace nodes` into Blender's node operator search menu (`F3`).
+
+To update a node, increment the `arm_version` attribute of the node and override the following method:
+
+```python
+def get_replacement_node(self, node_tree: bpy.types.NodeTree) -> Union[NodeReplacement, ArmLogicTreeNode, list]:
+```
+
+It defines the action to be taken with the old node (`self`). There are three allowed return types:
+
+- If a `NodeReplacement` object is returned, the node is updated according to the information stored in the `NodeReplacement` object. It describes which sockets and properties are replaced with other sockets/properties and what their new default values are. For a detailed explanation, please have a look at the [source docstring](https://github.com/armory3d/armory/blob/3e819d7e99f2ed9cf4cc751eda4754cd371550a7/blender/arm/logicnode/replacement.py#L27-L40).
+- If a `ArmLogicTreeNode` object is returned, the current node is replaced with the returned node. However, you must do all the update handling yourself (e.g. setting all connections between the new node and other nodes).
+- If  a list of `ArmLogicTreeNode` objects is returned, the same as above applies but for multiple new nodes.
+
+You might also raise exceptions if the update failed for whatever reasons.
+
+> A detailed, more technical explanation can be found in the replacement system implementation [here](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/replacement.py).
+
 
 ## Haxe
 
