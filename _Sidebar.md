@@ -21,6 +21,10 @@
   * [UI Editor](ui_editor)
   * [Debug](debug)
 
+* Logic Nodes
+
+  * [Reference](reference)
+
 * Graphics
 
   * [Materials](materials)
@@ -38,10 +42,6 @@
   * [Generate Mesh](generate_mesh)
   * [Transform](transform)
   * [Find objects in the scene](Find-objects-in-the-scene)
-
-* Logic Nodes
-
-  * [Reference](reference)
 
 * Deployment
 
