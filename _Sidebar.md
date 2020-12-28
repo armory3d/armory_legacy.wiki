@@ -3,8 +3,8 @@
 
   * [Setup](setup)
   * [Troubleshooting](troubleshooting)
-  * [Playground](playground)
-  * [Tanks](tanks)
+  * [Playground tutorial](playground)
+  * [Tanks tutorial](tanks)
   * [Tutorials by community](community_tutorials)
 
 * Essentials
