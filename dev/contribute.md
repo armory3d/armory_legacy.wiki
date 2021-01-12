@@ -7,7 +7,7 @@ Thank you for contributing to Armory! Armory is an open source project and depen
 
   If you have an idea for a new feature or found a bug you can fix (also take a look on the [currently opened issues](https://github.com/armory3d/armory/issues?q=is%3Aopen+is%3Aissue)), feel free to implement that feature or fix that bug by yourself and open a new [pull request](#creating-a-pull-request).
 
-  > There are a few issues having a [`good first contribution`](https://github.com/armory3d/armory/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+contribution%22) label. If you are a new contributor, look out for those issues as they might be more easy than others and implementing them might help you to get a better understanding of Armory's internals.
+  > There are a few issues having a [`good first issue`](https://github.com/armory3d/armory/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) label. If you are a new contributor, look out for those issues as they might be more easy than others and implementing them might help you to get a better understanding of Armory's internals.
 
   Also, check out the excellent [Best practices for engine contributors](https://docs.godotengine.org/en/stable/community/contributing/best_practices_for_engine_contributors.html) document published by Godot engine.
 - **Engage in the community**:
