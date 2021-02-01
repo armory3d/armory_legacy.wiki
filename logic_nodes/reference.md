@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2020.12**.*
+*This reference was built for **Armory 2021.2**.*
 
 ---
 ## Node Categories
@@ -1924,10 +1924,11 @@ Translates (moves) the given object using the given vector in the local coordina
 
 ### Vector to Object Orientation
 
-Converts the given world oriented vector to an object oriented vector. The object scale is taken in count.
+Converts the given world vector to a vector oriented by the given object. The object scale is taken in count.
 
 **See also:**
 
+- *[`World Vector To Object Space`](#world-vector-to-object-space)*
 - *[`Get World Orientation`](#get-world-orientation)*
 - *[`Vector From Transform`](#vector-from-transform)*
 
@@ -1936,7 +1937,57 @@ Converts the given world oriented vector to an object oriented vector. The objec
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_vector_to_object_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorToObjectOrientationNode.hx)
 
+### World Vector to Local Space
+
+Converts the given world vector to a object space vector. The object scale is taken in count.
+
+**See also:**
+
+- *[`Vector To Object Orientation`](#vector-to-object-orientation)*
+- *[`Get World Orientation`](#get-world-orientation)*
+- *[`Vector From Transform`](#vector-from-transform)*
+
+
+![World Vector to Local Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNWorldVectorToLocalSpaceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_world_vector_to_local_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WorldVectorToLocalSpaceNode.hx)
+
 ## Physics
+
+### Add Physics Constraint
+
+Add a physics constraint to constrain two rigid bodies if not already present.
+
+**See also:**
+
+- *[`Physics Constraint`](#physics-constraint)*
+
+
+![Add Physics Constraint node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNAddPhysicsConstraintNode.jpg)
+
+**Options:**
+
+- `Fixed`: No fredom of movement. Relative positions and rotations of rigid bodies are fixed
+- `Point`: Both rigid bodies are constrained at the pivot object.
+- `Hinge`: Constrained objects can move only along angular Z axis of the pivot object.
+- `Slider`: Constrained objects can move only along linear X axis of the pivot object.
+- `Piston`: Constrained objects can move only and rotate along X axis of the pivot object.
+- `GenericSpring`: Fully custimizable generic 6 degree of freedom constraint with optional springs. All liner and angular axes can be constrained along with spring options. Use `Physics Constraint Node` to set a combination of constraints and springs.
+
+**Inputs:**
+
+- `Pivot object`: The object to which the physics constraint traint is applied. This object will not be affected by the constraint but is necessary to specify the constraint axes and location. Hence, the pivot object need not be a rigid body. Typically an `Empty` object may be used. Each pivot object can have only one constraint trait applied. Moving/rotating/parenting the pivot object after the constraint is applied has no effect. However, removig the pivot object removes the constraint and `RB 1` and `RB 2` are no longer constrained.
+- `RB 1`: The first rigid body to be constrained. Must be a rigid body. This object can be constrained by more than one constraint.
+- `RB 2`: The second rigid body to be constrained. Must be a rigid body. This object can be constrained by more than one constraint.
+- `Disable Collisions`: Disable collisions between `RB 1` and `RB 2`
+- `Breakable`: Constraint can break if stress on the constraint is more than the set threshold. Disable this option to disable breaking.
+- `Breaking threshold`: Stress on the constraint above which the constraint breaks. Depends on the mass, velocity of rigid bodies and type of constraint.
+- `Limit Lower`: Lower limit of the consraint in that particular axis
+- `Limit Upper`: Upper limit of the constraint in that particular axis. (`lower limit` = `upper limit`) --> Fully constrained. (`lower limit` < `upper limit`) --> Partially constrained (`lower limit` > `upper limit`) --> Full freedom.
+- `Angular limits`: Limits to constarin rotation. Specified in degrees. Range (-360 to +360)
+- `Add Constarint`: Option to add custom constraint to `Generic Spring` type.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_add_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddPhysicsConstraintNode.hx)
 
 ### Add Rigid Body
 
@@ -2191,6 +2242,30 @@ Activates the output when the given rigid body enter, overlap or leave the given
 - `Trigger`: this object is used as the volume trigger
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_on_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnVolumeTriggerNode.hx)
+
+### Physics Constraint
+
+Custom physics constraint to add to `Add Physics Constarint` node.
+
+**See also:**
+
+- *[`Add Physics Constraint`](#add-physics-constraint)*
+
+
+![Physics Constraint node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNPhysicsConstraintNode.jpg)
+
+**Options:**
+
+- `Linear/Angualr`: Select if constrint is applied along linear or angular axis.
+- `Axis`: Local axis of the pivot object along which the constraint is applied.
+- `Spring`: Constraint is a Spring along the selected axis.
+
+**Inputs:**
+
+- `Limit Lower`: Lower limit of the consraint in that particular axis
+- `Limit Upper`: Upper limit of the constraint in that particular axis. (`lower limit` = `upper limit`) --> Fully constrained. (`lower limit` < `upper limit`) --> Partially constrained (`lower limit` > `upper limit`) --> Full freedom.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PhysicsConstraintNode.hx)
 
 ### Pick RB
 
@@ -3303,6 +3378,15 @@ Sets the supersampling quality.
 ![Set SSAA Quality node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNRpSuperSampleNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/renderpath/LN_set_ssaa_quality.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RpSuperSampleNode.hx)
+
+### Set Shader Uniform
+
+Set a global shader uniform value.
+
+
+![Set Shader Uniform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNSetShaderUniformNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/renderpath/LN_set_shader_uniform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetShaderUniformNode.hx)
 
 ### Set Shadows Quality
 
