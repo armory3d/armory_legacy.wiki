@@ -7,6 +7,12 @@
 
 ---
 
+[![Ghost Rush](https://ggj.s3.amazonaws.com/styles/game_content__wide/games/screenshots/2021/02/10202/rect923.png?itok=L5CiCMlW&timestamp=1612188996)](https://globalgamejam.org/2021/games/ghost-rush-9)
+
+**Ghost Rush**, made by *Luiz Kowalski and others*: [Website](https://globalgamejam.org/2021/games/ghost-rush-9)
+
+---
+
 [![Snorkel Explorer](https://media.blenderartists.org/uploads/default/original/4X/f/7/2/f72559e47206df5ab61eec10adab73b9cb969209.jpeg)](https://porchman.itch.io/snorkel-explorer)
 
 **Snorkel Explorer**, made by *porchman*: [itch.io](https://porchman.itch.io/snorkel-explorer) | [Forum post](https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237)
