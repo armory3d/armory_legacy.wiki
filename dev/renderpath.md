@@ -52,7 +52,7 @@ See [material_shaders](https://github.com/armory3d/armory_examples/tree/master/m
 
 Minimal vertex shader:
 
-```c
+```glsl
 #version 450
 in vec3 pos;
 uniform mat4 WVP;
@@ -63,7 +63,7 @@ void main() {
 
 Minimal fragment shader:
 
-```c
+```glsl
 #version 450
 out vec4 fragColor;
 void main() {
@@ -77,7 +77,7 @@ For deferred renderer, we need to encode fragment shader output into gbuffer lay
 
 Minimal vertex shader:
 
-```c
+```glsl
 #version 450
 in vec3 pos;
 in vec3 nor;
@@ -92,7 +92,7 @@ void main() {
 
 Minimal fragment shader:
 
-```c
+```glsl
 #version 450
 #include "std/gbuffer.glsl"
 in vec3 wnormal;
