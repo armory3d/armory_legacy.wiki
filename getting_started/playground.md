@@ -135,13 +135,15 @@ Hit `Shift + A` to browse all available nodes or click on the `Add` menu item in
 
 ## Haxe Scripts
 
-We can program the object traits directly using the `Haxe` programming language. Let's create a trait which spawns a box after pressing a key.
+We can program object traits directly using the `Haxe` programming language. Let's create a trait which spawns a box after pressing a key.
 
 First, create a cube and name it "Box". Enable `Rigid Body` and `Active` for the cube in the `Physics` tab.
 
 Create an empty object in the scene (`F3 - Add Empty`). The location of this object will serve as the spawning point. Create a new `Haxe` trait in `Properties - Object - Armory Traits`. Press the `New Script` button.
 
-Afterwards, press `Edit Script` to open script file in Kode Studio. Kode Studio is a dedicated code editor which includes code completion and debugging support.
+Afterwards, press `Edit Script` to open the script file in your [selected code editor](https://github.com/armory3d/armory/wiki/setup#code-editor). In this tutorial, [Kode Studio](https://github.com/armory3d/armory/wiki/setup#vs-code--kode-studio-recommended), which is a dedicated code editor that includes code completion and debugging support, is used.
+
+An API documentation is available [here](https://armory3d.org/api/).
 
 ```haxe
 package arm;
@@ -182,15 +184,19 @@ class SpawnBox extends iron.Trait {
 
 ## Bundled Scripts
 
-Armory comes with a set of pre-created bundled scripts. Similar to regular script, bundled script can be attached to an object as a trait. In this tutorial, we will use the `PhysicsDrag` trait. When this trait is attached to physics-enabled object, it lets us drag this object around using the mouse.
+Armory comes with a set of pre-created bundled scripts written in Haxe. Similar to a regular script, a bundled script can be attached to an object as a trait. In this tutorial, we will use the `PhysicsDrag` trait. When this trait is attached to physics-enabled object, it lets us drag this object around using the mouse.
+
+You can also edit bundled scripts by clicking on `Edit Script` under the trait list. The script will then be copied to your project directory. 
+
+> Examining bundled scripts is a good way to learn trait scripting!
 
 ## UI Canvas
 
-To build game interface, a dedicated ArmorUI tool is used.
+To build a game interface, a dedicated tool called [Armory2D](https://github.com/armory3d/armory2d) is used.
 
-Apart from objects, scene itself can contain traits as well. This is a good fit for UI traits. Switch to `Scene` tab and add a new `UI` trait in the `Armory Traits` panel. Press the `New Canvas` button. Afterwards, `Edit Canvas` button will launch ArmorUI.
+Apart from objects, scenes itself can contain traits as well. This is a good fit for UI traits. Switch to the `Scene` tab and add a new `UI` trait in the `Armory Traits` panel. Press the `New Canvas` button. Afterwards, clicking on `Edit Canvas` will launch Armory2D.
 
-In `ArmorUI`, press `Text` button to spawn a text object. Adjust the text in `Properties` panel and hit `Save`. If you launch the game now, canvas will get displayed.
+In Armory2D, press the `Text` button to spawn a text object. Adjust the text in the `Properties` panel and hit `Save`. If you launch the game now, the canvas will get displayed.
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/11.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/11.jpg)</a>
 
