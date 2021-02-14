@@ -7,19 +7,26 @@ The Armory engine is distributed as a Blender add-on:
 - Click the `Install...` button.
 - Select the `armory.py` file located in the extracted `ArmorySDK` folder.
 - Enable the Armory add-on in Blender: Simply click the checkbox next to `Render: Armory` from within `Preferences: Add-ons`.
-- To verify that Armory was installed correctly:
-  - Click on the small arrow that's on the left next to the now enabled checkbox in order to open the Armory settings page.
-  - Check whether the `SDK Path` field contains the path to the Armory SDK folder (the SDK folder is the one that contains all the sub-folders: `armory`, `iron`, `Kha`, `Krom`, etc).
-  - In case the `SDK Path` is blank: fill in the `SDK Path` field by clicking on the folder icon, then navigate to the location you have stored the Armory SDK folder and click on `Accept`.
-  - Save your .blend file and hit the `Play` (F5) button, located in the `Properties > Render > Armory Player` panel to test whether the installation was successful.
-  - If you don't see any user interface for Armory in Blender, check the console for error messages.
 
-> **If you experience issues installing or using Armory, please look at [Wiki: Troubleshooting](https://github.com/armory3d/armory/wiki/troubleshooting) first. You can also open an issue in the [issue tracker](https://github.com/armory3d/armory/issues) on GitHub.**
+Armory comes with a version of [Haxe](https://haxe.org/) and [Kha](https://kha.tech/), so you don't need to install those components separately.
 
-> Armory comes with a version of [Haxe](https://haxe.org/) and [Kha](https://kha.tech/), so you don't need to install those components separately.
+---
 
-## Learn more
-Continue to the [Playground tutorial](playground) to learn more.
+<details>
+<summary><b>To verify that Armory was installed correctly (click to expand)</b></summary>
+<br>
+  <ul>
+  <li>Click on the small arrow that's on the left next to the now enabled checkbox in order to open the Armory settings page.</li>
+  <li>Check whether the `SDK Path` field contains the path to the Armory SDK folder (the SDK folder is the one that contains all the sub-folders: `armory`, `iron`, `Kha`, `Krom`, etc).</li>
+  <li>In case the `SDK Path` is blank: fill in the `SDK Path` field by clicking on the folder icon, then navigate to the location you have stored the Armory SDK folder and click on `Accept`.</li>
+  <li>Save your .blend file and hit the `Play` (F5) button, located in the `Properties > Render > Armory Player` panel to test whether the installation was successful.</li>
+  <li>If you don't see any user interface for Armory in Blender, check the console for error messages.</li>
+</details>
+
+> If you experience issues installing or using Armory, please look at [Wiki: Troubleshooting](https://github.com/armory3d/armory/wiki/troubleshooting) first. You can also open an issue in the [issue tracker](https://github.com/armory3d/armory/issues) on GitHub.
+
+## Next Steps
+Continue to the [Playground tutorial](playground) to learn more. There is also a [list of tutorials made by the community](https://github.com/armory3d/armory/wiki/community_tutorials).
 
 ## Code Editor
 
