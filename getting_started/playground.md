@@ -6,7 +6,24 @@ This tutorial walks you through the Armory basics. We will create a playground-l
 
 - Get the [.blend file](https://github.com/armory3d/armory_tutorials/releases) for this tutorial.
 
-### Hello World
+## Table of Content
+- [Hello World](#hello-world)
+- [Objects](#objects)
+- [Modifiers](#modifiers)
+- [Materials](#materials)
+- [Animation](#animation)
+- [Lights](#lights)
+- [Environment](#environment)
+- [Physics](#physics)
+- [Asset Import](#asset-import)
+- [Logic Nodes](#logic-nodes)
+- [Haxe Scripts](#haxe-scripts)
+- [Bundled Scripts](#bundled-scripts)
+- [UI Canvas](#ui-canvas)
+- [Render Path](#render-path)
+- [Exporter](#exporter)
+
+## Hello World
 
 Pick-up where we left in the [setup tutorial](setup). Open Blender, save the project and press `Armory Player - Run` (F5) to play in window.
 
@@ -26,7 +43,7 @@ Additionally, you can tweak the `Dimensions` in the `Properties - Output` tab fo
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/0.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/0.jpg)</a>
 
-### Objects
+## Objects
 
 We will start with some Blender basics on how to manipulate scene objects:
 
@@ -34,13 +51,13 @@ We will start with some Blender basics on how to manipulate scene objects:
 - Press `S` to scale up the plane, `R` to rotate, or `G` to grab and translate.
 - Delete objects by pressing `X`.
 
-### Modifiers
+## Modifiers
 
 Blender has a variety of modifiers which apply procedural effects on the active object. Select Cube, navigate to the `Modifiers` tab and add `Bevel` modifier to make the cube edges look polished.
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/1.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/1.jpg)</a>
 
-### Materials
+## Materials
 
 Select Cube and switch to `Shader Editor`. Enable `Use Nodes`. Now you can tweak the material color and roughness using the default `Principled BSDF` node.
 
@@ -59,25 +76,25 @@ Following these steps, a basic scene is already shaping up. Hit `F5` to play the
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/4.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/4.jpg)</a>
 
-### Animation
+## Animation
 
 Let's create an animation rotating the cube. Locate the `Timeline` and go to frame 1. Select Cube and press `I - Rotation` to insert keyframes for the rotation. Next, go to frame 60 in the timeline. With Cube selected, press `R` to rotate it desired amount and press `I - Rotation` again.
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/5.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/5.jpg)</a>
 
-### Lights
+## Lights
 
 Select light object from hierarchy and switch to `Object Data` tab. You can set the light type and tweak the light color and strength.
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/6.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/6.jpg)</a>
 
-### Environment
+## Environment
 
 World nodes are used to setup the environment. Switch to `Shader Editor - World` to access the nodes. In this tutorial, we use `Sky Texture` node to render procedural sky. If we were to add an environment map, we would use the `Environment Texture` node coupled with `.hdr` file.
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/7.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/7.jpg)</a>
 
-### Physics
+## Physics
 
 With object selected, navigate to the `Physics` tab and press the `Rigid Body` button. Set desired shape representing the object in the `Collision` panel.
 
@@ -87,14 +104,14 @@ In the `Rigid Body` panel, set object mass and type:
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/8.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/8.jpg)</a>
 
-### Asset Import
+## Asset Import
 
 With Blender, we can easily import common asset formats.
 - Select `File - Import` to import file formats.
 - Select `File - Append` to import objects from other .blend files.
 - Select `File - Link` to link objects from other .blend files.
 
-### Logic Nodes
+## Logic Nodes
 
 Logic nodes provide a visual way of creating interactive scenes. When you build your project, created node trees are automatically compiled to scripts (this can lead to warnings depending on the node tree name. If you see such a warning, please refer to [this](https://github.com/armory3d/armory/wiki/troubleshooting#warning-trait-names-differ)).
 
@@ -124,7 +141,7 @@ Each node tree has to be attached to an object. Select the cylinder and create a
 
 **Note:** To see the the output of the [`Print`](https://github.com/armory3d/armory/wiki/reference#print) node, open Blender from a terminal (or on Windows: `Window > Toggle System Console`), or enable `Armory Project > Flags > Debug Console`. The debug console is explained in [Wiki: Debug/Debug Console](https://github.com/armory3d/armory/wiki/debug#debug-console).
 
-### Haxe Scripts
+## Haxe Scripts
 
 We can program the object traits directly using the `Haxe` programming language. Let's create a trait which spawns a box after pressing a key.
 
@@ -171,11 +188,11 @@ class SpawnBox extends iron.Trait {
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/10.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/10.jpg)</a>
 
-### Bundled Scripts
+## Bundled Scripts
 
 Armory comes with a set of pre-created bundled scripts. Similar to regular script, bundled script can be attached to an object as a trait. In this tutorial, we will use the `PhysicsDrag` trait. When this trait is attached to physics-enabled object, it lets us drag this object around using the mouse.
 
-### UI Canvas
+## UI Canvas
 
 To build game interface, a dedicated ArmorUI tool is used.
 
@@ -185,7 +202,7 @@ In `ArmorUI`, press `Text` button to spawn a text object. Adjust the text in `Pr
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/11.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/11.jpg)</a>
 
-### Render Path
+## Render Path
 
 Armory is powered by a programmable render path system. Navigate to the `Render - Armory Render Path` panel to access the settings. When creating a new render path, several presets are available for simple configuration.
 
@@ -193,7 +210,7 @@ Multiple render paths can be created. When exporting the project, you can use th
 
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/12.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/12.jpg)</a>
 
-### Exporter
+## Exporter
 
 When we are ready to publish our project, `Properties - Render - Armory Exporter` does the job.
 
