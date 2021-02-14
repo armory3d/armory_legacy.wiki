@@ -115,16 +115,9 @@ With Blender, we can easily import common asset formats.
 
 Logic nodes provide a visual way of creating interactive scenes. When you build your project, created node trees are automatically compiled to scripts (this can lead to warnings depending on the node tree name. If you see such a warning, please refer to [this](https://github.com/armory3d/armory/wiki/troubleshooting#warning-trait-names-differ)).
 
-The system consists of 5 essential categories:
-- `Events` - nodes where execution starts, triggered by desired event
-- `Actions` - once an event is triggered, these nodes take action
-- `Logic` - nodes used to control execution flow, using branching, loops, gates..
-- `Variables` - nodes used to store data in a logic tree
-- `Values` - nodes used to retrieve data from other objects
+We will animate the cylinder procedurally using logic nodes. Switch to `Logic Editor` area and press `New` to create a new node tree. **Each node tree has to be attached to an object.** Select the cylinder and create a new `Nodes` trait in `Properties > Object > Armory Traits`. Enter our newly created node tree as `Tree` entry, or if the node tree is open on your screen you can click on `From Node Editor`.
 
-We will animate the Cylinder procedurally using logic nodes. Switch to `Logic Editor` area and press `New` to create a new node tree.
-
-You can browse all available nodes through `Add` menu item, or simply hit `Shift + A` to start searching (tip: if you hit the `S` key while the menu is open, a search dialog will show up).
+Hit `Shift + A` to browse all available nodes or click on the `Add` menu item in the editor header (tip: if you hit the `S` key while the menu is open, a search dialog will show up). Logic nodes are sorted into categories depending on their functionality. Clicking on a node in the menu will place it in the editor.
 
 - Search for the [`On Update`](https://github.com/armory3d/armory/wiki/reference#on-update) node and place it. This node will activate its output each frame.
 - Connect it to the `In` input of the [`Set Object Location`](https://github.com/armory3d/armory/wiki/reference#set-object-location) node. If you keep the `Object` field empty, the object that is executing this logic tree will be used. In our case, this is the cylinder.
@@ -135,8 +128,7 @@ You can browse all available nodes through `Add` menu item, or simply hit `Shift
 - Add another `Math` node to scale the sine output (this will let the cylinder move further on each side).
 - We want to keep the `Y` and `Z` location unchanged, so we need to set it according to the current cylinder position. Add a [`Get Object Location`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node, connect it to a [`Separate XYZ`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node to split the vector into its XYZ values and then connect the Y and Z values to the Y/Z inputs of the `Vector` node that we added earlier.
 
-Each node tree has to be attached to an object. Select the cylinder and create a new `Nodes` trait in `Properties > Object > Armory Traits`. Enter our newly created node tree as `Tree` entry, or if the node tree is open on your screen you can click on `From Node Editor`.
-
+**The node tree should now look like this:**
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/9.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/9.jpg)</a>
 
 **Note:** To see the the output of the [`Print`](https://github.com/armory3d/armory/wiki/reference#print) node, open Blender from a terminal (or on Windows: `Window > Toggle System Console`), or enable `Armory Project > Flags > Debug Console`. The debug console is explained in [Wiki: Debug/Debug Console](https://github.com/armory3d/armory/wiki/debug#debug-console).
