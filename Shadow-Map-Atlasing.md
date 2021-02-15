@@ -56,6 +56,10 @@ This feature allows choosing between a single shadow map atlas, or multiple atla
 
 These values define the max size of atlases. 
 
+The atlas is subdivided in what is known as `tiles`. `tiles` have the size of the shadow map size (`cascade size` for spot and sun, `cubemap size` for point).
+
+![Simplified visual representation of an atlas](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg)
+
 Every time a new lights needs to be added to the atlas, a number of free tiles will be assigned to it if there are enough available. 
 Under certain conditions a light will be removed from the atlas and the space it used will be freed to be used by other lights that need it. Every frame it's checked if lights can be added again to the atlas if all conditions below are met:
 The light object is not in an atlas already, the light has its `data.raw.visible` attribute set to `true`, light has its `data.raw.strength` attribute set to be greater than 0.0, light has its `data.raw.cast_shadow` attribute set to `true` and finally the light object it's inside the view frustum.
