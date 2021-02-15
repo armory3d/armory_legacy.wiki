@@ -72,7 +72,7 @@ Assuming there are `4 point lights` visible at the same time at a given scene, t
 
 If not enough tiles could be found because the limit has been reached, the light will be skipped from getting in the atlas and having its shadows rendered until there is enough free space. It is important that this limit is set carefully, mostly because it depends on the hardware limitations imposed by the target you will publish to. 
 
-*If the target device has not enough video memory for the atlas size, the game may crash or soft lock*.
+**Warning: If the target device has not enough video memory for the atlas size, the game may crash or soft lock**.
 
 * #### `Shadow Map Atlas LOD (Experimental)`
 This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which is an experimental feature that it's intended to save space and performance by dynamically changing the size of the required shadow map based on the distance to the camera view frustum. In a nutshell, the closer it is, the higher the resolution. the default shadow map size (`cascade size` and `cubemap size`) is biggest size a shadow map can get when it's closet to the camera, and the minimal size depends on the far distance and subdivisions. The highest detail is located at the near plane distance of the view frustum (and offset-ed a little by the clustering algorithm) and it ends in the far plane.
