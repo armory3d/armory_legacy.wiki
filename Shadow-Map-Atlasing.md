@@ -68,7 +68,7 @@ The tiles needed to add a light to an atlas vary depending of the type of the li
 
 #### A simple case to understand what limit to set:
 
-Assuming there are `4 point lights` visible at the same time at a given scene, then `24 tiles` are needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. 
+Assuming there are 4 `point lights` visible at the same time at a given moment in a scene, then 24 `tiles` will be needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. 
 
 It's worth noticing that point lights require much more space than other type of lights because of the nature of how their shadow maps are rendered. `LOD` can help with this to hopefully reduce the space needed, but it depends on the distribution of lights in the scene.
 
