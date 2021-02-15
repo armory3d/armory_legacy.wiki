@@ -56,24 +56,23 @@ This feature allows choosing between a single shadow map atlas, or multiple atla
 
 These values define the max size of atlases. 
 
-When settings this option, it's important to understand how the atlas is generated, its space is constructed and what to expect:
+Every time a new lights needs to be added to the atlas, a number of free tiles will be assigned to it if there are enough available. 
+Under certain conditions a light will be removed from the atlas and the space it used will be freed to be used by other lights that need it. Every frame it's checked if lights can be added again to the atlas if all conditions below are met:
+The light object is not in an atlas already, the light has its `data.raw.visible` attribute set to `true`, light has its `data.raw.strength` attribute set to be greater than 0.0, light has its `data.raw.cast_shadow` attribute set to `true` and finally the light object it's inside the view frustum.
 
-The atlas initial size will be the selected shadow map size: `cascade size` and `cubemap size` options (if single map is disabled). Every time a new lights needs to be added to the atlas, it will grow by creating more tiles if the limit has not been reached yet. The way it grows it's by adding a new layer of the size of that initial size while keeping the square size. This illustrations shows how it's the growth process, assuming we picked `512` as the shadow map size:
-
-
-![Illustration of how tiles are created](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg "Illustration of how tiles are created")
-
-The max size needed at a given moment is defined by the number of visible lights at the same time in your scene, and the type of lights. The tiles needed will vary depending of the type of the light and cascades:
+The tiles needed to add a light to an atlas vary depending of the type of the light and cascades setting:
 
 |                | Spot lights | Point Lights | Sun      |
 |---------------:|:-----------:|:------------:|:--------:|
 | tiles required |      1      |       6      | Cascades |
 
-#### An example of this:
+#### A common case to understand what limit to set:
 
 Assuming there are `4 point lights` visible at the same time at a given scene, then `24 tiles` are needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. Point lights require much more space than other type of lights because of the nature of how they are their shadow maps are rendered, still `LOD` can help with this to possibly save some space, depending of your scene.
 
-If the limit is reached no more tiles will be created and lights that couldn't get in, generally because not enough tiles could be found, are skipped from rendering shadows until there is enough free space. It is important that this limit is set carefully, mostly because it depends on the hardware limitations imposed by the target you will publish to. If the target device has not enough video memory for the atlas size, the game may crash or soft lock.
+If not enough tiles could be found because the limit has been reached, the light will be skipped from getting in the atlas and having its shadows rendered until there is enough free space. It is important that this limit is set carefully, mostly because it depends on the hardware limitations imposed by the target you will publish to. 
+
+*If the target device has not enough video memory for the atlas size, the game may crash or soft lock*.
 
 * #### `Shadow Map Atlas LOD (Experimental)`
 This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which is an experimental feature that it's intended to save space and performance by dynamically changing the size of the required shadow map based on the distance to the camera view frustum. In a nutshell, the closer it is, the higher the resolution. the default shadow map size (`cascade size` and `cubemap size`) is biggest size a shadow map can get when it's closet to the camera, and the minimal size depends on the far distance and subdivisions. The highest detail is located at the near plane distance of the view frustum (and offset-ed a little by the clustering algorithm) and it ends in the far plane.
