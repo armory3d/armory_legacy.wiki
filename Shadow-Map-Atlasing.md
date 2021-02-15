@@ -66,16 +66,25 @@ The tiles needed to add a light to an atlas vary depending of the type of the li
 |---------------:|:-----------:|:------------:|:--------:|
 | tiles required |      1      |       6      | Cascades |
 
-#### A common case to understand what limit to set:
+#### A simple case to understand what limit to set:
 
-Assuming there are `4 point lights` visible at the same time at a given scene, then `24 tiles` are needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. Point lights require much more space than other type of lights because of the nature of how they are their shadow maps are rendered, still `LOD` can help with this to possibly save some space, depending of your scene.
+Assuming there are `4 point lights` visible at the same time at a given scene, then `24 tiles` are needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. 
+
+It's worth noticing that point lights require much more space than other type of lights because of the nature of how their shadow maps are rendered. `LOD` can help with this to hopefully reduce the space needed, but it depends on the distribution of lights in the scene.
 
 If not enough tiles could be found because the limit has been reached, the light will be skipped from getting in the atlas and having its shadows rendered until there is enough free space. It is important that this limit is set carefully, mostly because it depends on the hardware limitations imposed by the target you will publish to. 
 
 **Warning: If the target device has not enough video memory for the atlas size, the game may crash or soft lock**.
 
 * #### `Shadow Map Atlas LOD (Experimental)`
-This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which is an experimental feature that it's intended to save space and performance by dynamically changing the size of the required shadow map based on the distance to the camera view frustum. In a nutshell, the closer it is, the higher the resolution. the default shadow map size (`cascade size` and `cubemap size`) is biggest size a shadow map can get when it's closet to the camera, and the minimal size depends on the far distance and subdivisions. The highest detail is located at the near plane distance of the view frustum (and offset-ed a little by the clustering algorithm) and it ends in the far plane.
+This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which is an experimental feature that it's intended to save space and performance by dynamically changing the size of the required shadow map based on the distance to the camera view frustum. Explained simply: the closer a light is to the camera, the higher the resolution required. 
+
+The default shadow map size (`cascade size` and `cubemap size`) is the biggest size a shadow map can be, and the smallest size depends on the `LOD Subdivisions`. The highest detail is located at near plane distance of the view frustum (offseted to the front a little because of the clustering algorithm) and it ends with 0 in the far plane.
+
+Details worth mentioning:
+
+* If there is not enough space for a bigger shadow map size, a light will remain with the same shadow map size it currently has until the next check the next frame.
+* All tiles that a light require will be of the same size.
 
 #### simplified visual representation of how LOD works for shadow maps:
 
