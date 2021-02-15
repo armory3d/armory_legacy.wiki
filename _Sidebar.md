@@ -33,6 +33,8 @@
   * [Post-Processing](screen-effects)
   * [Vertex Colors](vertexcolors)
   * [Instancing](instancing)
+  * Shadows 
+     * [Shadow Map Atlasing](shadow_map_atlasing)
 
 * Code
 
