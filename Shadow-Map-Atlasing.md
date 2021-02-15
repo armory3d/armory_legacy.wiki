@@ -36,7 +36,7 @@ Armory offers a code solution to handle shadow map atlases out-of-the-box that w
 
 To enable it you have to activate the toggle button `Shadow Map Atlasing` that it's located under `Render Properties` > `Armory Render Path` > `Shadows`.
 
-![how to enable the option](https://github.com/N8n5h/armory_wiki_images/blob/master/graphics/shadow-map-atlas/where-option.png "How to enable the option")
+![how to enable the option](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/where-option.png "How to enable the option")
 
 Activating it will make available a few different options to better optimize it for the needs of your project and export target, which are explained below:
 
@@ -61,7 +61,7 @@ When settings this option, it's important to understand how the atlas is generat
 The atlas initial size will be the selected shadow map size: `cascade size` and `cubemap size` options (if single map is disabled). Every time a new lights needs to be added to the atlas, it will grow by creating more tiles if the limit has not been reached yet. The way it grows it's by adding a new layer of the size of that initial size while keeping the square size. This illustrations shows how it's the growth process, assuming we picked `512` as the shadow map size:
 
 
-![Illustration of how tiles are created](https://github.com/N8n5h/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg "Illustration of how tiles are created")
+![Illustration of how tiles are created](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg "Illustration of how tiles are created")
 
 The max size needed at a given moment is defined by the number of visible lights at the same time in your scene, and the type of lights. The tiles needed will vary depending of the type of the light and cascades:
 
@@ -80,7 +80,7 @@ This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_de
 
 #### simplified visual representation of how LOD works for shadow maps:
 
-![Simplified visual representation of Frustum View LOD and Culling](https://github.com/N8n5h/armory_wiki_images/blob/master/graphics/shadow-map-atlas/lod.svg)
+![Simplified visual representation of Frustum View LOD and Culling](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/lod.svg)
 
 It's worth noticing how out of view lights have 0 as their shadow map size. This, referred in the solution as `light culling` occurs regardless if LOD is active or not. `light culling` is related to the clustering algorithm, and depends on the calculated radius based on the strength of the lights. This means that the chance of culling a light that is outside of view depends on the strength of the light: The bigger the strength the farther from view it has to be to be culled. This has to do with how the clustering algorithm works.
 
