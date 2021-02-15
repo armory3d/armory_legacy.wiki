@@ -31,8 +31,8 @@ Armory offers a code solution to handle shadow map atlases out-of-the-box that w
 
 ### NOTE: 
 > This feature it's relatively new, and because of that it is disabled by default to provide some stability for projects before it's tested enough. For now you have to opt-in in its usage, and disabling it completely removes the code related to it when compiling.
->
-> At the moment, it's confirmed to work with Krom Windows and Krom Linux. HTML5 was tested and it doesn't work with multiple lights, which introduces artifacts in the shadows.
+
+> At the moment, it's confirmed to work with Krom Windows and Krom Linux. HTML5 was tested and it doesn't work with multiple lights, which introduces artifacts in the shadows. See https://github.com/armory3d/armory/issues/2110
 
 To enable it you have to activate the toggle button `Shadow Map Atlasing` that it's located under `Render Properties` > `Armory Render Path` > `Shadows`.
 
