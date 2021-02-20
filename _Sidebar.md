@@ -57,11 +57,12 @@
 
 * Engine Development
 
+  * [Contribute](contribute)
   * [Architecture](architecture)
+  * [Code Style](Code-Style)
   * [Git Version](gitversion)
   * [Logic Nodes](logicnodes)
   * [Render Path](renderpath)
-  * [Contribute](contribute)
 
 * Remarks
 
