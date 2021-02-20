@@ -115,7 +115,7 @@ For Haxe we follow the code style of Iron, which is specified in [`checkstyle.js
   ```haxe
   /**
   	This docstring explains what foo() does.
-  	You can also use *Markdown*-Syntax here.
+  	You can also use *Markdown* syntax here.
 
   	@param value Description of the `value` parameter 
   	@return Description of the return value
