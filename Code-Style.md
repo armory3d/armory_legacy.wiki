@@ -100,7 +100,7 @@ Armory follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guid
 
 # Haxe
 
-For Haxe we follow the code style of Iron, which is specified in [`checkstyle.json`](https://github.com/armory3d/iron/blob/master/checkstyle.json). The file format is explained in detail [here](https://haxecheckstyle.github.io/docs/haxe-checkstyle/home.html).
+For Haxe the code style is specified in [`checkstyle.json`](https://github.com/armory3d/armory/blob/master/checkstyle.json). The file format is explained in detail [here](https://haxecheckstyle.github.io/docs/haxe-checkstyle/home.html).
 
 - Use `lowerCamelCase` for variable and function names.
 
