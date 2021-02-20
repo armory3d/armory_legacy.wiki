@@ -95,7 +95,7 @@ Armory follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guid
   def foo():
       """This docstring explains what foo() does.
       If it spans multiple lines, put the closing quotes on a new line.
-      """"
+      """
   
 
 # Haxe
