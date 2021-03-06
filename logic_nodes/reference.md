@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2021.2**.*
+*This reference was built for **Armory 2021.3**.*
 
 ---
 ## Node Categories
@@ -2269,10 +2269,24 @@ Custom physics constraint to add to `Add Physics Constarint` node.
 
 ### Pick RB
 
-Pickes the rigid body in the given location using the screen coordinates (2D).
+Picks the rigid body in the given location using the screen coordinates (2D).
+
+**See also:**
+
+- *[`Mask`](#mask)*
 
 
 ![Pick RB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNPickObjectNode.jpg)
+
+**Inputs:**
+
+- `Screen Coords`: the location at which to pick, in screen coordinates
+- `Mask`: a bit mask value to specify which objects are considered
+
+**Outputs:**
+
+- `RB`: the object that was hit
+- `Hit`: the hit position in world coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_pick_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PickObjectNode.hx)
 
