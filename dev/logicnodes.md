@@ -19,9 +19,11 @@ There also exists an [example project for creating logic node libraries](https:/
 
 ## Anatomy of a logic node
 
-Each logic node needs two source files:
+Each logic node consists of two parts:
 
-1. A **Python** file that describes the node's UI and functionality in Blender itself. Here you define the header (title) of the node, it's category (where it is found in the Blender menu) and all of its attributes like input/output sockets and various properties the user can set in the node UI. If you add [properties](https://docs.blender.org/api/2.83/bpy.props.html) called `property0` - `property9` to the node, those properties are accessible during the node's execution while running the game.
+1. A **Python** class that describes the node's UI and functionality in Blender itself. Here you define the header (title) of the node, it's category (where it is found in the Blender menu) and all of its attributes like input/output sockets and various properties the user can set in the node UI. If you add [properties](https://docs.blender.org/api/2.83/bpy.props.html) called `property0` - `property9` to the node, those properties are accessible during the node's execution while running the game.
+
+   For bigger libraries it is recommended to put each class in a different Python file and create Python packages if the library consists of multiple node categories. Each logic node Python file name should start with with the prefix `LN_` and each [`bl_idname`](https://docs.blender.org/api/2.83/bpy.types.Node.html?highlight=bl_idname#bpy.types.Node.bl_idname) attribute of a logic node ***must*** start with `LN` (without an underscore). The rest of the `bl_idname` attribute must be the same as the class name used in the Haxe part of the node.
 
    **Helpful links:**
    - [Blender API Documentation: `bpy.types.Node`](https://docs.blender.org/api/2.83/bpy.types.Node.html)
@@ -48,7 +50,7 @@ Next, we will create the logic node definition for Blender.
 
 To do so, we have to create a file named `blender.py` in `Libraries/mynodes` folder. Armory automatically picks this file up once the library is loaded. 
 
-Define a simple node with single in/out socket like the one in the example below.
+Define a simple node with single in/out socket like the one in the example below. This is the content of `blender.py`:
 
 ```py
 from bpy.types import Node
@@ -63,23 +65,39 @@ class TestNode(ArmLogicTreeNode):
     bl_idname = 'LNTestNode'
     bl_label = 'Test'
 
-    # Register this custom node into the `Action` category
-    arm_category = 'Action'
-
     # Use this as a tooltip in the add node menu.
     # If `bl_description` does not exist, the docstring of this node is used instead.
     bl_description = 'This is a test node'
 
+    # The category in which this node is listed in the user interface
+    arm_category = 'Custom Nodes'
+
+    # Set the version of this node. If you update the node's Python
+    # code later, increment this version so that older projects get
+    # updated automatically.
+    # See https://github.com/armory3d/armory/wiki/logicnodes#node-versioning
+    arm_version = 0
+
     def init(self, context):
         self.add_input('ArmNodeSocketAction', 'In')
         self.add_output('ArmNodeSocketAction', 'Out')
+
+
+def register():
+    """This function is called when Armory loads this library."""
+
+    # Add a new category of nodes in which we will put the TestNode.
+    # This step is optional, you can also add nodes to Armory's default
+    # categories.
+    add_category('Custom Nodes', icon='EVENT_C')
+
+    # Register the TestNode
+    TestNode.on_register()
 ```
 
 Restarting Blender and loading the project again, the new logic node is available for placement.
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/dev/logicnodes/0.png)
-
-Each logic node Python file name should start with with the prefix `LN_` and each [`bl_idname`](https://docs.blender.org/api/2.83/bpy.types.Node.html?highlight=bl_idname#bpy.types.Node.bl_idname) attribute of a logic node ***must*** start with `LN` (without an underscore). The rest of the `bl_idname` attribute must be the same as the class name used in the Haxe part of the node.
 
 
 ### Python API
