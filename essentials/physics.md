@@ -4,11 +4,17 @@
 
 * [Introduction](#introduction)
 * [Rigid bodies](#rigid-bodies)
-  * [Creating a rigid body](#creating-a-rigid-body)
+  * [Rigid body configuration](#rigid-body-configuration)
   * [Basics of moving a rigid body](#basics-of-moving-a-rigid-body)
+  * [`RigidBody` API Explained](#basics-of-moving-a-rigid-body)
 * [Static bodies](#static-bodies)
   * [Creating a static body](#creating-a-static-body)
-* [Soft bodies](#soft-bodies)
+* [Trigger bodies](#trigger-bodies)
+  * [Creating a trigger body](#creating-a-trigger-body)
+* [Ray cast](#raycast)
+* [Physics World](#physics-world)
+* [Vehicle simulations](#vehicle-simulations)
+* [Soft Bodies](#soft-bodies)
   * [Creating a soft body](#creating-a-soft-body)
 * [Cloth simulation](#cloth-simulation)
   * [Creating cloth simulation](#creating-cloth-simulation)
@@ -27,13 +33,45 @@ To pick active physics engine, set `Armory Project - Modules - Physics Engine` p
 
 ## Rigid bodies
 
-### Creating a rigid body
+A rigid body is a type of body that can be used to simulate physical interactions between solid bodies.
+
+![Rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/gravity.gif "The wonder of gravity")
+
+To start using physics simulations in Armory it's the same as in doing it Blender, by simply selecting the object that will participate in the physic simulation, then go to the `Physics properties` tab on the `Properties` and click on the `Rigid Body` object.
+
+![Enabling rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/enabling-rigid-body.gif)
+
+If you hit Play (default F5), the object should be immediately free falling out of view
+
+![Free falling demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/fall-ground.gif)
+
+If this doesn't happen for whatever reason, you may want to give the [`troubleshoot` section a look](#common-pitfalls--troubleshoot).
+
+When you enable rigid body on an object, you will notice an array of options to configure it will appear:
+
+### Rigid body configuration
+
+#### Type
+There are two types of rigid bodies, `Active` and `Passive`. This options allows setting what role has a rigid body in the simulation.
+`Active` rigid bodies are affected by gravity by default (like you might have noticed earlier), whereas `Passive` rigid bodies are not. `Active` are mostly used for physics objects that must be controlled through physics interactions (e.g. a character or a car), and `Passive` may be used for objects that are not controlled by physics and can interact with `Active` rigid bodies (e.g. a platform or a wall).
 
 ### Basics of moving a rigid body
+
+### `RigidBody` API explained
 
 ## Static bodies
 
 ### Creating a static body
+
+### Trigger bodies
+
+### Creating a trigger body
+
+### Raycast
+
+### Physics World
+
+### Vehicle body
 
 ## Soft bodies
 
@@ -47,11 +85,11 @@ To pick active physics engine, set `Armory Project - Modules - Physics Engine` p
 
 ### Wrong scale / rotations may break simulations
 
-Make sure your Blender **objects** that do interact in physics simulations like rigid bodies or static bodies always have scale of (1.0, 1.0, 1.0) and rotation of (0.0, 0.0, 0.0) inside of Blender:
+Make sure your Blender **objects** that interact in physics simulations always have scale of (1.0, 1.0, 1.0) (rotation and location may be arbitrary) inside of Blender:
 
 ![How to check scale and rotation in blender]()
 
-You can always apply rotation and scale from within Blender by selecting the object, opening the `Object` menu entry and then navigating to `Apply` and then clicking on `Rotation & Scale`, or simply hitting the shortcut `Ctrl + A` and then hitting the `o` key or simply selecting the option from the floating menu.
+You can always apply the scale from within Blender by selecting the object, opening the `Object` menu entry and then navigating to `Apply` and then clicking on `Scale`, or simply hitting the shortcut `Ctrl + A` and then hitting the `s` key or simply selecting the option from the floating menu.
 
 ![location of apply rotation and scale option]()
 
