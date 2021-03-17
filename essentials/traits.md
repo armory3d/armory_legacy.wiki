@@ -54,27 +54,19 @@ As the scene is being built asynchronously, `onInit` events can get called at a 
 
 For scripts, it is possible to pass parameters or set script properties directly from Blender. This makes it easy to create a variation of objects that share the same trait while having different parameters for it.
 
-Variables that should be visible in Blender have to be preceded with `@prop` [metadata](https://haxe.org/manual/lf-metadata.html) in a separate line in the source code.
+Variables that should be visible in Blender have to be preceded with `@prop` [metadata](https://haxe.org/manual/lf-metadata.html) in the source code.
 
 **Please note that only variables declared with the `var` keyword are supported!** Using `final` does not work as the properties are set via [Haxe's Reflection API](https://api.haxe.org/Reflect.html) at the start of the game after trait construction.
 
 ### Supported Property Types
 The following data types are supported:
-- Primitive:
-  - `Int`
-  - `Float`
-  - `Boolean`
-- `String`
-- Object data types
-  - [`iron.object.Object`](https://armory3d.org/api/iron/object/Object.html)
-  - [`iron.object.CameraObject`](https://armory3d.org/api/iron/object/CameraObject.html)
-  - [`iron.object.LightObject`](https://armory3d.org/api/iron/object/LightObject.html)
-  - [`iron.object.MeshObject`](https://armory3d.org/api/iron/object/MeshObject.html)
-  - [`iron.object.SpeakerObject`](https://armory3d.org/api/iron/object/SpeakerObject.html)
-- Float vectors:
-  - [`iron.math.Vec2`](https://armory3d.org/api/iron/math/Vec2.html)
-  - [`iron.math.Vec3`](https://armory3d.org/api/iron/math/Vec3.html)
-  - [`iron.math.Vec4`](https://armory3d.org/api/iron/math/Vec4.html)
+| Primitive/basic types | Iron object types | Iron float vectors |
+| --- | --- | --- |
+| `Int` | [`iron.object.Object`](https://armory3d.org/api/iron/object/Object.html) | [`iron.math.Vec2`](https://armory3d.org/api/iron/math/Vec2.html) |
+| `Float` | [`iron.object.CameraObject`](https://armory3d.org/api/iron/object/CameraObject.html) | [`iron.math.Vec3`](https://armory3d.org/api/iron/math/Vec3.html)
+| `Boolean` | [`iron.object.LightObject`](https://armory3d.org/api/iron/object/LightObject.html) | [`iron.math.Vec4`](https://armory3d.org/api/iron/math/Vec4.html)
+| `String` | [`iron.object.MeshObject`](https://armory3d.org/api/iron/object/MeshObject.html) | |
+| | [`iron.object.SpeakerObject`](https://armory3d.org/api/iron/object/SpeakerObject.html) | |
 
 ### Properties Example
 ```haxe
@@ -88,34 +80,22 @@ import iron.math.Vec4;
 
 class MyTrait extends iron.Trait {
 	// Primitive data types
-	@prop
-	var intValue: Int = 40; // Type annotations are possible, but only required when no initial value is given.
-	@prop
-	var floatValue = 3.14;
-	@prop
-	var stringValue = "Hello world!";
-	@prop
-	var booleanValue = true;
+	@prop var intValue: Int = 40; // Type annotations are possible, but only required when no initial value is given.
+	@prop var floatValue = 3.14;
+	@prop var stringValue = "Hello world!";
+	@prop var booleanValue = true;
 
 	// Object data types
-	@prop
-	var objValue: iron.object.Object; // Object types need type annotations to be recognized
-	@prop
-	var camObjValue: CameraObject; // The type can be imported...
-	@prop
-	var lightObjValue: iron.object.LightObject; // .. or not, both will work
-	@prop
-	var meshObjValue: iron.object.MeshObject;
-	@prop
-	var speakerObjValue: iron.object.SpeakerObject;
+	@prop var objValue: iron.object.Object; // Object types need type annotations to be recognized
+	@prop var camObjValue: CameraObject; // The type can be imported...
+	@prop var lightObjValue: iron.object.LightObject; // .. or not, both will work
+	@prop var meshObjValue: iron.object.MeshObject;
+	@prop var speakerObjValue: iron.object.SpeakerObject;
 
 	// Vector data types
-	@prop
-	var vector2DValue: Vec2 = new Vec2(0.2, 0.5); // Initialization possible...
-	@prop
-	var vector3DValue: Vec3; //... but not required
-	@prop
-	var vector4DValue = new Vec4(1, 2, 3, 4);
+	@prop var vector2DValue: Vec2 = new Vec2(0.2, 0.5); // Initialization possible...
+	@prop var vector3DValue: Vec3; //... but not required
+	@prop var vector4DValue = new Vec4(1, 2, 3, 4);
 
 	// Not visible in Blender, `@prop` is missing
 	var notVisibleValue = 0.0;
@@ -132,11 +112,12 @@ This example results in the following image:
 ### Warnings
 If Armory detects invalid `@prop` declarations, warnings will get displayed:
 
-![Trait properties warnings](https://github.com/armory3d/armory_wiki_images/raw/master/essentials/traits/traits_warnings.png)
-- Every `@prop` statement must have a following variable declaration
-- The property type must be supported (see [Supported property types](#supported-property-types))
-- The property must be syntactically correct
-- Static properties are allowed but not good style as multiple objects can write to the same static property, resulting in different results depending on the internal initialization order of the traits
+![Trait properties warnings](https://github.com/armory3d/armory_wiki_images/raw/master/essentials/traits/traits_warnings.jpg)
+- The property type must be supported (see [Supported property types](#supported-property-types)).
+- The property must be syntactically correct.
+- If the property has no type annotation and the type is infered from the given default value, the default value must be a constant literal or a constructor expression (using the `new` keyword).
+- Static properties are allowed but strongly discouraged. Multiple objects can write to the same static property, resulting in different results depending on the internal initialization order of the traits.
+- Final or inline properties are not allowed.
 
 ## Folder Organisation
 
