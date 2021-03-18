@@ -37,7 +37,7 @@ A rigid body is a type of body that can be used to simulate physical interaction
 
 ![Rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/gravity.gif "The wonder of gravity")
 
-To start using rigid body simulations in Armory, they have to be enabled for Blender first. To do so, simply select the object that will interact in the physic simulation, then go to the `Physics properties` tab, on the `Properties` editor, and click on the `Rigid Body` object.
+To start using rigid body simulations in Armory, they have to be enabled for Blender first. To do so, simply select the object that will interact in the physic simulation, then go to the `Physics properties` tab, on the `Properties` editor, and click on the `Rigid Body` button.
 
 ![Enabling rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/enabling-rigid-body.gif)
 
