@@ -19,7 +19,7 @@
 * [Cloth simulation](#cloth-simulation)
   * [Creating cloth simulation](#creating-cloth-simulation)
 * [ Common pitfalls / troubleshoot](#common-pitfalls--troubleshoot)
-  * [Wrong scale / rotations may break simulations](#wrong-scale--rotations-may-break-simulations)
+  * [Wrong scale may break simulations](#wrong-scale-may-break-simulations)
 
 ## Introduction
 
@@ -41,7 +41,7 @@ To start using rigid body simulations in Armory, they have to be enabled for Ble
 
 ![Enabling rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/enabling-rigid-body.gif)
 
-If you hit `Play` (default F5), the object should be immediately free falling out of view
+If you hit `Play` (default F5), the object should be immediately free falling out of view:
 
 ![Free falling demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/fall-ground.gif)
 
@@ -89,9 +89,9 @@ There are two roles or types of rigid bodies, `Active` and `Passive`.
 
 ## Common pitfalls / troubleshoot
 
-### Wrong scale / rotations may break simulations
+### Wrong scale may break simulations
 
-Make sure your Blender **objects** that interact in physics simulations always have scale of (1.0, 1.0, 1.0) (rotation and location may be arbitrary) inside of Blender:
+Make sure your Blender **objects** that interact in physics simulations always have scale of (1.0, 1.0, 1.0) inside of Blender. Rotation and location may be arbitrary.
 
 ![How to check scale and rotation in blender]()
 
