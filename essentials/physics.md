@@ -41,19 +41,23 @@ To start using rigid body simulations in Armory, they have to be enabled for Ble
 
 ![Enabling rigid body demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/enabling-rigid-body.gif)
 
-If you hit Play (default F5), the object should be immediately free falling out of view
+If you hit `Play` (default F5), the object should be immediately free falling out of view
 
 ![Free falling demonstration](https://github.com/armory3d/armory_wiki_images/blob/master/physics/fall-ground.gif)
 
-If this doesn't happen for whatever reason, you may want to give the [`troubleshoot` section a look](#common-pitfalls--troubleshoot).
+If this doesn't occur for any reason, you may want to give the [`troubleshoot` section a look](#common-pitfalls--troubleshoot).
 
-When you enable rigid body on an object, you will notice an array of options to configure it will appear:
+After you click `Rigid Body`, you will notice that an array of options will appear. These options allow configuring rigid bodies and are explained in details below:
 
 ### Rigid body configuration
 
 #### Type
-There are two types of rigid bodies, `Active` and `Passive`. This options allows setting what role has a rigid body in the simulation.
-`Active` rigid bodies are affected by gravity by default (like you might have noticed earlier), whereas `Passive` rigid bodies are not. `Active` are mostly used for physics objects that must be controlled through physics interactions (e.g. a character or a car), and `Passive` may be used for objects that are not controlled by physics and can interact with `Active` rigid bodies (e.g. a platform or a wall).
+
+This options allows setting what role has a rigid body in the simulation. There are two roles or types of rigid bodies, `Active` and `Passive`. 
+
+* `Active` are mostly used for physics objects that must be controlled through physics interactions (e.g. a character or a car). They are affected by gravity by default.
+
+* `Passive` rigid bodies may be used for objects that are not controlled by physics and should interact with `Active` rigid bodies (e.g. a platform or a wall). They are not affected by gravity by default.
 
 ### Basics of moving a rigid body
 
