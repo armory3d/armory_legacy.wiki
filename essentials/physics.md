@@ -21,6 +21,7 @@
 * [ Common pitfalls / troubleshoot](#common-pitfalls--troubleshoot)
   * [Wrong scale may break simulations](#wrong-scale-may-break-simulations)
 
+
 ## Introduction
 
 Armory is designed to work with any physics engine. Internally, a glue code is written which binds the physics simulation. This lets you pick the most suitable physics engine depending on project needs and makes Armory future-proof.
@@ -30,6 +31,8 @@ If no rigid body is detected in the scene, Armory skips including the physics mo
 By default, Armory is configured to use a full featured [Bullet physics](https://github.com/armory3d/haxebullet). If lighter engine is sufficient, [Oimo physics](https://github.com/armory3d/oimo_module) is provided. With Oimo, triangle mesh shapes are approximated using convex hulls.
 
 To pick active physics engine, set `Armory Project - Modules - Physics Engine` property.
+
+---
 
 ## Rigid bodies
 
@@ -65,27 +68,43 @@ There are two roles or types of rigid bodies, `Active` and `Passive`.
 
 ### `RigidBody` API explained
 
+---
+
 ## Static bodies
 
 ### Creating a static body
+
+---
 
 ### Trigger bodies
 
 ### Creating a trigger body
 
+---
+
 ### Raycast
+
+---
 
 ### Physics World
 
+---
+
 ### Vehicle body
+
+---
 
 ## Soft bodies
 
 ### Creating a soft body
 
+---
+
 ## Cloth simulation
 
 ### Creating cloth simulation
+
+---
 
 ## Common pitfalls / troubleshoot
 
