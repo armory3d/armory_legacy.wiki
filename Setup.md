@@ -43,14 +43,32 @@ If an environment variable `VISUAL` is set, the editor is selected from the path
 If both variables do not exist, the operating system tries to choose the correct editor itself.
 
 ### VS Code | Kode Studio (recommended)
-- Download [Visual Studio Code](https://code.visualstudio.com/) + [Kha Extension pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack) or [Kode Studio](https://github.com/Kode/KodeStudio/releases).
-- Point `Code Editor Executable` to the executable file of your installed copy.
-- Inside VS code, make sure your paths are setup properly for the extensions:
+- Download and install [Visual Studio Code](https://code.visualstudio.com/) and the [Kha Extension pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack) or [Kode Studio](https://github.com/Kode/KodeStudio/releases).
+- Point `Code Editor Executable` to the executable file of your installed copy:
+  1. Open Armory addon's settings on the Blender Settings.
+  2. Toggle `Show advanced` if it's disabled.
+  3. Select the `VS Code | Kode Studio` option in the `Code Editor` dropdown.
+  4. Point to where the vs code executable is.
+    * For Windows, it may be in one of the following directories, depending of the version you have installed:
+      ```C:\Program Files (x86)\Microsoft VS Code\```,
+      ```C:\Program Files\Microsoft VS Code\```,
+      ```C:\Users\{UserName}\AppData\Local\Programs\Microsoft VS Code\```.
+    * For Linux, by default it's installed in ```/usr/bin/code``` or ```snap/bin/code``` if you are using snap. You can check the install dir  by running ```which code``` or ```whereis code``` on the terminal.
+
+    ![Setting up VS Code](https://github.com/armory3d/armory_wiki_images/blob/master/setup/code.gif "Setting up VS Code, as seen on Linux")
+ 
+- Then, make sure the next three paths are setup properly in Visual Studio Code's Settings after installing the `Kha Extension Pack`:
   ```
   "haxe.executable": "ArmorySDK/Kha/Tools/haxe/haxe-linux64",
   "kha.khaPath": "ArmorySDK/Kha",
   "krom.kromPath": "ArmorySDK/Krom"
   ``` 
+  To do so: 
+  1) Open the command palette by pressing F1.
+  2) Then type `Preferences: Open Settings (JSON)` to bring up the option.
+  3) Click the option and paste the above paths at the end of the file inside the brackets. 
+  4) Make sure to modify the paths so they point correctly to where the SDK with the specified subfolder is for each.
+  
 
 ### Sublime Text
 - Download [Sublime Text](https://www.sublimetext.com/) + (optional) [Haxe Bundle](https://packagecontrol.io/packages/Haxe) from Sublime's [PackageControl](https://packagecontrol.io/installation)
