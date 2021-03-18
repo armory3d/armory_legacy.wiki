@@ -53,7 +53,9 @@ After you click `Rigid Body`, you will notice that an array of options will appe
 
 #### Type
 
-This options allows setting what role has a rigid body in the simulation. There are two roles or types of rigid bodies, `Active` and `Passive`. 
+Allow defining what role in the simulation a rigid body has. 
+
+There are two roles or types of rigid bodies, `Active` and `Passive`. 
 
 * `Active` are mostly used for physics objects that must be controlled through physics interactions (e.g. a character or a car). They are affected by gravity by default.
 
