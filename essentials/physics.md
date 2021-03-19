@@ -50,13 +50,13 @@ If you hit `Play` (default F5), the object should be immediately free falling ou
 
 If this doesn't occur for any reason, you may want to give the [`troubleshoot` section a look](#common-pitfalls--troubleshoot).
 
-### Types of rigid bodies
+## Types of rigid bodies
 
-## Dynamic
+### Dynamic
 
 Fully simulated physical interactions with other rigid bodies. They are affected by gravity by default.
 
-## Static
+### Static
 
 Objects that don't move during physical interactions with dynamic or kinematic rigid bodies. Not affected by gravity whatsoever.
 
@@ -64,11 +64,11 @@ Objects that don't move during physical interactions with dynamic or kinematic r
 
 Objects that are controlled and animated during physical interactions. They are not affected by the physical simulations themselves, but can affect other rigid bodies.
 
-### Rigid body configuration
+## Rigid body configuration
 
 After you click `Rigid Body`, you will notice that an array of options will appear. These options allow configuring rigid bodies and are explained in details below:
 
-#### Type
+### Type
 
 Allow controlling the [type](#types-of-rigid-bodies) of the rigid body when exporting. 
 
@@ -76,17 +76,25 @@ Allow controlling the [type](#types-of-rigid-bodies) of the rigid body when expo
 
 * `Passive` makes the rigid body to be exported as `Static` if `Animated` is disabled.
 
-#### Mass
+### Settings 
 
-How much the rigid body "weighs". Important for simulations where more realism is expected, like realistic car movement using vehicle physics. If set to `0`, the rigid body will be exported as `Static` or `Kinematic` depending of other options.
+##### Mass
 
-#### Dynamic
+How much the rigid body "weighs". Important for simulations where more realism is expected, like realistic car movement using vehicle physics.
+
+##### Dynamic
 
 Controls whether the rigid body is `Static` when exporting. If disabled, rigid body will be exported as `Static` instead of `Dynamic` if `Animated` is disabled.
 
-#### Animated
+##### Animated
 
 Controls whether the rigid body is exported as `Kinematic`.
+
+### Collisions
+
+#### Shape
+
+Definition of the shape of the rigid body for the physical simulations. Can be either a primitive: `Box`, `Sphere`, `Capsule`, `Cylinder`, `Cone`, which are much better for performance, or `Mesh` or `Convex Hull` which are more precise on the shape. 
 
 ### Basics of moving a rigid body
 
