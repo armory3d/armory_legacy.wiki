@@ -1,1 +1,0 @@
-![](https://www.youtube.com/watch?v=OSKzDGNntkA&t=214s)Not many tutorials on how to build APK with Armory 3D so I made my own... But this tutorial is designed to show you how to build APK fast and without leaving blender. IMPORTANT: THIS TUTORIAL IS NOT FOR BUILDING REALESE APK. The APK file is not signed and I will make another video on this subject.
