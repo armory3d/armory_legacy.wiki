@@ -1,1 +1,0 @@
-[Full Armory 3d mobile game tutorial series.](https://www.youtube.com/playlist?list=PLWGY0ivGwOKJdtN9g1Pk4XR18oZVAZk6V)
