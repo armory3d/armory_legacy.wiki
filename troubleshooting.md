@@ -12,6 +12,7 @@
 
 ### General
 
+- If the build fails without an error message, please ensure that there is no file in the build folder `[YourProject]/build[ProjectName]` that is locked by another program.
 - For old graphics cards, create a `Mobile` path in `Properties - Render - Armory Render Path`.
 - When naming folders/files for the SDK path and the individual projects files (.blend files), prefer only unaccented alphabetical letters `A-Z`, forbidden characters in folder and file names such as `[]` can cause issues too.
 - If you have conflicts with data not updating correctly when launching your build, like textures not showing correctly, wrong normal/normal map, meshes not updating properly, etc., try cleaning the build cache by clicking the `Clean` button (see image below) that is next to the `Play` one in `Properties > Render > Armory Player`. If this doesn't solve the issue try disabling `Cache Build` in the `Armory Project` panel and try again.
