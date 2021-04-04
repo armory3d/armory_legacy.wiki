@@ -113,6 +113,22 @@ We can observe the difference between convex hull and mesh by just running a sim
 |-|-|
 |![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/mesh.gif)|![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/convex_hull.gif)|
 
+#### Surface Response
+
+##### Friction
+
+Resistance of the object to movement.
+
+Default friction (0.5) for the dynamic rigid body and the static one:
+
+![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/default-friction.gif)
+
+Note that other object's friction value affect the simulation, for example:
+
+Default friction (0.5) for the dynamic rigid body and 0.0 for the static one:
+
+![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/frictionless.gif)
+
 ### Basics of moving a rigid body
 
 ### `RigidBody` API explained
