@@ -96,6 +96,23 @@ Controls whether the rigid body is exported as `Kinematic`.
 
 Definition of the shape of the rigid body for the physical simulations. Can be either a primitive: `Box`, `Sphere`, `Capsule`, `Cylinder`, `Cone`, which are much better for performance, or `Mesh` or `Convex Hull` which are more precise on the shape. 
 
+Visual representations of primitives in Blender:
+|Box|Sphere|Capsule|Cylinder|Cone|
+|---|---|---|---|---|
+|<img src="https://github.com/armory3d/armory_wiki_images/blob/master/physics/box.png" width="325" height="160">|<img src="https://github.com/armory3d/armory_wiki_images/blob/master/physics/sphere.png" width="325" height="160">|<img src="https://github.com/armory3d/armory_wiki_images/blob/master/physics/capsule.png" width="325" height="160">|<img src="https://github.com/armory3d/armory_wiki_images/blob/master/physics/cylinder.png" width="325" height="160">|<img src="https://github.com/armory3d/armory_wiki_images/blob/master/physics/cone.png" width="325" height="160">|
+
+Non-primitives don't have a visual representation in Blender, but they are mostly based around the original mesh. For [convex hull](https://en.wikipedia.org/wiki/Convex_hull), a new mesh is generated at runtime which is a simplification of the original mesh, and it may look like something like this more or less, at least its outline:
+
+![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/convex_hull.png)
+
+Unlike convex hull, for mesh there is no simplified custom mesh generation, so it's imperative that you create a simplified and maybe even low poly version of the original mesh, to avoid major performance drops. 
+
+We can observe the difference between convex hull and mesh by just running a simple physical interaction test:
+
+|Mesh|Convex hull|
+|-|-|
+|![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/mesh.gif)|![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/convex_hull.gif)|
+
 ### Basics of moving a rigid body
 
 ### `RigidBody` API explained
