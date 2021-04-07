@@ -117,17 +117,27 @@ We can observe the difference between convex hull and mesh by just running a sim
 
 ##### Friction
 
-Resistance of the object to movement.
+Resistance of the object to movement. Note that other object's friction value affects the result.
 
 Default friction (0.5) for the dynamic rigid body and the static one:
 
 ![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/default-friction.gif)
 
-Note that other object's friction value affect the simulation, for example:
-
 Default friction (0.5) for the dynamic rigid body and 0.0 for the static one:
 
 ![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/frictionless.gif)
+
+##### Bounciness
+
+Tendency to bounce after collision. The greater the value, the more elastic. Note that other object's bounciness value affects the result.
+
+0.75 for both the dynamic rigid body and the static one:
+
+![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/bounciness.gif)
+
+0.25 for both the dynamic rigid body and the static one:
+
+![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/small_bounce.gif)
 
 ### Basics of moving a rigid body
 
