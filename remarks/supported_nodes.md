@@ -10,8 +10,8 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 ### Shader
 | Node name | Blender Identifier | Supported | Additional information |
 | --- | --- | --- | --- |
-| Principled BSDF | `BSDF_PRINCIPLED` | 🔵 | Not all sockets yet |
-| Mix Shader | `MIX_SHADER` | ✔ | |
+| Principled BSDF | `BSDF_PRINCIPLED` | 🔵 | Not all sockets are supported |
+| Mix Shader | `MIX_SHADER` | ✔ | There is currently no blending between normals |
 | Add Shader | `ADD_SHADER` | ✔ | |
 | Diffuse BSDF | `BSDF_DIFFUSE` | ✔ | |
 | Glossy BSDF | `BSDF_GLOSSY` | ✔ | |
@@ -22,6 +22,11 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Transparent BSDF | `BSDF_TRANSPARENT` | ✔ | |
 | Velvet BSDF | `BSDF_VELVET` | 🔵 | |
 | Subsurface Scattering | `SUBSURFACE_SCATTERING` | 🔵 | |
+| Refraction BSDF | `BSDF_REFRACTION` | ❌ | |
+| Specular | `EEVEE_SPECULAR` | ❌ | |
+| Principled Volume | `PRINCIPLED_VOLUME` | ❌ | |
+| Volume Absorption | `VOLUME_ABSORPTION` | ❌ | |
+| Volume Scatter | `VOLUME_SCATTER` | ❌ | |
 
 ### Input
 | Node name | Blender Identifier | Supported | Additional information |
@@ -40,6 +45,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | UV Map | `UVMAP` | ✔ | |
 | Value | `VALUE` | ✔ | |
 | Vertex Color | `VERTEX_COLOR` | ✔ | |
+| Volume Info | `VOLUME_INFO` | ❌ | |
 
 ### Output
 | Node name | Blender Identifier | Supported | Additional information |
