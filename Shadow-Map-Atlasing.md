@@ -19,8 +19,8 @@
   * [Shadow Map Atlas LOD](#shadow-map-atlas-lod-experimental)
   * [LOD Subdivisions](#lod-subdivisions)
 * [Debugging](#debugging)
-  
-  
+
+---
 
 ## Introduction
 
@@ -47,6 +47,8 @@ Yet atlasing has a few flaws that are worth mentioning:
 * No wrapping textures. This complicates determining UV coordinates and computing PCF for point lights.
 * A complicated code solution may be needed to manage the atlases if it's expected the scene dynamic.
 
+---
+
 ## How to use
 
 * ### Enabling shadow map atlasing
@@ -60,6 +62,8 @@ When the option is enabled, Armory will automatically take care of the managemen
 ### Caveats
 
 > To keep scenes dynamic, there are a few caveats that you need to be aware when designing your scene light placement.
+
+---
 
 ## Configuration
 
@@ -132,6 +136,8 @@ Also be aware that view culling is not the same as occlusion culling, so all lig
 * #### `LOD Subdivisions`
 
 This option allows controlling the number of subdivisions of LOD, for better personalization of it. The ideal configuration depends on how far the far plane distance of the camera is, and/or if there are some noticeable pops in quality because of it. Be aware that the more subdivisions the more performance it may take to handle them, because of how the algorithm to find free tiles work.
+
+---
 
 ## Debugging
 
