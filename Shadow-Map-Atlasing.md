@@ -1,56 +1,62 @@
 # Shadow Map Atlasing
 
+### NOTE: 
+> This feature it's relatively new, and because of that it is disabled by default to provide some stability for projects before it's tested enough. By keeping it disabled, the code related to it gets completely removed when compiling.
+
 ## Introduction
 
 * ### What are shadow maps
 
-Like most modern game engines, Armory employs [shadow maps](https://en.wikipedia.org/wiki/Shadow_mapping) to draw shadows in a scene. This technique, simply put, it's the process of utilizing images, known as depth maps, to determine what it's lit and what is occluded when rendering the final image. This technique it's really efficient to draw shadows but it has a few different problems and limitations.
+Like most modern game engines, Armory employs [shadow maps](https://en.wikipedia.org/wiki/Shadow_mapping) to draw shadows in a scene. This technique, simply put, it's the process of utilizing images, known as depth maps, to determine what it's lit and what is occluded when rendering the final image. It's a really efficient way to draw convincing shadows but it has a few different drawbacks and limitations.
 
 * ### Limited dynamic scenes
 
-One of the problems with shadow maps is that it's difficult to optimize it for a considerable number of lights in a way that doesn't limit a scene's dynamism. Relatively new and recent graphics API versions do offer tools to get around this problem, but relying on them would mean losing support for old targets just to solve this. Instead, another approach is to use a technique called **shadow map atlasing**. This was paired with [clustered shading](clustered_shading) to solve the original problem in a different way.
+One of the problems with shadow maps is that it's difficult to optimize it for a considerable number of lights in a way that doesn't limit a scene. Newer versions of graphics API(s) offer tools to get around this problem at the cost of losing support of older targets. 
+
+So instead, an alternative is to use a solution called **shadow map atlasing**, which paired with [clustered shading](clustered_shading) allows solving the original problem without updating.
 
 * ### What is shadow map atlasing and why it was chosen
 
-Atlasing can be defined as the process of grouping multiple textures into one or several big textures. For this case, atlasing of shadow maps refers to the process of rendering different shadow maps into the same big texture or shadow map atlas.
+Atlasing can be defined as the process of grouping multiple textures into one or several big textures. In this case, related shadow maps get grouped together into the same big texture or **shadow map atlas**.
 
 This approach has a few benefits: 
-* First and most importantly, it solves the limitation described earlier by simply getting around it, since for the shader part the atlas is just a simple texture which can be handled normally.
-* Secondly, it may see a performance increase since the number of texture switches it's considerably reduced.
+* First and most importantly, it solves the limitation described earlier by simply getting around it, since for the shader part the atlas is just an UV calculation and a simple texture lookup.
+* Secondly, it may see a performance increase since the number of texture switches it's considerably reduced, depending on the target.
 
-Yet atlasing has a few flaws that are worth mentioning just for completion: 
-* In order to determine the UV coordinates in the atlas a few GPU cycles are wasted. This gets worsen when dealing with point lights, which requires transforming from multiple different faces.
-* No wrapping textures. This complicates determining some UV coordinates for point lights.
-* A complicated code solution may be needed to manage the atlases if it's expected to keep lights and scenes dynamic.
+Yet atlasing has a few flaws that are worth mentioning: 
+* In order to determine the UV coordinates in the atlas a few GPU cycles have to be wasted. This gets worsen when dealing with point lights, which require custom cubemap look ups.
+* No wrapping textures. This complicates determining UV coordinates and computing PCF for point lights.
+* A complicated code solution may be needed to manage the atlases if it's expected the scene dynamic.
 
 ## How to use shadow map atlasing in your project
 
 * ### Using shadow map atlases
 
-Armory offers a code solution to handle shadow map atlases out-of-the-box that when enabled will automatically take care of the management of lights that affect the active scene and consequently their shadow maps. Because of the dynamic nature of scenes, it requires taking some considerations when lighting the scene, mostly because it's expected that the code solution don't impose certain limitations on the scene from the get-go.
-
-### NOTE: 
-> This feature it's relatively new, and because of that it is disabled by default to provide some stability for projects before it's tested enough. For now you have to opt-in in its usage, and disabling it completely removes the code related to it when compiling.
-
-> At the moment, it's confirmed to work with Krom Windows and Krom Linux. HTML5 was tested and it doesn't work with multiple lights, which introduces artifacts in the shadows. See https://github.com/armory3d/armory/issues/2110
-
-To enable it you have to activate the toggle button `Shadow Map Atlasing` that it's located under `Render Properties` > `Armory Render Path` > `Shadows`.
+Armory can handle shadow map atlases out-of-the-box for you by simply toggling the `Shadow Map Atlasing` option in `Render Properties` > `Armory Render Path` > `Shadows`.
 
 ![how to enable the option](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/where-option.png "How to enable the option")
+
+When the option is enabled, Armory will automatically take care of the management of lights that affect the active scene and consequently their shadow maps. 
+
+#### To keep scenes dynamic, there are a few caveats that you need to be aware when designing your scene light placement.
 
 Activating it will make available a few different options to better optimize it for the needs of your project and export target, which are explained below:
 
 * ### `Max Lights`
 
-This sets the limit of how many visible lights will be rendered at the same time. This value is used for the `uniform count` related to lights, so it's worth to keep this in mind when targeting devices with a low number of `uniform count`, like android devices.
+This sets the limit of how many visible lights will be rendered at the same time. 
+
+> This value is used for the `uniform count` related to lights, so it's worth to keep this in mind when targeting devices with a low number of `uniform count`, like some mobile devices.
 
 * ### `Max Lights Shadows`
 
-This sets the limit of how many shadow maps will be rendered at the same time. The same than `Max Lights` applies to this constant.
+This sets the limit of how many shadow maps will be rendered at the same time. The same than `Max Lights` applies to this.
 
 * ###  `Shadow Map Atlas Single Map`
 
-This feature allows choosing between a single shadow map atlas, or multiple atlases. It may save some performance since there will be just one texture, with the downside of requiring a bigger atlas size to hold the same amount of lights in the contrary if they were separated. Useful if you don't have many lights and want to save as much performance as possible.
+Group all lights into one single atlas. 
+
+This reduces texture look ups and reduces slightly the overhead of the shadow map handling at the cost of losing overall space for many lights. Ideal if you don't plan to have a lot of lights in your scene and want to save as much performance as possible, while also keeping atlasing enabled.
 
 * ### `Max Atlas Texture Size` - type
 
@@ -60,11 +66,13 @@ The atlas is subdivided in what is known as `tiles`. `tiles` have the size of th
 
 ![Simplified visual representation of an atlas](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg)
 
-Every time a new lights needs to be added to the atlas, a number of free tiles will be assigned to it if there are enough available. 
-Under certain conditions a light will be removed from the atlas and the space it used will be freed to be used by other lights that need it. Every frame it's checked if lights can be added again to the atlas if all conditions below are met:
-The light object is not in an atlas already, the light has its `data.raw.visible` attribute set to `true`, light has its `data.raw.strength` attribute set to be greater than 0.0, light has its `data.raw.cast_shadow` attribute set to `true` and finally the light object it's inside the view frustum.
+Free tiles will be assigned to lights whenever needed if there are enough available. 
 
-The tiles needed to add a light to an atlas vary depending of the type of the light and cascades setting:
+Under certain conditions a light will relinquish their used tiles, which allows reusing them. If some conditions are met, the light will be added again to the atlas.
+
+> The conditions are as follow: the light is `visible` (`data.raw.visible`), it has a `strength` (`data.raw.strength`) > 0.0, it can `cast shadows` (`data.raw.cast_shadow`) and is visible to the camera (with a few caveats explained later).
+
+The tiles for a light vary depending of the type of the light and settings:
 
 |                | Spot lights | Point Lights | Sun      |
 |---------------:|:-----------:|:------------:|:--------:|
