@@ -3,6 +3,25 @@
 ### NOTE: 
 > This feature it's relatively new, and because of that it is disabled by default to provide some stability for projects before it's tested enough. By keeping it disabled, the code related to it gets completely removed when compiling.
 
+## Sections
+
+* [Introduction](#introduction)
+  * [What are shadow maps](#what-are-shadow-maps)
+  * [Limited dynamic scenes](#limited-dynamic-scene)
+  * [What is shadow map atlasing and why it was chosen](#what-is-shadow-map-atlasing-and-why-it-was-chosen)
+* [How to use](#how-to-use)
+  * [Enabling shadow map atlasing](#enabling-shadow-map-atlasing)
+* [Configuration](#configuration)
+  * [Max Lights](#max-lights)
+  * [Max Lights Shadows](#max-lights-shadows)
+  * [Single Map](#shadow-map-atlas-single-map)
+  * [Max Atlas Texture Size](#max-atlas-texture-size---type)
+  * [Shadow Map Atlas LOD](#shadow-map-atlas-lod-experimental)
+  * [LOD Subdivisions](#lod-subdivisions)
+* [Debugging](#debugging)
+  
+  
+
 ## Introduction
 
 * ### What are shadow maps
@@ -28,9 +47,9 @@ Yet atlasing has a few flaws that are worth mentioning:
 * No wrapping textures. This complicates determining UV coordinates and computing PCF for point lights.
 * A complicated code solution may be needed to manage the atlases if it's expected the scene dynamic.
 
-## How to use shadow map atlasing in your project
+## How to use
 
-* ### Using shadow map atlases
+* ### Enabling shadow map atlasing
 
 Armory can handle shadow map atlases out-of-the-box for you by simply toggling the `Shadow Map Atlasing` option in `Render Properties` > `Armory Render Path` > `Shadows`.
 
@@ -38,7 +57,11 @@ Armory can handle shadow map atlases out-of-the-box for you by simply toggling t
 
 When the option is enabled, Armory will automatically take care of the management of lights that affect the active scene and consequently their shadow maps. 
 
-#### To keep scenes dynamic, there are a few caveats that you need to be aware when designing your scene light placement.
+### Caveats
+
+> To keep scenes dynamic, there are a few caveats that you need to be aware when designing your scene light placement.
+
+## Configuration
 
 Activating it will make available a few different options to better optimize it for the needs of your project and export target, which are explained below:
 
