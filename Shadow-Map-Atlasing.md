@@ -7,7 +7,7 @@
 
 * [Introduction](#introduction)
   * [What are shadow maps](#what-are-shadow-maps)
-  * [Limited dynamic scenes](#limited-dynamic-scene)
+  * [Limited dynamic scenes](#limited-dynamic-scenes)
   * [What is shadow map atlasing and why it was chosen](#what-is-shadow-map-atlasing-and-why-it-was-chosen)
 * [How to use](#how-to-use)
   * [Enabling shadow map atlasing](#enabling-shadow-map-atlasing)
