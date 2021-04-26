@@ -87,17 +87,27 @@ This reduces texture look ups and reduces slightly the overhead of the shadow ma
 
 * ### `Max Atlas Texture Size` - type
 
-These values define the max size of atlases. 
+These values define the max size of atlases.
+
+It's important to set this limit properly, because if the limit goes beyond the texture size limit for the platform target, it will crash the game. 
+
+#### What limit to set
+
+This depends on the project needs, but the limit should be just enough for the "worst case scenario", which depends on the light placement on the scene. To understand what is this "worst case scenario", first we need to understand a little bit of what goes on behind the scenes:
+
+##### Tiles 
 
 The atlas is subdivided in what is known as `tiles`. `tiles` have the size of the shadow map size (`cascade size` for spot and sun, `cubemap size` for point).
 
 ![Simplified visual representation of an atlas](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/drawing.svg)
 
-Free tiles will be assigned to lights whenever needed if there are enough available. 
+##### Handling of Tiles
 
-Under certain conditions a light will relinquish their used tiles, which allows reusing them. If some conditions are met, the light will be added again to the atlas.
+Free tiles will be assigned to lights whenever needed if there are enough available. If not enough could be assigned, then the light will not have shadows when rendering.
 
-> The conditions are as follow: the light is `visible` (`data.raw.visible`), it has a `strength` (`data.raw.strength`) > 0.0, it can `cast shadows` (`data.raw.cast_shadow`) and is visible to the camera (with a few caveats explained later).
+Under certain conditions a light will relinquish their used tiles, which allows reusing them for other lights. If the opposite conditions are met, the light will be added again to the atlas.
+
+> The conditions are as follow: the light is `visible` (`data.raw.visible`), it has a `strength` (`data.raw.strength`) > 0.0, it can `cast shadows` (`data.raw.cast_shadow`) and is visible to the camera (this is explained how it works later on).
 
 The tiles for a light vary depending of the type of the light and settings:
 
@@ -105,33 +115,29 @@ The tiles for a light vary depending of the type of the light and settings:
 |---------------:|:-----------:|:------------:|:--------:|
 | tiles required |      1      |       6      | Cascades |
 
-#### A simple case to understand what limit to set:
+The [shadow map visualization in the debug console](#debug-console-visualization) can help in understanding what goes on and what is the current shadow map size, which will grow according to scene needs.
 
-Assuming there are 4 `point lights` visible at the same time at a given moment in a scene, then 24 `tiles` will be needed to render the shadow map atlas. If `single map` is disabled and the `cubemap size` is `512`, it will require an atlas size of `2560x2560`. So the limit for point light atlas should be at least `4096x4096`. 
+Enabling `LOD` can help with reducing the space required for lights, but it depends on the distribution of lights in the scene and the strength of the lights, which can be inspected on the debug console as well.
 
-It's worth noticing that point lights require much more space than other type of lights because of the nature of how their shadow maps are rendered. `LOD` can help with this to hopefully reduce the space needed, but it depends on the distribution of lights in the scene.
+* #### `Shadow Map Atlas LOD`
 
-If not enough tiles could be found because the limit has been reached, the light will be skipped from getting in the atlas and having its shadows rendered until there is enough free space. It is important that this limit is set carefully, mostly because it depends on the hardware limitations imposed by the target you will publish to. 
+Enable [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which dynamically changes the size of the required shadow map based on the light's distance in the camera view frustum (which is governed by the far value), the radius and strength of it. This allows saving space and optimistically increase the performance by reducing the size of shadow maps for far away lights.
 
-**Warning: If the target device has not enough video memory for the atlas size, the game may crash or soft lock**.
-
-* #### `Shadow Map Atlas LOD (Experimental)`
-This feature enables [Level Of Detail](https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)) for shadow maps, which is an experimental feature that it's intended to save space and performance by dynamically changing the size of the required shadow map based on the distance to the camera view frustum. Explained simply: the closer a light is to the camera, the higher the resolution required. 
-
-The default shadow map size (`cascade size` and `cubemap size`) is the biggest size a shadow map can be, and the smallest size depends on the `LOD Subdivisions`. The highest detail is located at near plane distance of the view frustum (offseted to the front a little because of the clustering algorithm) and it ends with 0 in the far plane.
+The default shadow map size (`cascade size` and `cubemap size`) is the biggest size, and the smallest size depends on the number of subdivisions, see [`LOD Subdivisions`](#lod-subdivisions). The highest detail is located at near plane distance of the view frustum (offseted to the front a little because of the clustering algorithm) and it ends with 0 in the far plane.
 
 Details worth mentioning:
 
 * If there is not enough space for a bigger shadow map size, a light will remain with the same shadow map size it currently has until the next check the next frame.
-* All tiles that a light require will be of the same size.
 
 #### simplified visual representation of how LOD works for shadow maps:
 
 ![Simplified visual representation of Frustum View LOD and Culling](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/shadow-map-atlas/lod.svg)
 
-It's worth noticing how out of view lights have 0 as their shadow map size. This, referred in the solution as `light culling` occurs regardless if LOD is active or not. `light culling` is related to the clustering algorithm, and depends on the calculated radius based on the strength of the lights. This means that the chance of culling a light that is outside of view depends on the strength of the light: The bigger the strength the farther from view it has to be to be culled. This has to do with how the clustering algorithm works.
+#### Light Culling
 
-Also be aware that view culling is not the same as occlusion culling, so all lights that are inside the view culling are rendered, regardles of if they are completely visible to you and if they even affect the lighting of the scene at all. This is important to keep in mind because lights that are occluded still affect performance at the moment.
+Out of view lights are always culled and have a 0 shadow map size. `light culling` depends on the strength of the lights and the distance to the camera, and it's position in the camera view frustum. Culling of "out of view" lights depend mostly of their strength: The bigger the strength the farther from view it has to be to be culled. This has to do with how the clustering algorithm works.
+
+Be aware that view culling is not occlusion culling. All lights that are inside the view culling are rendered, regardless of if they are completely visible to the camera and if they even affect the lighting of the scene at all. This is important to keep in mind because lights that are occluded still affect performance at the moment.
 
 * #### `LOD Subdivisions`
 
@@ -141,4 +147,6 @@ This option allows controlling the number of subdivisions of LOD, for better per
 
 ## Debugging
 
-At the moment there isn't much tools to debug atlasing inside of armory, but this is expected to change in future iterations of this feature. For now you can see in the debug console if a light is being rendered or not, by their status: `culled` / `visible`. Renderdoc may also help understanding if there is an error with shadows for desktop targets.
+### Culled / Visible
+
+Shows whether a light is being rendered or not, by their status: `culled` / `visible` on the debug console.
