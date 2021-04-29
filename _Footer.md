@@ -2,4 +2,4 @@
 The Grand Cattle Heist
 made by timodriaan
 
-[itch.io page](https://timodriaan.itch.io/the-grand-cattle-heist)
+### [itch.io page](https://timodriaan.itch.io/the-grand-cattle-heist)
