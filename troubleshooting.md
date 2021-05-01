@@ -65,4 +65,4 @@ _To search for a particular error/warning message, press `Ctrl` + `F` (`Cmd` + `
 
   (_For more information on this, see [issue 1529](https://github.com/armory3d/armory/issues/1529))_
 
--  HTML5 target: Sometimes meshes won't render when mesh-batching is enabled. Disabling batching might solve this. Also it is nearly always a good idea to enable shadow-atlas for HTML5 targets. Shadows might be all other the place otherwise.
+-  HTML5 target: Sometimes meshes won't render when mesh-batching is enabled. Disabling batching might solve this. Also it is a good idea to always enable shadow-atlas for HTML5 targets. Shadows might be all other the place otherwise.
