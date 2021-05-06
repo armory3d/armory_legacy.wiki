@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2021.4**.*
+*This reference was built for **Armory 2021.5**.*
 
 ---
 ## Node Categories
