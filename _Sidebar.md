@@ -24,6 +24,7 @@
 * Logic Nodes
 
   * [Reference](reference)
+  * [Common Mistakes](Common-Mistakes)
 
 * Graphics
 
