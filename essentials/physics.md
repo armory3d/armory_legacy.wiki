@@ -193,3 +193,13 @@ You can always apply the scale from within Blender by selecting the object, open
 
 ![location of apply rotation and scale option]()
 
+### Low frame rates may break simulations
+
+Generally any game refresh rate below 50 will cause bullet physics to become unstable resulting in objects moving in unpredictable ways "flying around" without being affected by any force other than gravity.
+
+To demonstrate with a vehicle using rigid bodies, rigid body constraints and cylinder based wheels (movement is made using the apply torque node affecting the wheels):
+
+* 49 Hz: https://vimeo.com/553039855
+* 50 Hz: https://vimeo.com/553040233
+
+The effects generally get worse with the refresh rate. Note that testing getting these results were only done for this particular scenario, more testing would need to be done to be sure that this cant affect refreshrates above 49 Hz.
