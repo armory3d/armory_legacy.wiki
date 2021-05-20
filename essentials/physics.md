@@ -202,4 +202,4 @@ To demonstrate with a vehicle using rigid bodies, rigid body constraints and cyl
 * 49 Hz: https://vimeo.com/553039855
 * 50 Hz: https://vimeo.com/553040233
 
-The effects generally get worse with the refresh rate. Note that testing getting these results were only done for this particular scenario, more testing would need to be done to be sure that this cant affect refreshrates above 49 Hz.
+The effects generally get worse with the refresh rate. Note that testing getting these results were only done for this particular scenario, more testing would need to be done to be sure that this cant affect refreshrates above 49 Hz. Testing was done in a packaged Krom game built in Blender 2.93 Beta & the armory build provided here: https://github.com/armory3d/armory/pull/2082.
