@@ -36,7 +36,7 @@
   * [Instancing](instancing)
   * Shadows 
      * [Shadow Map Atlasing](Shadow-Map-Atlasing)
-  * [Tilesheets](Tilesheet)
+  * [Tilesheets](Tilesheets)
 
 * Code
 
