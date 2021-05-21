@@ -46,6 +46,12 @@ Examples:
 Examples:
 - https://github.com/armory3d/armory_examples/tree/master/material_params
 
+### Animating a parameter:
+
+![](https://i.imgur.com/ZNO1Q65.png)
+![](https://i.imgur.com/OJQRctH.png)
+
+
 ## Shader uniforms
 
 It is possible to retrieve additional light and scene data via [uniforms](https://www.khronos.org/opengl/wiki/Uniform_(GLSL)). There are two different ways of using them:
