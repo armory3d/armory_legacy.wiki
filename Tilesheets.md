@@ -1,7 +1,7 @@
 This page describes what **tilesheets** are in Armory and how they can be used.
 
 # What are they?
-Tilesheets are currently the only way in Armory to animate anything in an object's shader. It is basically an animation, which has all its frames in one image. They can be used for making a simple animated character (see below), as masks controlling other things in the shader, as normal maps, etc.
+Tilesheets are one of the few ways in Armory to animate something in an object's shader. It is basically an animation, which has all its frames in one image. They can be used for making 2D style animations (see below), as masks controlling other things in the shader, as normal maps, etc.
 
 # Usage
 First, you need to create a tilesheet. You don't have to care about the size of the tilesheet, since it can be defined later in Armory. But you have to allign your frames to a grid. Once you're done, your tilesheet can look something like this:
