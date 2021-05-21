@@ -1,4 +1,4 @@
-This page describes what tilesheets are in Armory and how they can be used.
+This page describes what **tilesheets** are in Armory and how they can be used.
 
 # What are they?
 Tilesheets are currently the only way in Armory to animate anything in an object's shader. It is basically an animation, which has all its frames in one image. They can be used for making a simple animated character (see below), as masks controlling other things in the shader, as normal maps, etc.
@@ -27,7 +27,7 @@ Now we don't need to worry about the black parts, they are transaparent in Armor
 
 After this is done, the shading part is all complete. Now we need to define the tilesheet. In the `Material Properties` panel, scroll down to `Armory Tilesheet` and add a new one. Here you define the tilesheet dimensions and its framerate. Our tilesheet has 8 columns and 2 rows, so we'll define it in the X and Y dimension. Framerate can be set to whatever you like, I'll choose 6.
 
-Now we need to define an action. Action is basically a part of the tilesheet we want to use. As you can see, our tilesheet has 8 frames of running to right and 8 frames of running to left. We only care about running to right right now, so we start at frame 0 and end at frame 8. After that your Armory Tilesheet menu should look like this: 
+Now we need to define an **action**. Action is basically a part of the tilesheet we want to use. As you can see, our tilesheet has 8 frames of running to right and 8 frames of running to left. We only care about running to right right now, so we start at frame 0 and end at frame 8. After that your `Armory Tilesheet` menu should look like this: 
 
 ![Tilesheet Menu](https://github.com/armory3d/armory_wiki_images/blob/master/graphics/tilesheet/Tilesheet%20menu.PNG?raw=true)
 
@@ -44,5 +44,5 @@ When you boot your game now, the tilesheet should play flawlessly
 # Things to note
 * If you see parts of different frames on the edges when playing a tilesheet in Armory, you have to resize your plane or move the UV map
 * If you get a black screen after booting, you probably forgot to define the tilesheet and action in `Object Properties - Armory Props` (see above)
-* When creating the node controller, you need to write the name of the action, not the tilesheet. This is because you can have multiple actions for just one tilesheet
+* When creating the node controller, you need to **write the name of the action**, **not** the tilesheet. This is because you can have multiple actions for just one tilesheet
 * In your node script, you can't drive the Play Tilesheet node with pulses that occur every frame, like On Update and Keyboard set to Down. This is simply because when the node recieves a pulse, it starts playing the tilesheet from the beggining. When the input gets triggered every frame, the tilesheet shows the first frame over and over
