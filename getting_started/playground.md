@@ -113,20 +113,19 @@ With Blender, we can easily import common asset formats.
 
 ## Logic Nodes
 
-Logic nodes provide a visual way of creating interactive scenes. When you build your project, created node trees are automatically compiled to scripts (this can lead to warnings depending on the node tree name. If you see such a warning, please refer to [this](https://github.com/armory3d/armory/wiki/troubleshooting#warning-trait-names-differ)).
+We will animate the cylinder procedurally using logic nodes. Logic nodes provide a visual way of creating interactive scenes. When you build your project, created node trees are automatically compiled to Haxe scripts. An in-depth introduction to logic node can be found [here](https://github.com/armory3d/armory/wiki/Introduction-to-Logic-Nodes).
 
-We will animate the cylinder procedurally using logic nodes. Switch to `Logic Editor` area and press `New` to create a new node tree. **Each node tree has to be attached to an object.** Select the cylinder and create a new `Nodes` trait in `Properties > Object > Armory Traits`. Enter our newly created node tree as `Tree` entry, or if the node tree is open on your screen you can click on `From Node Editor`.
+Switch to the `Logic Editor` area and press `New` to create a new node tree. **Each node tree has to be attached to an object.** Select the cylinder and create a new `Nodes` trait in `Properties > Object > Armory Traits`. Enter our newly created node tree as `Tree` entry, or if the node tree is open on your screen you can click on `From Node Editor`.
 
-Hit `Shift + A` to browse all available nodes or click on the `Add` menu item in the editor header (tip: if you hit the `S` key while the menu is open, a search dialog will show up). Logic nodes are sorted into categories depending on their functionality. Clicking on a node in the menu will place it in the editor.
+Hit `Shift + A` to browse all available nodes or click on the `Add` menu item in the editor header. Clicking on a node in the menu will place it in the editor.
 
-- Search for the [`On Update`](https://github.com/armory3d/armory/wiki/reference#on-update) node and place it. This node will activate its output each frame.
-- Connect it to the `In` input of the [`Set Object Location`](https://github.com/armory3d/armory/wiki/reference#set-object-location) node. If you keep the `Object` field empty, the object that is executing this logic tree will be used. In our case, this is the cylinder.
-  > Red node sockets (often named `In` and `Out`) are used for the signal flow of the node tree. Red input sockets will activate nodes and the red output sockets are usually activated when the node was executed (if the node doesn't state it otherwise). Other socket types (= other colors) are used to pass data between nodes.
-- Add a [`Vector`](https://github.com/armory3d/armory/wiki/reference#vector) node and connect its output socket to the `Location` input of the `Set Object Location` node. So now, the cylinder location will be set to this vector on each frame.
-- For the `X` location of the vector, add a [`Math`](https://github.com/armory3d/armory/wiki/reference#math-1) node and set it to `Sine`.
-- Add a [`Get Application Time`](https://github.com/armory3d/armory/wiki/reference#get-application-time) node to drive the sine node. This will move the cylinder back and forth.
-- Add another `Math` node to scale the sine output (this will let the cylinder move further on each side).
-- We want to keep the `Y` and `Z` location unchanged, so we need to set it according to the current cylinder position. Add a [`Get Object Location`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node, connect it to a [`Separate XYZ`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node to split the vector into its XYZ values and then connect the Y and Z values to the Y/Z inputs of the `Vector` node that we added earlier.
+1. Search for the [`On Update`](https://github.com/armory3d/armory/wiki/reference#on-update) node and place it. This node will activate its output each frame.
+2. Connect it to the `In` input of the [`Set Object Location`](https://github.com/armory3d/armory/wiki/reference#set-object-location) node. If you keep the `Object` field empty, the object that is executing this logic tree will be used. In our case, this is the cylinder.
+3. Add a [`Vector`](https://github.com/armory3d/armory/wiki/reference#vector) node and connect its output socket to the `Location` input of the `Set Object Location` node. So now, the cylinder location will be set to this vector on each frame.
+4. For the `X` location of the vector, add a [`Math`](https://github.com/armory3d/armory/wiki/reference#math-1) node and set it to `Sine`.
+5. Add a [`Get Application Time`](https://github.com/armory3d/armory/wiki/reference#get-application-time) node to drive the sine node. This will move the cylinder back and forth.
+6. Add another `Math` node to scale the sine output (this will let the cylinder move further on each side).
+7. We want to keep the `Y` and `Z` location unchanged, so we need to set it according to the current cylinder position. Add a [`Get Object Location`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node, connect it to a [`Separate XYZ`](https://github.com/armory3d/armory/wiki/reference#get-object-location) node to split the vector into its XYZ values and then connect the Y and Z values to the Y/Z inputs of the `Vector` node that we added earlier.
 
 **The node tree should now look like this:**
 <a href="https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/9.jpg">![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/9.jpg)</a>
