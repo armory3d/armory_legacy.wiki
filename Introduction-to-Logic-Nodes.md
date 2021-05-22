@@ -41,7 +41,87 @@ In addition to that, nodes can have operators and settings which can alter the f
 Different sockets have different functionality depending on their type. The socket type is denoted by the color of the socket. When connecting nodes, make sure to only connect sockets that are compatible with each other and do not create cyclic connections.
 
 ### Socket Types
-TODO
+
+The following is a list of sockets used in Armory's logic nodes. External logic node packages might define their own socket types. Please click on a socket type below to see its corresponding description.
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_action.svg"/> <strong>Action</strong> socket</summary>
+ <br>
+ <p>Special socket that represents an impulse to activate nodes. The connections between action sockets describe the execution flow of a logic tree. If an output with an action socket is activated, all nodes that are connected to it are activated through the connected inputs.</p>
+
+ <p>Please do not confuse action sockets with boolean sockets! Action sockets do <i>not</i> have a value, they're either active or not. They're simply connections between nodes, nothing more.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_animation.svg"/> <strong>Animation</strong> socket</summary>
+ <br>
+ <p>Represents an animation.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_array.svg"/> <strong>Array</strong> socket</summary>
+ <br>
+ <p>Represents a sequence of arbitrary data. The contained data might have different types depending on the use case, please make sure to only use types that fit the specific use case.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_bool.svg"/> <strong>Boolean</strong> socket</summary>
+ <br>
+ <p>Represents a value that is either <code>true</code> or <code>false</code>.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_color.svg"/> <strong>Color</strong> socket</summary>
+ <br>
+ <p>Represents a color value. Internally, this is stored as a <a href="https://armory3d.org/api/iron/math/Vec4.html"><code>iron.math.Vec4</code></a> object.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_dynamic.svg"/> <strong>Dynamic</strong> socket</summary>
+ <br>
+ <p>Special socket for values of arbitrary/dynamic types. For more information on this, please read <a href="https://haxe.org/manual/types-dynamic.html">Haxe manual: Dynamic</a>.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_float.svg"/> <strong>Float</strong> socket</summary>
+ <br>
+ <p>Represents a floating point number, the precision might vary between platforms. Many math related logic nodes use the 32 bit <a href="http://api.kha.tech/kha/FastFloat.html"><code>kha.FastFloat</code></a> type.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_integer.svg"/> <strong>Integer</strong> socket</summary>
+ <br>
+ <p>Represents an integer number.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_object.svg"/> <strong>Object</strong> socket</summary>
+ <br>
+ <p>Represents an object in the scene.</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_string.svg"/> <strong>String</strong> socket</summary>
+ <br>
+ <p>Represents a sequence of characters (text).</p>
+ <hr>
+</details>
+
+<details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_vector.svg"/> <strong>Vector</strong> socket</summary>
+ <br>
+ <p>Represents a vector of <a href="https://armory3d.org/api/iron/math/Vec4.html"><code>iron.math.Vec4</code></a>. The actual used dimension might vary between nodes.</p>
+ <hr>
+</details>
 
 ### Variable Sockets
 
