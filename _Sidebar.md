@@ -22,7 +22,7 @@
   * [Debug](debug)
 
 * Logic Nodes
-
+  * [Introduction](Introduction-to-Logic-Nodes)
   * [Reference](reference)
   * [Common Mistakes](Common-Mistakes)
 
