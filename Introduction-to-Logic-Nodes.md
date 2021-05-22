@@ -1,6 +1,8 @@
 # Introduction to Logic Nodes
 
-Armory's **logic nodes** provide a visual way of creating interactive behaviour. Nodes are "building blocks" for some common procedures, which when combined with other nodes create a **node tree** that describes the behaviour of a [trait](https://github.com/armory3d/armory/wiki/traits). Each node can be executed and will then run the functionality it represents. When you build your project, the logic node trees that you've created are automatically translated into Haxe code.
+Armory's **logic nodes** provide a visual way of creating interactive behaviour. Nodes are "building blocks" for some common procedures, which grouped together create a **node tree** that describes the behaviour of a [trait](https://github.com/armory3d/armory/wiki/traits). Each node can be executed and will then run the functionality it represents. When you build your project, the logic node trees that you've created are automatically translated into Haxe code.
+
+> A common mistake is to forget to add a trait to an object or scene when a new logic node tree was created. A logic tree alone is not a trait, it needs to be referenced from a node trait to be used!
 
 The functionality of individual logic nodes is described in the [reference](https://github.com/armory3d/armory/wiki/reference), for an in-depth look over the internals of logic nodes, please read the page on [logic node development](https://github.com/armory3d/armory/wiki/logicnodes).
 
