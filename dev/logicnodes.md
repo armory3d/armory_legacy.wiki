@@ -44,6 +44,8 @@ We will make a new library to store the sources of custom logic nodes and keep t
 
 Locate your blend file and create a new `Libraries` folder alongside it. Navigate to the `Libraries` folder and create a new `mynodes` folder in it to place your new node.
 
+<br>
+
 ## Python
 
 Next, we will create the logic node definition for Blender. 
@@ -99,6 +101,7 @@ Restarting Blender and loading the project again, the new logic node is availabl
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/dev/logicnodes/0.png)
 
+<br>
 
 ### Python API
 
@@ -128,9 +131,9 @@ Armory provides a small API defined in [`arm_nodes.py`](https://github.com/armor
 
 There are a bunch of static methods that allow you to register nodes and create node categories. For a in-depth overview, please look at [`arm_nodes.py`](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/arm_nodes.py). On this page, only some often-used methods are documented.
 
-- <br>
+<br>
 
-  ```python
+- ```python
   def add_node(node_type: Type[bpy.types.Node], category: str, section: str = 'default', is_obsolete: bool = False) -> None:
   ```
   Registers a logic node so that it is displayed in the add node menu.
@@ -140,9 +143,9 @@ There are a bunch of static methods that allow you to register nodes and create 
   - `section` (optional): Add this node into a sub-section of nodes in that given category. Node sections are visually grouped together in the menu. If the section does not exist yet, it is created.
   - `is_obsolete` (optional): Todo
 
-- <br>
+<br>
 
-  ```python
+- ```python
   def add_category(category: str, section: str = 'default', icon: str = 'BLANK1', description: str = '') -> Optional[ArmNodeCategory]:
   ```
   Adds a category of nodes to the node menu and returns the `ArmNodeCategory` object if the category didn't exist yet.
@@ -152,24 +155,26 @@ There are a bunch of static methods that allow you to register nodes and create 
   - `icon` (optional): Blender icon constant to give each node in this category a icon. The icon is also displayed in the node menu.
   - `description` (optional): Description of this category. This value is currently unused but might be used in the future to display tooltips.
 
-- <br>
+<br>
 
-  ```python
+- ```python
   def add_node_section(name: str, category: str) -> None:
   ```
   Adds a section of nodes to the sub menu of the given category to group multiple nodes visually together. The given name only acts as an ID and is not displayed in the user inferface.
 
-- <br>
+<br>
 
-  ```python
+- ```python
   def add_category_section(name: str) -> None:
   ```
   Adds a section of categories to the node menu to group multiple categories visually together. The given name only acts as an ID and is not displayed in the user inferface.
 
-### Node versioning
-Armory provides you with a node replacement system that updates all nodes when opening old files in a newer SDK version. If you change the functionality of a node, you should implement an update procedure so that old nodes can be updated.
+<br>
 
-> You can trigger updates manually by typing `Replace nodes` into Blender's node operator search menu (`F3`).
+### Node versioning
+Armory provides you with a node replacement system that updates all nodes when opening old files in a newer SDK version. If you change the functionality of a node, you should implement an update procedure so that old nodes can be updated, even if the old node is compatible with the new node. Without an update routine, the UI of the node is not updated. You can trigger updates manually by typing `Replace nodes` into Blender's node operator search menu (`F3`).
+
+<br>
 
 To update a node, increment the `arm_version` attribute of the node and override the following method:
 
@@ -179,14 +184,17 @@ def get_replacement_node(self, node_tree: bpy.types.NodeTree) -> Union[NodeRepla
 
 It defines the action to be taken with the old node (`self`). There are three allowed return types:
 
-- If a `NodeReplacement` object is returned, the node is updated according to the information stored in the `NodeReplacement` object. It describes which sockets and properties are replaced with other sockets/properties and what their new default values are. For a detailed explanation, please have a look at the [source docstring](https://github.com/armory3d/armory/blob/3e819d7e99f2ed9cf4cc751eda4754cd371550a7/blender/arm/logicnode/replacement.py#L27-L40).
-- If a `ArmLogicTreeNode` object is returned, the current node is replaced with the returned node. However, you must do all the update handling yourself (e.g. setting all connections between the new node and other nodes).
-- If  a list of `ArmLogicTreeNode` objects is returned, the same as above applies but for multiple new nodes.
+1. If a `NodeReplacement` object is returned, the node is updated according to the information stored in the `NodeReplacement` object. It describes which sockets and properties are replaced with other sockets/properties and what their new default values are. For a detailed explanation, please have a look at the [source docstring](https://github.com/armory3d/armory/blob/3e819d7e99f2ed9cf4cc751eda4754cd371550a7/blender/arm/logicnode/replacement.py#L27-L40).
+
+2. If a `ArmLogicTreeNode` object is returned, the current node is replaced with the returned node. However, you must do all the update handling yourself (e.g. setting all connections between the new node and other nodes). This can be useful when working with nodes which support varying numbers of inputs or outputs.
+
+3. If  a list of `ArmLogicTreeNode` objects is returned, the same as above applies but for multiple new nodes.
 
 You might also raise exceptions if the update failed for whatever reasons.
 
 > A detailed, more technical explanation can be found in the replacement system implementation [here](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/replacement.py).
 
+<br>
 
 ## Haxe
 
