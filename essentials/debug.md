@@ -73,6 +73,7 @@ When compiling to one of the C targets, native project files are generated. This
 For graphics debugging, check out RenderDoc.
 
 - Install from https://renderdoc.org/
+- For full access to shader sources inside of RenderDoc, enable `Show Advanced > Developer Settings > Set Khamake Flag: --debug` in the Armory preferences.
 - Export to `Windows (Krom)`, `Linux (Krom)` or `macOS (Krom)`
 - Press `Publish`
 - Click on the down arrow in the sidebar of the export target list and choose `Open in RenderDoc`:  
