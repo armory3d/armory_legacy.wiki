@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2021.5**.*
+*This reference was built for **Armory 2021.6**.*
 
 ---
 ## Node Categories
@@ -213,13 +213,20 @@ Terminates the currently executing loop (only one loop is executed at once).
 
 ### Merge
 
-Activates the output when any connected input is activated.
+Activates the output when at least one connected input is activated. If multiple inputs are active, the behaviour is specified by the `Execution Mode` option.
 
 
 ![Merge node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNMergeNode.jpg)
 
+**Outputs:**
+
+- `Active Input Index`: [*Available if Execution Mode is set to Once Per Input*] The index of the last input that activated the output, -1 if there was no execution yet on the current frame.
+
 **Options:**
 
+- `Execution Mode`: The node's behaviour if multiple inputs are active on the same frame. 
+  - `Once Per Input`: If multiple inputs are active on one frame, activate the output for each active input individually (simple forwarding). 
+  - `Once Per Frame`: If multiple inputs are active on one frame, trigger the output only once.
 - `New`: Add a new input socket.
 - `X Button`: Remove the lowermost input socket.
 
@@ -1162,7 +1169,7 @@ Returns whether the given object or its visual components are visible.
 
 ### Get Object by Name
 
-Searches for a object that uses the given name and returns it.
+Searches for a object that uses the given name in the current active scene and returns it.
 
 
 ![Get Object by Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectNode.jpg)
@@ -1273,12 +1280,21 @@ Sets whether the given object is visible.
 
 ### Spawn Object
 
-Spawns the given object. The spawned object has the same name of its instance, but they are threated as different objects.
+Spawns the given object if present in the current active scene. The spawned object has the same name of its instance, but they are treated as different objects.
 
 
 ![Spawn Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSpawnObjectNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_spawn_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnObjectNode.hx)
+
+### Spawn Object By Name
+
+Spawns an object bearing the given name, even if not present in the active scene
+
+
+![Spawn Object By Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSpawnObjectByNameNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_spawn_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnObjectByNameNode.hx)
 
 ## Scene
 
@@ -1546,10 +1562,22 @@ Applies forward kinematics in the given object bone.
 
 ### Bone IK
 
-Applies inverse kinematics in the given object bone.
+Performs inverse kinematics on the selected armature with specified bone.
 
 
 ![Bone IK node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNBoneIKNode.jpg)
+
+**Inputs:**
+
+- `Object`: Armature on which IK should be performed.
+- `Bone`: Effector or tip bone for the inverse kinematics
+- `Goal Position`: Position in world coordinates the effector bone will track to
+- `Enable Pole`: Bend IK solution towards pole location
+- `Pole Position`: Location of the pole in world coordinates
+- `Chain Length`: Number of bones to include in the IK solver including the effector. If set to 0, all bones from effector to the root bone of the armature will be considered.
+- `Max Iterations`: Maximum allowed FABRIK iterations to solve for IK. For longer chains, more iterations are needed.
+- `Precision`: Presition of IK to stop at. It is described as a tolerence in length. Typically 0.01 is a good value.
+- `Roll Angle`: Roll the bones along their local axis with specified radians. set 0 for no extra roll.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_bone_ik.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BoneIKNode.hx)
 
@@ -1561,6 +1589,24 @@ Returns the information about the current action of the given object.
 ![Get Action State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNAnimationStateNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_action_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AnimationStateNode.hx)
+
+### Get Bone FK IK Only
+
+Get if a particular bone is animated by Forward kinematics or Inverse kinematics only.
+
+
+![Get Bone FK IK Only node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetBoneFkIkOnlyNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetBoneFkIkOnlyNode.hx)
+
+### Get Bone Transform
+
+Returns bone transform in world space.
+
+
+![Get Bone Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetBoneTransformNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_bone_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetBoneTransformNode.hx)
 
 ### Get Tilesheet State
 
@@ -1670,6 +1716,15 @@ Sets the current action playback speed of the given object.
 ![Set Action Speed node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetActionSpeedNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_action_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetActionSpeedNode.hx)
+
+### Set Bone FK IK Only
+
+Set particular bone to be animated by Forward kinematics or Inverse kinematics only. All other animations will be ignored
+
+
+![Set Bone FK IK Only node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetBoneFkIkOnlyNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetBoneFkIkOnlyNode.hx)
 
 ### Set Parent Bone
 
