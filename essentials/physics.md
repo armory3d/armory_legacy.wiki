@@ -7,6 +7,7 @@
   * [Rigid body configuration](#rigid-body-configuration)
   * [Basics of moving a rigid body](#basics-of-moving-a-rigid-body)
   * [`RigidBody` API Explained](#basics-of-moving-a-rigid-body)
+  * [Rigid Body Constraints](#rigid-body-constraints)
 * [Static bodies](#static-bodies)
   * [Creating a static body](#creating-a-static-body)
 * [Trigger bodies](#trigger-bodies)
@@ -20,6 +21,7 @@
   * [Creating cloth simulation](#creating-cloth-simulation)
 * [ Common pitfalls / troubleshoot](#common-pitfalls--troubleshoot)
   * [Wrong scale may break simulations](#wrong-scale-may-break-simulations)
+  * [Low frame rates may break simulations](#Low-frame-rates-may-break-simulations)
 
 
 ## Introduction
@@ -138,6 +140,17 @@ Tendency to bounce after collision. The greater the value, the more elastic. Not
 0.25 for both the dynamic rigid body and the static one:
 
 ![](https://github.com/armory3d/armory_wiki_images/blob/master/physics/small_bounce.gif)
+
+### Rigid body Constraints
+
+Along with rigid bodies, Armory also supports Rigid body constraints which lets you limit how a rigid body can move during a physics simulation.
+
+Rigid body physics constraints can be added either through the Logic node editor or from the physics tab in the properties panel. This is not to be confused with "Object constraints" from the object constraints properties panel, which are currently not supported.
+
+#### Limitations/Known issues:
+* If you want to spawn several instances of the same set of objects using rigid body constraints during runtime (and have them all be active at the same time) you will have to assign the rigid body constraints through either your Haxe or Logic node code. In other words, any rigid body constraints added through the properties panel may not give predictable results in this case. See: https://github.com/QuantumCoderQC/ConstraintVehicleExample
+
+![](https://imgur.com/a/2gCVgA0)
 
 ### Basics of moving a rigid body
 
