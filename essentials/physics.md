@@ -23,6 +23,7 @@
 * [ Common pitfalls / troubleshoot](#common-pitfalls--troubleshoot)
   * [Wrong scale may break simulations](#wrong-scale-may-break-simulations)
   * [Low frame rates may break simulations](#Low-frame-rates-may-break-simulations)
+  * [Timeline & physics relation](#timeline-&-physics-relation)
 
 
 ## Introduction
@@ -225,3 +226,11 @@ To demonstrate with a vehicle using rigid bodies, rigid body constraints and cyl
 * 50 Hz: https://vimeo.com/553040233
 
 The effects generally get worse with the refresh rate. Note that testing getting these results were only done for this particular scenario, more testing would need to be done to be sure that this cant affect refreshrates above 49 Hz. Testing was done in a packaged Krom game built in Blender 2.93 Beta & the armory build provided here: https://github.com/armory3d/armory/pull/2082.
+
+### Timeline & physics relation
+
+Something that may be easy to forget is making sure the timeline is set to 0 upon launching the game. If its set to anything after 0, basically Blender will use the location of any objects as they are currently displayed in the scene and if you try spawning any objects from other scenes than the currently active scene in Blender when pressing "Play", these objects will have there positions predicted by where they would naturally be due to simulations of physics taking place before that frame.
+
+Its worth mentioning that only the current frame in the **active scene of Blender** will be taken into account. So if you spawn an object from another scene during runtime, those objects will also be "predicted" based on the active frame in the active scene, not the scene that the object originated from.
+
+A common result of this is that your rigid bodies may appear in places that you might not expect them to be in when pressing Play.
