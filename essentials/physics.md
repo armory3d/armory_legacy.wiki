@@ -143,12 +143,14 @@ Tendency to bounce after collision. The greater the value, the more elastic. Not
 
 ### Rigid body Constraints
 
-Along with rigid bodies, Armory also supports Rigid body constraints which lets you limit how a rigid body can move during a physics simulation.
+Along with rigid bodies, Armory also supports Rigid body constraints which lets you limit how a rigid body can move during a physics simulation. Say you only want the object to be able to move along the X & Y axis or lock/connect an object to another object.
 
 Rigid body physics constraints can be added either through the Logic node editor or from the physics tab in the properties panel. This is not to be confused with "Object constraints" from the object constraints properties panel, which are currently not supported.
 
 #### Limitations/Known issues:
 * If you want to spawn several instances of the same set of objects using rigid body constraints during runtime (and have them all be active at the same time) you will have to assign the rigid body constraints through either your Haxe or Logic node code. In other words, any rigid body constraints added through the properties panel may not give predictable results in this case. See: https://github.com/QuantumCoderQC/ConstraintVehicleExample
+
+Its also worth mentioning that parenting objects together doesnt quite work as an alternative solution to rigid body constraints for connecting 2 physics bodies together, however you **can** parent objects that are not under the effect of any physics simulations as a child to a rigid body, and as a result, these children would move along with your physics simulated body like expected. An example usecase for this would be using a separate collision mesh only for simulating physics on and a child mesh thats only for the renderer to draw.
 
 ![](https://imgur.com/a/2gCVgA0)
 
