@@ -27,7 +27,7 @@ This tutorial walks you through the Armory basics. We will create a playground-l
 
 Pick-up where we left in the [setup tutorial](setup). Open Blender, save the project and press `Armory Player - Run` (F5) to play in window.
 
-Int the `Armory Player` panel you can:
+In the `Armory Player` panel you can:
 - Select the `Runtime` to use:
   * `Krom` to play in stand-alone player.
   * `Browser` for HTML5 deploy.
