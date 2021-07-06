@@ -2,7 +2,7 @@
 
 *This document was generated automatically. Please do not edit this page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing to this reference!*
 
-*This reference was built for **Armory 2021.6**.*
+*This reference was built for **Armory 2021.7**.*
 
 ---
 ## Node Categories
@@ -241,6 +241,15 @@ A `null` value that can be used in comparisons and conditions.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/NoneNode.hx)
 
+### Once Per Frame
+
+Activates the output only once per frame if receives one or more inputs in that frame If there is no input, there will be no output
+
+
+![Once Per Frame node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNOncePerFrameNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_once_per_frame.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OncePerFrameNode.hx)
+
 ### Output Sequence
 
 Activates the outputs one by one sequentially and repeatedly.
@@ -258,6 +267,28 @@ Converts a signal to a boolean value. If the input signal is active, the boolean
 ![Output to Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNToBoolNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ToBoolNode.hx)
+
+### Select
+
+Selects one of multiple values (of arbitrary types) based on some input state. The exact behaviour of this node is specified by the `Execution Mode` option (see below).
+
+
+![Select node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNSelectNode.jpg)
+
+**Outputs:**
+
+- `Out`: [*Available if Execution Mode is set to From Input*] Activated after the node was executed.
+- `Value`: The last selected value. This value is not reset until the next execution of this node.
+
+**Options:**
+
+- `Execution Mode`: Specifies the condition that determines what value to choose. 
+  - `From Index`: Select the value at the given index. If there is no value at that index, the value plugged in to the `Default` input is used instead (`null` if unconnected). 
+  - `From Input`: This mode uses input pairs of one action socket and one value socket. Depending on which action socket is activated, the associated value socket (the value with the same index as the activated action input) is forwarded to the `Value` output.
+- `New`: Add a new value to the list of values.
+- `X Button`: Remove the value with the highest index.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_select.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SelectNode.hx)
 
 ### Switch Output
 
@@ -473,6 +504,24 @@ Returns the state of the mouse cursor.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_cursor_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetCursorStateNode.hx)
 
+### Get Gamepad Started
+
+.
+
+
+![Get Gamepad Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetGamepadStartedNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_gamepad_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetGamepadStartedNode.hx)
+
+### Get Keyboard Started
+
+.
+
+
+![Get Keyboard Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetKeyboardStartedNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_keyboard_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetKeyboardStartedNode.hx)
+
 ### Get Mouse Lock (Deprecated)
 
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Cursor State`](#get-cursor-state). 
@@ -492,6 +541,15 @@ Get the movement coordinates of the mouse and the mouse wheel delta. The multipl
 ![Get Mouse Movement node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseMovementNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_mouse_movement.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseMovementNode.hx)
+
+### Get Mouse Started
+
+.
+
+
+![Get Mouse Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseStartedNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_mouse_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseStartedNode.hx)
 
 ### Get Mouse Visible (Deprecated)
 
@@ -1002,28 +1060,67 @@ Stores the given material as a variable.
 
 ### Set Material Image Param
 
-TO DO.
+Set an image value material parameter to the specified object.
+
+**See also:**
+
+- *[`Get Scene Root`](#get-scene-root)*
 
 
 ![Set Material Image Param node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNSetMaterialImageParamNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
+- `Per Object`: 
+  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Material`: Material whose parameter to be set.
+- `Node`: Name of the parameter.
+- `Image`: Name of the image.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_image_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialImageParamNode.hx)
 
 ### Set Material RGB Param
 
-TO DO.
+Set a color or vector value material parameter to the specified object.
+
+**See also:**
+
+- *[`Get Scene Root`](#get-scene-root)*
 
 
 ![Set Material RGB Param node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNSetMaterialRgbParamNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
+- `Per Object`: 
+  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Material`: Material whose parameter to be set.
+- `Node`: Name of the parameter.
+- `Color`: Color or vector input.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_rgb_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialRgbParamNode.hx)
 
 ### Set Material Value Param
 
-TO DO.
+Set a float value material parameter to the specified object.
+
+**See also:**
+
+- *[`Get Scene Root`](#get-scene-root)*
 
 
 ![Set Material Value Param node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNSetMaterialValueParamNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
+- `Per Object`: 
+  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Material`: Material whose parameter to be set.
+- `Node`: Name of the parameter.
+- `Float`: float value.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_value_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialValueParamNode.hx)
 
@@ -1804,10 +1901,20 @@ Appends transform to the given object.
 
 ### Get Object Location
 
-Returns the current location of the given object in world coordinates.
+Get the location of the given object in world coordinates.
+
+**See also:**
+
+- *[`Set Object Location`](#set-object-location)*
+- *[`World Vector to Local Space`](#world-vector-to-local-space)*
+- *[`Vector to Object Orientation`](#vector-to-object-orientation)*
 
 
 ![Get Object Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetLocationNode.jpg)
+
+**Inputs:**
+
+- `Parent Relative`: If enabled, transforms the world coordinates into object parent local coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetLocationNode.hx)
 
@@ -1898,10 +2005,20 @@ Separates the transform of the given object.
 
 ### Set Object Location
 
-Sets the location of the given object.
+Set the location of the given object in world coordinates.
+
+**See also:**
+
+- *[`Get Object Location`](#get-object-location)*
+- *[`World Vector to Local Space`](#world-vector-to-local-space)*
+- *[`Vector to Object Orientation`](#vector-to-object-orientation)*
 
 
 ![Set Object Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSetLocationNode.jpg)
+
+**Inputs:**
+
+- `Parent Relative`: If enabled, transforms the world coordinates into object parent local coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetLocationNode.hx)
 
@@ -1979,11 +2096,11 @@ Translates (moves) the given object using the given vector in the local coordina
 
 ### Vector to Object Orientation
 
-Converts the given world vector to a vector oriented by the given object. The object scale is taken in count.
+Transform world coordinates into object oriented coordinates (in other words: apply object rotation to it).
 
 **See also:**
 
-- *[`World Vector To Object Space`](#world-vector-to-object-space)*
+- *[`World Vector to Object Space`](#world-vector-to-object-space)*
 - *[`Get World Orientation`](#get-world-orientation)*
 - *[`Vector From Transform`](#vector-from-transform)*
 
@@ -1994,11 +2111,11 @@ Converts the given world vector to a vector oriented by the given object. The ob
 
 ### World Vector to Local Space
 
-Converts the given world vector to a object space vector. The object scale is taken in count.
+Transform world coordinates into object local coordinates.
 
 **See also:**
 
-- *[`Vector To Object Orientation`](#vector-to-object-orientation)*
+- *[`Vector to Object Orientation`](#vector-to-object-orientation)*
 - *[`Get World Orientation`](#get-world-orientation)*
 - *[`Vector From Transform`](#vector-from-transform)*
 
