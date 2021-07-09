@@ -1,0 +1,3 @@
+Here is a tutorial I made to Build an APK file for android without using android studios...[watch  here](https://www.youtube.com/watch?v=OSKzDGNntkA) It is ideal for testing the game on your device but can not be used when publishing to the google play store.
+
+I have also made another tutorial for building APK with android studios which lets you build a signed APK, you will thus be able to publish it on google paly store.[watch here](https://www.youtube.com/watch?v=Mpok_ngAEOs)
