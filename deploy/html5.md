@@ -37,3 +37,21 @@ Embedding Armory projects into existing web pages is straightforward. Once the p
 </body>
 </html>
 ```
+
+## Debug on mobile devices
+
+### Chrome
+
+1. Connect your device via [USB debugging](https://developer.chrome.com/docs/devtools/remote-debugging/)  
+2. Open `chrome://inspect/#devices` in chrome on your host machine
+3. Configure port fowarding: `8040` → `localhost:8040`
+4. Press **Play** in blender/armory to start the project on your host machnine 
+5. Open http://localhost:8040/build_[projectname]/debug/html5/ on your mobile device
+
+### Firefox
+
+1. Connect your device via [USB debugging](https://developer.mozilla.org/en-US/docs/Tools/about:debugging)  
+2. Open `about:debugging` in firefox on your host machine
+3. Configure port fowarding: `8040` → `localhost:8040`
+4. Press **Play** in blender/armory to start the project on your host machnine 
+5. Open http://localhost:8040/build_[projectname]/debug/html5/ on your mobile device
