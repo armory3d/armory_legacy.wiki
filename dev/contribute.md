@@ -66,7 +66,7 @@ When working on Armory patches, it is useful to setup the SDK locally and apply 
 
 - Fork and clone the [iron repository](https://github.com/armory3d/iron) into `blend_location/Libraries/iron`, it will automatically get picked up for that project
 
-### HaxeBullet
+#### HaxeBullet
 
 - Setup and Update Guide [HaxeBullet Documentation](haxebullet)
 
