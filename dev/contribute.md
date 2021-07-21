@@ -23,17 +23,18 @@ Thank you for contributing to Armory! Armory is an open source project and depen
 
 ## Creating a pull request
 
-- Install [Git](https://git-scm.com/download/win)
-- Click the `Fork` button on top of the [GitHub repository page](https://github.com/armory3d/armory):
+- Install [Git](https://git-scm.com/download/win) on your computer.
+
+- Click the `Fork` button on top of the [GitHub repository page](https://github.com/armory3d/armory). This will create a copy of the Armory repository on which you can work.
 
   !["Fork" button](https://github.com/armory3d/armory_wiki_images/raw/master/dev/contribute/fork_button.jpg)
-- Pick a location, open a command line in that location and clone **your forked** repository
+- Pick a location on your disk, open a command line in that location and clone **your forked** repository.
   ```batch
   git clone https://github.com/my_username/armory
   ```
   You need to fork the repository only once, but if you don't know how to use Git, it is the best to fork it everytime you want to open a new pull request. The old fork gets overwritten then.
 
-- Apply your changes, then open a command line in your forked repository and push the changes
+- Apply your changes, then open a command line in your forked repository and push the changes:
   ```batch
   git add .
   git commit -m "My armory patch description"
