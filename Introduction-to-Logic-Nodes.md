@@ -37,10 +37,10 @@ A logic node looks like this:
 
 The inputs and outputs of Blender nodes are called **sockets**. To connect nodes, simply drag with the mouse from one input socket to another output socket. Input sockets can either activate the node (execute it) or can be used by the node to retrieve data from other node's outputs. Output sockets can send impulses to other connected nodes to activate them or hold data to be retrieved. This is explained in more detail further below.
 
-In addition to that, nodes can have operators and settings which can alter the functionality of the node.
+In addition to that, nodes can have further settings (**operators** and **properties** in Blender terminology), which can alter the functionality of a node. Operators are buttons in the user interface with some functionality (for example adding new outputs). Properties are values that are unique to a node, they behave like input sockets but without the ability to connect them to another node.
 
 ## Sockets
-Different sockets have different functionality depending on their type. The socket type is denoted by the color of the socket. When connecting nodes, make sure to only connect sockets that are compatible with each other and do not create cyclic connections.
+Each socket has a **type** which is denoted by the socket's color. The type defines the kind of data with which the socket can interact, for example this could be numbers or objects. If the socket is an input socket it expects to receive data of its type, and if it's an output socket, it holds data of its type. When connecting nodes, make sure to only connect sockets that are compatible with each other and do not create cyclic connections.
 
 ### Socket Types
 
@@ -49,9 +49,9 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 <details>
  <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_action.svg"/> <strong>Action</strong> socket</summary>
  <br>
- <p>Special socket that represents an impulse to activate nodes. The connections between action sockets describe the execution flow of a logic tree. If an output with an action socket is activated, all nodes that are connected to it are activated through the connected inputs.</p>
+ <p>Special socket that represents an impulse to activate connected nodes. If an output with an action socket is activated, all nodes that are connected to it are activated through the connected inputs. A node can have different functionality depending on what input is activated. This is usually described by the input's name, and in more detail in the node's documentation in the <a href="https://github.com/armory3d/armory/wiki/reference">Logic Nodes Reference</a>.</p>
 
- <p>Please do not confuse action sockets with boolean sockets! Action sockets do <i>not</i> have a value, they're either active or not. They're simply connections between nodes, nothing more.</p>
+ <p><strong>Please do not confuse action sockets with boolean sockets! Action sockets do <i>not</i> have a value, they're either active or not. They're simply connections between nodes, nothing more.</strong></p>
  <hr>
 </details>
 
@@ -66,6 +66,8 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
  <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_array.svg"/> <strong>Array</strong> socket</summary>
  <br>
  <p>Represents a sequence of arbitrary data. The contained data might have different types depending on the use case, please make sure to only use types that fit the specific use case.</p>
+
+ <p>More information: <a href="https://haxe.org/manual/std-Array.html">Haxe manual: Array</a>.</p>
  <hr>
 </details>
 
@@ -130,4 +132,6 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 Some sockets have a small dot inside of them. This dot tells you that this socket is an interface to a variable value that is stored between executions of this trait (over mulitple frames). Nodes for working with variables can be found in the [Variable category](https://github.com/armory3d/armory/wiki/reference#variable).
 
 ## Performance
-Using logic nodes results in a slight overhead compared to pure Haxe scripts. The connections between nodes have to be followed before executing a connected node and calling functions of node classes usually requires a *very small* amount of time. Also, logic nodes don't know anything about their surrounding context which can lead to redundant calculations, for example due to two different nodes doing the same sub-task twice.
+Although logic nodes are automatically converted to Haxe code, using them results in a slight overhead compared to hand-made Haxe scripts. The connections between nodes have to be followed before executing a connected node and calling functions of node classes usually requires a *very small* amount of time, with no [inlining](https://haxe.org/manual/class-field-inline.html) possible.
+
+Also, logic nodes don't know anything about their surrounding context which can lead to redundant calculations, for example due to two different nodes doing the same sub-task twice. If in doubt, you can check the source code of each logic node by selecting `Open [.hx/.py] source in the browser` in its right-click context menu in Blender or by clicking the links in its documentation on the [Logic Nodes Reference](https://github.com/armory3d/armory/wiki/reference) page.
