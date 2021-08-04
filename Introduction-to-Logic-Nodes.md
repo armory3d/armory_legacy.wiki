@@ -4,9 +4,9 @@ Armory's **logic nodes** provide a visual way of creating interactive behaviour.
 
 > A common mistake is to forget to add a trait to an object or scene when a new logic node tree was created. A logic tree alone is not a trait, it needs to be referenced from a node trait to be used!
 
-The functionality of individual logic nodes is described in the [reference](https://github.com/armory3d/armory/wiki/reference), for an in-depth look over the internals of logic nodes, please read the page on [logic node development](https://github.com/armory3d/armory/wiki/logicnodes).
-
 > The compilation to Haxe can lead to warnings depending on the name of the node tree. If you see such a warning, please read [this note](https://github.com/armory3d/armory/wiki/troubleshooting#warning-trait-names-differ).
+
+The functionality of individual logic nodes is described in the [reference](https://github.com/armory3d/armory/wiki/reference), for an in-depth look over the internals of logic nodes, please read the page on [logic node development](https://github.com/armory3d/armory/wiki/logicnodes).
 
 ## Table of Content:
 - [Logic Node Editor](#logic-node-editor)
@@ -35,7 +35,15 @@ A logic node looks like this:
 
 ![Logic node screenshot](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/node_anatomy.jpg)
 
-The inputs and outputs of Blender nodes are called **sockets**. To connect nodes, simply drag with the mouse from one input socket to another output socket. Input sockets can either activate the node (execute it) or can be used by the node to retrieve data from other node's outputs. Output sockets can send impulses to other connected nodes to activate them or hold data to be retrieved. This is explained in more detail further below.
+The inputs and outputs of Blender nodes are called **sockets**. To connect nodes, simply drag with the mouse from one input socket to another output socket.
+
+- Input sockets can either activate the node (execute it) or can be used by the node to retrieve data from other node's outputs.
+- Output sockets can send impulses to other connected nodes to activate them or hold data to be retrieved.
+
+So sockets allow you to send information between connected nodes. The kind of information is explained in more detail [further below](#sockets).
+
+> **Tip**:  
+> Because most nodes need an active input to be activated, nodes from the [event](https://github.com/armory3d/armory/wiki/reference#event) and [input](https://github.com/armory3d/armory/wiki/reference#input) categories are a good starting point for your node tree!
 
 In addition to that, nodes can have further settings (**operators** and **properties** in Blender terminology), which can alter the functionality of a node. Operators are buttons in the user interface with some functionality (for example adding new outputs). Properties are values that are unique to a node, they behave like input sockets but without the ability to connect them to another node.
 
@@ -126,6 +134,9 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
  <p>Represents a vector of <a href="https://armory3d.org/api/iron/math/Vec4.html"><code>iron.math.Vec4</code></a>. The actual used dimension might vary between nodes.</p>
  <hr>
 </details>
+
+> **Tip**:  
+> Connections between sockets have something like an "inherent direction" – connections between *Action* sockets go from output to input (an output will activate all inputs of other nodes that are connected to it and thus execute the connected nodes) while all other connections used for data transfer are the other way around: each input socket will "grab" the value from the connected output socket.
 
 ### Variable Sockets
 
