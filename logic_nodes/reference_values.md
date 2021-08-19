@@ -1,0 +1,584 @@
+# Logic Nodes Reference: *Values* nodes
+*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
+
+*This reference was built for **Armory 2021.8**.*
+
+---
+## Node Categories
+- **Basic**
+  - [Logic](https://github.com/armory3d/armory/wiki/reference_basic#logic)
+  - [Event](https://github.com/armory3d/armory/wiki/reference_basic#event)
+  - [Input](https://github.com/armory3d/armory/wiki/reference_basic#input)
+  - [Native](https://github.com/armory3d/armory/wiki/reference_basic#native)
+- **Data**
+  - [Camera](https://github.com/armory3d/armory/wiki/reference_data#camera)
+  - [Material](https://github.com/armory3d/armory/wiki/reference_data#material)
+  - [Light](https://github.com/armory3d/armory/wiki/reference_data#light)
+  - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
+  - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
+  - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+- **Motion**
+  - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
+  - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
+  - [Transform](https://github.com/armory3d/armory/wiki/reference_motion#transform)
+  - [Physics](https://github.com/armory3d/armory/wiki/reference_motion#physics)
+- ***Values***
+  - [Array](https://github.com/armory3d/armory/wiki/reference_values#array)
+  - [Math](https://github.com/armory3d/armory/wiki/reference_values#math)
+  - [Random](https://github.com/armory3d/armory/wiki/reference_values#random)
+  - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
+  - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
+- **Graphics**
+  - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
+  - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
+  - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)
+- **Sound**
+  - [Sound](https://github.com/armory3d/armory/wiki/reference_sound#sound)
+- **Misc**
+  - [Miscellaneous](https://github.com/armory3d/armory/wiki/reference_misc#miscellaneous)
+  - [Layout](https://github.com/armory3d/armory/wiki/reference_misc#layout)
+
+## Array
+### Array Add
+Adds the given value to the given array.
+
+
+![Array Add node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayAddNode.jpg)
+
+**Inputs:**
+
+- `Array`: the array to manipulate.
+- `Modify Original`: if `false`, the input array is copied before adding the value.
+- `Unique Values`: if `true`, values may occur only once in that array (only primitive data types are supported).
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_add.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayAddNode.hx)
+
+### Array Boolean
+Stores an array of boolean elements as a variable.
+
+
+![Array Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayBooleanNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayBooleanNode.hx)
+
+### Array Color
+Stores an array of color elements as a variable.
+
+
+![Array Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayColorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayColorNode.hx)
+
+### Array Contains
+Returns whether the given array contains the given value.
+
+
+![Array Contains node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayInArrayNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayInArrayNode.hx)
+
+### Array Dynamic
+Stores the given array as a variable.
+
+
+![Array Dynamic node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayNode.hx)
+
+### Array Float
+Stores an array of float elements as a variable.
+
+
+![Array Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayFloatNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayFloatNode.hx)
+
+### Array Get
+Returns the value of the given array at the given index.
+
+
+![Array Get node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_get.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayGetNode.hx)
+
+### Array Integer
+Stores an array of integer elements as a variable.
+
+
+![Array Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayIntegerNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayIntegerNode.hx)
+
+### Array Length
+Returns the length of the given array.
+
+
+![Array Length node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayLengthNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_length.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayLengthNode.hx)
+
+### Array Loop
+Loops through each item of the given array.
+
+
+![Array Loop node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayLoopNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_loop_node.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayLoopNode.hx)
+
+### Array Object
+Stores an array of object elements as a variable.
+
+
+![Array Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayObjectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayObjectNode.hx)
+
+### Array Pop
+Removes the last element of the given array.
+
+**See also:**
+
+- *[Haxe API](https://api.haxe.org/Array.html#pop)*
+
+
+![Array Pop node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayPopNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_pop.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayPopNode.hx)
+
+### Array Remove by Index
+Removes the element from the given array by its index.
+
+**See also:**
+
+- *[`Array Remove by Value`](#array-remove-by-value)*
+
+
+![Array Remove by Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_index.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveNode.hx)
+
+### Array Remove by Value
+Removes the element from the given array by its value.
+
+**See also:**
+
+- *[`Array Remove by Index`](#array-remove-by-index)*
+
+
+![Array Remove by Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveValueNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
+
+### Array Set
+Sets the value of the given array at the given index.
+
+
+![Array Set node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySetNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_set.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySetNode.hx)
+
+### Array Shift
+Removes the first element of the given array.
+
+**See also:**
+
+- *[Haxe API](https://api.haxe.org/Array.html#shift)*
+
+
+![Array Shift node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayShiftNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_shift.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayShiftNode.hx)
+
+### Array Slice
+Creates a shallow copy of the given array in the specified range.
+
+**See also:**
+
+- *[Haxe API](https://api.haxe.org/Array.html#slice)*
+
+
+![Array Slice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySliceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_slice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySliceNode.hx)
+
+### Array Splice
+Removes the given amount of elements from the given array.
+
+**See also:**
+
+- *[Haxe API](https://api.haxe.org/Array.html#splice)*
+
+
+![Array Splice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySpliceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_splice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySpliceNode.hx)
+
+### Array String
+Stores an array of string elements as a variable.
+
+
+![Array String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayStringNode.hx)
+
+### Array Vector
+Stores an array of vector elements as a variable.
+
+
+![Array Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayVectorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayVectorNode.hx)
+
+## Math
+### Clamp
+Keeps the value inside the given bound.
+
+**See also:**
+
+- *[`Map Range`](#map-range)*
+
+
+![Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNClampNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ClampNode.hx)
+
+### Compare
+Compares values.
+
+
+![Compare node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNCompareNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_compare.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CompareNode.hx)
+
+### Deg to Rad
+Converts degrees to radians.
+
+
+![Deg to Rad node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNDegToRadNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_deg_to_rad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DegToRadNode.hx)
+
+### Map Range
+Converts the given value from a range to another range.
+
+**See also:**
+
+- *[`Clamp`](#clamp)*
+
+
+![Map Range node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMapRangeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_map_range.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MapRangeNode.hx)
+
+### Math
+Mathematical operations on values.
+
+
+![Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathNode.hx)
+
+### Math Expression
+Mathematical operations on values.
+
+
+![Math Expression node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathExpressionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathExpressionNode.hx)
+
+### Matrix Math
+Multiplies matrices.
+
+
+![Matrix Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMatrixMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_matrix_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MatrixMathNode.hx)
+
+### Mix
+Interpolates between the two given values.
+
+
+![Mix node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMixNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_mix.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MixNode.hx)
+
+### Mix Vector
+Interpolates between the two given vectors.
+
+
+![Mix Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMixNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_mix_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMixNode.hx)
+
+### Quaternion Math
+Mathematical operations on quaternions.
+
+
+![Quaternion Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNQuaternionMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_quaternion_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionMathNode.hx)
+
+### Rad to Deg
+Converts radians to degrees.
+
+
+![Rad to Deg node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNRadToDegNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rad_to_deg.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RadToDegNode.hx)
+
+### Screen to World Space
+Transforms the given screen coordinates into world coordinates.
+
+
+![Screen to World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
+
+### Separate Quaternion
+Splits the given quaternion into X, Y, Z and W.
+
+
+![Separate Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
+
+### Separate RGB
+Splits the given color into RGB (red, green and blue).
+
+
+![Separate RGB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_rgb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateColorNode.hx)
+
+### Separate XYZ
+Splits the given vector into X, Y and Z.
+
+
+![Separate XYZ node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateVectorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_xyz.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateVectorNode.hx)
+
+### Vector Clamp
+Keeps the vector value inside the given range.
+
+
+![Vector Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorClampToSizeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorClampToSizeNode.hx)
+
+### Vector Math
+Mathematical operations on vectors.
+
+
+![Vector Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMathNode.hx)
+
+### World to Screen Space
+Transforms the given world coordinates into screen coordinates.
+
+
+![World to Screen Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNWorldToScreenSpaceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_world_to_screen_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WorldToScreenSpaceNode.hx)
+
+## Random
+### Random Boolean
+Generates a random boolean.
+
+
+![Random Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomBooleanNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomBooleanNode.hx)
+
+### Random Choice
+Choose a random value from a given array.
+
+
+![Random Choice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomChoiceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_choice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomChoiceNode.hx)
+
+### Random Color
+Generates a random color.
+
+
+![Random Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomColorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomColorNode.hx)
+
+### Random Float
+Generates a random float.
+
+
+![Random Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomFloatNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomFloatNode.hx)
+
+### Random Integer
+Generates a random integer.
+
+
+![Random Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomIntegerNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomIntegerNode.hx)
+
+### Random Output
+Activate a random output when the input is activated.
+
+
+![Random Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomOutputNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomOutputNode.hx)
+
+### Random Vector
+Generates a random vector.
+
+
+![Random Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomVectorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomVectorNode.hx)
+
+## String
+### Concatenate String
+Concatenates the given string.
+
+
+![Concatenate String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNConcatenateStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_concatenate_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ConcatenateStringNode.hx)
+
+### Parse Float
+Returns the floats that are in the given string.
+
+
+![Parse Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNParseFloatNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_parse_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ParseFloatNode.hx)
+
+### Split String
+Splits the given string.
+
+
+![Split String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNSplitStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_split_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SplitStringNode.hx)
+
+### String
+Stores the given string as a variable.
+
+
+![String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/StringNode.hx)
+
+### String Case
+Changes the given string case.
+
+
+![String Case node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNCaseStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_case.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CaseStringNode.hx)
+
+### String Contains
+Returns whether the given string contains a given part.
+
+
+![String Contains node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNContainsStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ContainsStringNode.hx)
+
+### String Length
+Returns the length of the given string.
+
+
+![String Length node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNLengthStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_length.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LengthStringNode.hx)
+
+### Sub String
+Returns a part of the given string.
+
+
+![Sub String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNSubStringNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_sub_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SubStringNode.hx)
+
+## Variable
+### Boolean
+Stores the given boolean as a variable. A boolean value has just two states: `true` and `false`.
+
+
+![Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNBooleanNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BooleanNode.hx)
+
+### Color
+Stores the given color as a variable.
+
+
+![Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNColorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ColorNode.hx)
+
+### Dynamic
+Stores the given dynamic value (a value with an arbitrary type) as a variable.
+
+
+![Dynamic node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNDynamicNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_dynamic.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DynamicNode.hx)
+
+### Float
+Stores the given float as a variable. If the set float value has more than 3 decimal places, the displayed value in the node will be rounded, but when you click on it you can still edit the exact value which will be used in the game as well.
+
+
+![Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNFloatNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FloatNode.hx)
+
+### Integer
+Stores the given integer (a whole number) as a variable.
+
+
+![Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNIntegerNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IntegerNode.hx)
+
+### Mask
+TO DO.
+
+
+![Mask node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNMaskNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaskNode.hx)
+
+### Quaternion
+TO DO.
+
+
+![Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
+
+### Set Variable
+Sets the value of the given variable.
+
+
+![Set Variable node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNSetVariableNode.jpg)
+
+**Inputs:**
+
+- `Variable`: this socket must be connected to a variable node (recognized by the little dot inside the socket). The value that is stored inside the connected node is changed upon activation.
+- `Value`: the value that should be written into the variable.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_set_variable.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVariableNode.hx)
+
+### Vector
+Stores the given 3D vector as a variable.
+
+
+![Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNVectorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorNode.hx)
+
