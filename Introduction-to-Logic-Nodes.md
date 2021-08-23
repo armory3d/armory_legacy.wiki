@@ -43,7 +43,7 @@ The inputs and outputs of Blender nodes are called **sockets**. To connect nodes
 So sockets allow you to send information between connected nodes. The kind of information is explained in more detail [further below](#sockets).
 
 > **Tip**:  
-> Because most nodes need an active input to be activated, nodes from the [event](https://github.com/armory3d/armory/wiki/reference#event) and [input](https://github.com/armory3d/armory/wiki/reference#input) categories are a good starting point for your node tree!
+> Because most nodes need an active input to be activated, nodes from the [event](https://github.com/armory3d/armory/wiki/reference_basic#event) and [input](https://github.com/armory3d/armory/wiki/reference_basic#input) categories are a good starting point for your node tree!
 
 In addition to that, nodes can have further settings (**operators** and **properties** in Blender terminology), which can alter the functionality of a node. Operators are buttons in the user interface with some functionality (for example adding new outputs). Properties are values that are unique to a node, they behave like input sockets but without the ability to connect them to another node.
 
