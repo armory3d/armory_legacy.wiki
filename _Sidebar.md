@@ -9,7 +9,7 @@
 
 * Essentials
 
-  * [Armory API](https://armory3d.org/api/index.html)
+  * [Armory API](http://api.armory3d.org/)
   * [Traits](traits)
   * [Multi-User](multiuser)
   * [Optimize](optimize)
