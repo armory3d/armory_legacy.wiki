@@ -24,7 +24,7 @@ With `Tessellation` selected, the level of tessellation can be set using the `Me
 Note: Vertices are displaced in normals direction. Use smooth shading (`Space - Shade Smooth`) for meshes with displacement to prevent gabs.
 
 Examples:
-- https://github.com/armory3d/armory_examples/tree/master/material_examples
+- https://github.com/armory3d/armory_examples/tree/master/material_displace
 
 ## Blending
 
