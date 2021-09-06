@@ -9,7 +9,7 @@
 
 * Essentials
 
-  * [Armory API](http://api.armory3d.org/)
+  * [Armory API](https://api.armory3d.org/)
   * [Traits](traits)
   * [Multi-User](multiuser)
   * [Optimize](optimize)
@@ -79,4 +79,4 @@
   * [Blender Essentials](https://www.youtube.com/watch?v=jBqYTgaFDxU)
   * [Iron Manual](https://github.com/armory3d/iron/wiki)
   * [Kha Manual](https://github.com/KTXSoftware/Kha/wiki)
-  * [Haxe Cookbook](http://code.haxe.org/category/beginner/)
+  * [Haxe Cookbook](https://code.haxe.org/category/beginner/)
