@@ -1,5 +1,6 @@
 # Deploying to Android
 [This tutorial will show you how in detail:](https://www.youtube.com/watch?v=Mpok_ngAEOs&t=74s)
+
 Before running on mobile device, make sure the project is optimized to consume minimal resources. It is recommended to create a `Mobile` render path in `Properties - Render - Armory Render Path`. Additionally, simplifying materials, textures and geometry may be needed. To run on the lower than the maximum available resolution, set `Armory Render Path - Post Process - Resolution` property.
 
 ## HashLink (C)
