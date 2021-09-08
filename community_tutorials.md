@@ -1,6 +1,5 @@
 # [Full tutorial series 2021.](https://www.youtube.com/watch?v=-JQi8vQ9mV0&list=PLWGY0ivGwOKIql-4AOUWeI5QvqKS6WYtw)
-<a href="https://ibb.co/NNdZFC5"><img src="https://i.ibb.co/1Xt80Q1/maxresdefault.jpg" alt="maxresdefault" border="0" /></a>
-
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/cJQmzkr9/untitled.jpg' border='0' alt='untitled'/></a>
 # Text-based Tutorials
 
 *Community-built learning material*
