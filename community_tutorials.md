@@ -6,10 +6,6 @@
 
 # Video-based Tutorials
 
-## [Armory Logic Nodes](https://www.youtube.com/playlist?list=PLCRDzlGnyXOOCrpCXlkezMTj9GTa7B0zu)
-
-[![](http://img.youtube.com/vi/i1MXcC8BCiw/0.jpg)](http://www.youtube.com/watch?v=i1MXcC8BCiw "")
-
 ## [Jayanam](https://www.youtube.com/playlist?list=PLboXykqtm8dyWWJ2UkC_8jRpDN4zW1s52)
 
 [![](http://img.youtube.com/vi/JcLBfb6EBhA/0.jpg)](http://www.youtube.com/watch?v=JcLBfb6EBhA "")
