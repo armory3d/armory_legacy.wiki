@@ -1,5 +1,3 @@
-# [Full tutorial series 2021.](https://www.youtube.com/watch?v=-JQi8vQ9mV0&list=PLWGY0ivGwOKIql-4AOUWeI5QvqKS6WYtw)
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/cJQmzkr9/untitled.jpg' border='0' alt='untitled'/></a>
 # Text-based Tutorials
 
 *Community-built learning material*
@@ -24,7 +22,13 @@
 
 [![](http://img.youtube.com/vi/b39aC6vN2Lo/0.jpg)](http://www.youtube.com/watch?v=b39aC6vN2Lo "")
 
-## [willbot studio BTS mobile game tutorial series](https://www.youtube.com/playlist?list=PLWGY0ivGwOKJdtN9g1Pk4XR18oZVAZk6V)
+## [Willbot Studio BTS](https://www.youtube.com/channel/UCqnEhEMmXIDHQoVKDGQ01XA)
+
+Armory 3D Tutorial Series:
+
+[![](https://i.postimg.cc/cJQmzkr9/untitled.jpg)](https://www.youtube.com/watch?v=-JQi8vQ9mV0&list=PLWGY0ivGwOKIql-4AOUWeI5QvqKS6WYtw "")
+
+Mobile Game Tutorial Series:
 
 [![](https://i3.ytimg.com/vi/IYGq5DopuU0/hqdefault.jpg)](https://www.youtube.com/watch?v=IYGq5DopuU0&list=PLWGY0ivGwOKJdtN9g1Pk4XR18oZVAZk6V "")
 
