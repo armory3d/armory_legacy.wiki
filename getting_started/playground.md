@@ -142,7 +142,7 @@ Create an empty object in the scene (`F3 - Add Empty`). The location of this obj
 
 Afterwards, press `Edit Script` to open the script file in your [selected code editor](https://github.com/armory3d/armory/wiki/setup#code-editor). In this tutorial, [Kode Studio](https://github.com/armory3d/armory/wiki/setup#vs-code--kode-studio-recommended), which is a dedicated code editor that includes code completion and debugging support, is used.
 
-An API documentation is available [here](https://armory3d.org/api/).
+The API documentation is available [here](https://api.armory3d.org/).
 
 ```haxe
 package arm;
