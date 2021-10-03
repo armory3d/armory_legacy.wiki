@@ -42,7 +42,7 @@ Armory tries to automatically select the correct editor. This works as follows:
 If an environment variable `VISUAL` is set, the editor is selected from the path specified there. If `VISUAL` does not exist, the environment variable `EDITOR`, which is actually intended for console-based editors, is used instead.
 If both variables do not exist, the operating system tries to choose the correct editor itself.
 
-### VS Code | Kode Studio (recommended)
+### VS Code (recommended) | Kode Studio
 - Download and install [Visual Studio Code](https://code.visualstudio.com/) and the [Kha Extension pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack) or [Kode Studio](https://github.com/Kode/KodeStudio/releases).
 - Point `Code Editor Executable` to the executable file of your installed copy:
   1. Open Armory addon's settings on the Blender Settings.
