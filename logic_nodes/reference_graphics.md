@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.8**.*
+*This reference was built for **Armory 2021.10**.*
 
 ---
 ## Node Categories
@@ -113,6 +113,14 @@ Returns whether the given UI element is visible.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/canvas/LN_get_canvas_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CanvasGetVisibleNode.hx)
 
+### Get Global Canvas Scale
+Returns the scale of the entire UI Canvas.
+
+
+![Get Global Canvas Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNGetGlobalCanvasScaleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/canvas/LN_get_global_canvas_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetGlobalCanvasScaleNode.hx)
+
 ### On Canvas Element
 Activates the output whether an action over the given UI element is done.
 
@@ -200,6 +208,14 @@ Sets whether the given UI element is visibile.
 ![Set Canvas Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetVisibleNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/canvas/LN_set_canvas_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CanvasSetVisibleNode.hx)
+
+### Set Global Canvas Scale
+Sets the scale of the entire UI Canvas.
+
+
+![Set Global Canvas Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNSetGlobalCanvasScaleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/canvas/LN_set_global_canvas_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetGlobalCanvasScaleNode.hx)
 
 ## Postprocess
 ### Colorgrading Get Global

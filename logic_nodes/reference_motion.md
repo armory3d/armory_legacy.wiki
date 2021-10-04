@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.8**.*
+*This reference was built for **Armory 2021.10**.*
 
 ---
 ## Node Categories
@@ -238,6 +238,14 @@ Sets the tilesheet paused state of the given object.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_tilesheet_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTilesheetPausedNode.hx)
 
 ## Navmesh
+### Get Agent Data
+Gets the speed and turn duration of the agent
+
+
+![Get Agent Data node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGetAgentDataNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_get_agent_data.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetAgentDataNode.hx)
+
 ### Go to Location
 Makes a NavMesh agent go to location.
 
@@ -330,7 +338,7 @@ Returns the world orientation of the given object.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_world_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetWorldNode.hx)
 
 ### Look At
-Converts the two given coordinates to a quaternion rotation.
+Returns *a* rotation that makes something look away from X,Y or Z, and instead look in the 'from->to' direction
 
 
 ![Look At node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNLookAtNode.jpg)
@@ -364,6 +372,14 @@ Deprecated. 'Use Set Object Scale' instead.
 ![Scale Object (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNScaleObjectNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_scale_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScaleObjectNode.hx)
+
+### Separate Rotation
+Decompose a rotation into one of its mathematical representations
+
+
+![Separate Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSeparateRotationNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_separate_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateRotationNode.hx)
 
 ### Separate Transform
 Separates the transform of the given object.
@@ -414,14 +430,6 @@ Sets the transform of the given object.
 ![Set Object Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSetTransformNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTransformNode.hx)
-
-### Transform
-Stores the location, rotation and scale values as a transform.
-
-
-![Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNTransformNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TransformNode.hx)
 
 ### Transform Math
 Operates the two given transform values.

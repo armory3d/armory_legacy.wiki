@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.8**.*
+*This reference was built for **Armory 2021.10**.*
 
 ---
 ## Node Categories
@@ -326,6 +326,14 @@ Converts radians to degrees.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rad_to_deg.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RadToDegNode.hx)
 
+### Rotation Math
+Mathematical operations on rotations.
+
+
+![Rotation Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNRotationMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rotation_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotationMathNode.hx)
+
 ### Screen to World Space
 Transforms the given screen coordinates into world coordinates.
 
@@ -333,14 +341,6 @@ Transforms the given screen coordinates into world coordinates.
 ![Screen to World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
-
-### Separate Quaternion
-Splits the given quaternion into X, Y, Z and W.
-
-
-![Separate Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateQuaternionNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
 
 ### Separate RGB
 Splits the given color into RGB (red, green and blue).
@@ -357,6 +357,75 @@ Splits the given vector into X, Y and Z.
 ![Separate XYZ node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateVectorNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_xyz.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateVectorNode.hx)
+
+### Tween Float
+Tween a float value
+
+
+![Tween Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenFloatNode.jpg)
+
+**Inputs:**
+
+- `Start`: Start tweening
+- `Stop`: Stop a tweening. tweening can be re-started via the `Start`input
+- `From`: Tween start value
+- `To`: Tween final value
+- `Duration`: Duartion of the tween in seconds
+
+**Outputs:**
+
+- `Out`: Executed immidiately after `Start` or `Stop` is called
+- `Tick`: Executed at every time step in the tween duration
+- `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
+- `Value`: Current tween value
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenFloatNode.hx)
+
+### Tween Rotation
+Tween rotation
+
+
+![Tween Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenRotationNode.jpg)
+
+**Inputs:**
+
+- `Start`: Start tweening
+- `Stop`: Stop a tweening. tweening can be re-started via the `Start`input
+- `From`: Tween start value
+- `To`: Tween final value
+- `Duration`: Duartion of the tween in seconds
+
+**Outputs:**
+
+- `Out`: Executed immidiately after `Start` or `Stop` is called
+- `Tick`: Executed at every time step in the tween duration
+- `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
+- `Value`: Current tween value
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenRotationNode.hx)
+
+### Tween Vector
+Tween a vector value
+
+
+![Tween Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenVectorNode.jpg)
+
+**Inputs:**
+
+- `Start`: Start tweening
+- `Stop`: Stop a tweening. tweening can be re-started via the `Start`input
+- `From`: Tween start value
+- `To`: Tween final value
+- `Duration`: Duartion of the tween in seconds
+
+**Outputs:**
+
+- `Out`: Executed immidiately after `Start` or `Stop` is called
+- `Tick`: Executed at every time step in the tween duration
+- `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
+- `Value`: Current tween value
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenVectorNode.hx)
 
 ### Vector Clamp
 Keeps the vector value inside the given range.
@@ -553,13 +622,13 @@ TO DO.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaskNode.hx)
 
-### Quaternion
-TO DO.
+### Rotation
+A rotation, created from one of its possible mathematical representations
 
 
-![Quaternion node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
+![Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNRotationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotationNode.hx)
 
 ### Set Variable
 Sets the value of the given variable.
@@ -573,6 +642,14 @@ Sets the value of the given variable.
 - `Value`: the value that should be written into the variable.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_set_variable.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVariableNode.hx)
+
+### Transform
+Stores the location, rotation and scale values as a transform.
+
+
+![Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNTransformNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TransformNode.hx)
 
 ### Vector
 Stores the given 3D vector as a variable.
