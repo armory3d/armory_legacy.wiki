@@ -78,7 +78,7 @@ class TestNode(ArmLogicTreeNode):
     # code later, increment this version so that older projects get
     # updated automatically.
     # See https://github.com/armory3d/armory/wiki/logicnodes#node-versioning
-    arm_version = 0
+    arm_version = 1
 
     def init(self, context):
         self.add_input('ArmNodeSocketAction', 'In')
