@@ -34,7 +34,7 @@ Thank you for contributing to Armory! Armory is an open source project and depen
   ```
   You need to fork the repository only once, but if you don't know how to use Git, it is the best to fork it everytime you want to open a new pull request. The old fork gets overwritten then.
 
-- Apply your changes, then open a command line in your forked repository and push the changes:
+- Apply your changes to your local files, then open a command line in your forked repository and push the changes:
   ```batch
   git add .
   git commit -m "My armory patch description"
