@@ -67,7 +67,7 @@ It is possible to retrieve additional light and scene data via [uniforms](https:
 
 - **Custom materials**:
 
-  To pass a uniform to the fragment shader, add an entry in the material definition ([example](https://github.com/armory3d/armory_examples/blob/master/material_shaders/Bundled/MyMaterial/MyMaterial.json)) under `"shader_datas" > "contexts" > "constants"`:
+  To pass a uniform to the fragment shader, add an entry in the material definition ([example](https://github.com/armory3d/armory_examples/blob/master/material_shaders/Bundled/MyCustomMaterial/MyCustomMaterial.json)) under `"shader_datas" > "contexts" > "constants"`:
 
   ```json
   {
