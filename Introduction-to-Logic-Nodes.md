@@ -153,7 +153,9 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 </details>
 
 > **Tip**:  
-> Connections between sockets have something like an "inherent direction" – connections between *Action* sockets go from output to input (an output will activate all inputs of other nodes that are connected to it and thus execute the connected nodes) while all other connections used for data transfer are the other way around: each input socket will "grab" the value from the connected output socket.
+> Connections between sockets have something like an "inherent direction":
+> - Connections between *Action* sockets go from output to input. An output will activate all inputs of other nodes that are connected to it and thus execute the connected nodes.
+> - All other connections used for data transfer are the other way around: each input socket will "grab" the value from the connected output socket.
 
 ### Variable Sockets
 
