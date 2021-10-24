@@ -130,7 +130,7 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 
  <p>There are the following ways of specifying a rotation:
    <ul>
-     <li><code>Euler Angles</code>: specifies the amount of rotation (in degrees or radians) around the X, Y and Z axis.</li>
+     <li><code>Euler Angles</code>: specifies the amount of rotation (in degrees or radians) around the X, Y and Z axis.<br/> The order of the <a href="https://en.wikipedia.org/wiki/Euler_angles">Euler representation</a> (here shown as its default value, <code>XYZ</code>) specifies in which order the 1-axis rotations are applied. For instance <code>XYZ</code> corresponds to having a pure-X rotation on the object, but also having a parent object with a pure-Y rotation, which itself has a parent object with a pure-Z rotation.</li>
      <li><code>Axis/Angle</code>: The XYZ vector describes the axis around which to rotate. The angle is the amount of rotation in degrees or radians.</li>
      <li><code>Quaternion</code>: specifies the rotation with a <a href="https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation">quaternion</a>.</li>
    </ul>
