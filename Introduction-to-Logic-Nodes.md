@@ -122,6 +122,23 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 </details>
 
 <details>
+ <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_rotation.svg"/> <strong>Rotation</strong> socket</summary>
+ <br>
+ <p>Represents an 3-dimensional rotation. Rotation sockets let you specify rotations in a large variety of representations. Internally the socket data is converted to a quaternion.</p>
+
+ <p><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/rotation_socket.png" alt="Screenshot of the rotation socket UI"/></p>
+
+ <p>There are the following ways of specifying a rotation:
+   <ul>
+     <li><code>Euler Angles</code>: specifies the amount of rotation (in degrees or radians) around the X, Y and Z axis.</li>
+     <li><code>Axis/Angle</code>: The XYZ vector describes the axis around which to rotate. The angle is the amount of rotation in degrees or radians.</li>
+     <li><code>Quaternion</code>: specifies the rotation with a <a href="https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation">quaternion</a>.</li>
+   </ul>
+ </p>
+ <hr>
+</details>
+
+<details>
  <summary><img src="https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/sockettype_string.svg"/> <strong>String</strong> socket</summary>
  <br>
  <p>Represents a sequence of characters (text).</p>
