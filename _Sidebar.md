@@ -37,6 +37,7 @@
   * Shadows 
      * [Shadow Map Atlasing](Shadow-Map-Atlasing)
   * [Tilesheets](Tilesheets)
+  * [Shape Keys](Shape-Keys)
 
 * Code
 
