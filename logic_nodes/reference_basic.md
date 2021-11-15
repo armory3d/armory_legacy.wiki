@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.10**.*
+*This reference was built for **Armory 2021.11**.*
 
 ---
 ## Node Categories
@@ -86,7 +86,7 @@ Sets the return value for the given function.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_function_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FunctionOutputNode.hx)
 
 ### Gate
-Logic nodes way to do "if" statements. When activated, it compares if its two inputs are being Equal, Greater Equal, Less Equal, or Not Equal, regardless of variable type, and passes through its active input to the output that matches the result of the comparison. "And" and "Or" are being used for booleans only, and pass through the input when both booleans are true (And) or at least one (Or).
+Logic nodes way to do "if" statements. When activated, it compares if its two inputs are being Equal, Greater Equal, Less Equal, Not Equal, or Between, regardless of variable type, and passes through its active input to the output that matches the result of the comparison. "And" and "Or" are being used for booleans only, and pass through the input when both booleans are true (And) or at least one (Or).
 
 
 ![Gate node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNGateNode.jpg)
@@ -746,7 +746,7 @@ Activates the output on the given virtual button event.
 The Native category contains nodes which interact with the system (Input/Output functionality, etc.) or Haxe.
 
 ### Call Haxe Static
-Calls the given static Haxe function.
+Calls the given static Haxe function and optionally passes arguments to it. **Compatibility info**: prior versions of this node didn't accept arguments and instead implicitly passed the current logic tree object as the first argument. In newer versions you need to pass that argument explicitly if the called function expects it.
 
 
 ![Call Haxe Static node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNCallHaxeStaticNode.jpg)

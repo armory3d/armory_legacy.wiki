@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.10**.*
+*This reference was built for **Armory 2021.11**.*
 
 ---
 ## Node Categories
@@ -216,6 +216,14 @@ Returns the euclidian distance between the two given objects.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_distance.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetDistanceNode.hx)
 
+### Get Object By Uid
+Searches for a object with this uid in the current active scene and returns it.
+
+
+![Get Object By Uid node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectByUidNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_by_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectByUidNode.hx)
+
 ### Get Object Child
 Returns the child of the given object by the child object's name.
 
@@ -279,6 +287,14 @@ Returns the value of the given object property.
 ![Get Object Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetPropertyNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetPropertyNode.hx)
+
+### Get Object Uid
+Returns the uid of the given object.
+
+
+![Get Object Uid node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetUidNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetUidNode.hx)
 
 ### Get Object Visible
 Returns whether the given object or its visual components are visible.

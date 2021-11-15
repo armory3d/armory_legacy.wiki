@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.10**.*
+*This reference was built for **Armory 2021.11**.*
 
 ---
 ## Node Categories
@@ -342,6 +342,16 @@ Transforms the given screen coordinates into world coordinates.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
 
+### Separate Quaternion (do not use: quaternions sockets have been 
+> **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Do not use quaternion sockets.
+
+Splits the given quaternion into X, Y, Z and W.
+
+
+![Separate Quaternion (do not use: quaternions sockets have been  node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
+
 ### Separate RGB
 Splits the given color into RGB (red, green and blue).
 
@@ -621,6 +631,16 @@ TO DO.
 ![Mask node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNMaskNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaskNode.hx)
+
+### Quaternion (Deprecated)
+> **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Do not use quaternion sockets.
+
+TO DO.
+
+
+![Quaternion (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
 
 ### Rotation
 A rotation, created from one of its possible mathematical representations
