@@ -14,7 +14,7 @@
 
 Create a new preset in `Properties - Render - Armory Exporter` and select `Windows (C)` target. Hit `Publish` to export Visual Studio project files.
 
-To proceed, install [Visual Studio](https://www.visualstudio.com/vs/community/). Make sure to install components for compiling C++ code. Once installed, open the project located at `blend_file_location/build_projectname/windows-hl-build/project_name.sln`.
+To proceed, install [Visual Studio](https://linkify.me/rnV6o1X). Make sure to install components for compiling C++ code. Once installed, open the project located at `blend_file_location/build_projectname/windows-hl-build/project_name.sln`.
 
 <div style="width:75%"><img src="https://github.com/armory3d/armory_wiki_images/raw/master/deploy/windows/1.jpg"></div>
 
