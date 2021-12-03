@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.11**.*
+*This reference was built for **Armory 2021.12**.*
 
 ---
 ## Node Categories
@@ -413,6 +413,29 @@ Tween rotation
 - `Value`: Current tween value
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenRotationNode.hx)
+
+### Tween Transform
+Tween Transform
+
+
+![Tween Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenTransformNode.jpg)
+
+**Inputs:**
+
+- `Start`: Start tweening
+- `Stop`: Stop a tweening. tweening can be re-started via the `Start`input
+- `From`: Tween start value
+- `To`: Tween final value
+- `Duration`: Duartion of the tween in seconds
+
+**Outputs:**
+
+- `Out`: Executed immidiately after `Start` or `Stop` is called
+- `Tick`: Executed at every time step in the tween duration
+- `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
+- `Value`: Current tween value
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenTransformNode.hx)
 
 ### Tween Vector
 Tween a vector value

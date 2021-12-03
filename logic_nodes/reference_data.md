@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.11**.*
+*This reference was built for **Armory 2021.12**.*
 
 ---
 ## Node Categories
@@ -332,6 +332,22 @@ Stores the given object as a variable.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ObjectNode.hx)
 
+### Raycast Closest Object
+it takes an objects array and returns true of false if at least one of those objects is touched at screen (x, y), the object that is touched and the (x,y, z) position of that touch if returned
+
+
+![Raycast Closest Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRaycastClosestObjectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_raycast_closest_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RaycastClosestObjectNode.hx)
+
+### Raycast Object
+it takes an object and returns true or false if the object is touched at screen (x, y) and the (x,y, z) position of that touch if returned
+
+
+![Raycast Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRaycastObjectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_raycast_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RaycastObjectNode.hx)
+
 ### Remove Object
 Removes the given object from the scene.
 
@@ -395,6 +411,14 @@ Sets the value of the given object property. This node can be used to share vari
 ![Set Object Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetPropertyNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetPropertyNode.hx)
+
+### Set Object Shape Key
+Sets shape key value of the object
+
+
+![Set Object Shape Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetObjectShapeKeyNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_shape_key.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetObjectShapeKeyNode.hx)
 
 ### Set Object Visible
 Sets whether the given object is visible.
