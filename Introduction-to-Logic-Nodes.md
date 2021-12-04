@@ -159,7 +159,13 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 
 ### Variable Sockets
 
-Some sockets have a small dot inside of them. This dot tells you that this socket is an interface to a variable value that is stored between executions of this trait (over mulitple frames). Nodes for working with variables can be found in the [Variable category](https://github.com/armory3d/armory/wiki/reference#variable).
+Some sockets have a small dot inside of them. This dot tells you that this socket is an interface to a variable value that is stored between executions of this trait (over multiple frames). Nodes for working with variables can be found in the [Variable category](https://github.com/armory3d/armory/wiki/reference#variable).
+
+## Variable Nodes
+
+To ease the setting or getting the values of [variable nodes](https://github.com/armory3d/armory/wiki/reference_values#variable), `set variable` and `get variable` nodes may be used.
+
+The usage involves giving an unique ID to the variable node in the `Sidebar` of the `Node Editor` as shown below:
 
 ## Performance
 Although logic nodes are automatically converted to Haxe code, using them results in a slight overhead compared to hand-made Haxe scripts. The connections between nodes have to be followed before executing a connected node and calling functions of node classes usually requires a *very small* amount of time, with no [inlining](https://haxe.org/manual/class-field-inline.html) possible.
