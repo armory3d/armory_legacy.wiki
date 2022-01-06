@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2021.12**.*
+*This reference was built for **Armory 2022.1**.*
 
 ---
 ## Node Categories
@@ -168,6 +168,14 @@ Plays the given tilesheet action.
 ![Play Tilesheet node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPlayTilesheetNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_play_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PlayTilesheetNode.hx)
+
+### Remove Parent Bone
+Removes the given object parent to the given bone.
+
+
+![Remove Parent Bone node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNRemoveParentBoneNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_remove_parent_bone.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveParentBoneNode.hx)
 
 ### Resume Action (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Action Paused`](#set-action-paused). 
@@ -808,6 +816,14 @@ Picks the rigid body in the given location using the screen coordinates (2D).
 - `Normal`: the hit normal in world coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_pick_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PickObjectNode.hx)
+
+### RB Is Active
+Returns whether the given rigid body is active or sleeping.
+
+
+![RB Is Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNIsRigidBodyActiveNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_is_rb_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsRigidBodyActiveNode.hx)
 
 ### Ray Cast
 Casts a physics ray and returns the first object that is hit by this ray.
