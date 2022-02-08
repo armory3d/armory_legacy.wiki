@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.1**.*
+*This reference was built for **Armory 2022.2**.*
 
 ---
 ## Node Categories
@@ -117,8 +117,8 @@ Set an image value material parameter to the specified object.
 **Inputs:**
 
 - `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
-- `Per Object`: 
-  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Per Object`: - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.
+  - `Disabled`: Set parameter globally, including this object.
 - `Material`: Material whose parameter to be set.
 - `Node`: Name of the parameter.
 - `Image`: Name of the image.
@@ -138,8 +138,8 @@ Set a color or vector value material parameter to the specified object.
 **Inputs:**
 
 - `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
-- `Per Object`: 
-  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Per Object`: - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.
+  - `Disabled`: Set parameter globally, including this object.
 - `Material`: Material whose parameter to be set.
 - `Node`: Name of the parameter.
 - `Color`: Color or vector input.
@@ -159,8 +159,8 @@ Set a float value material parameter to the specified object.
 **Inputs:**
 
 - `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
-- `Per Object`: 
-  - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.  - `Disabled`: Set parameter globally, including this object.
+- `Per Object`: - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.
+  - `Disabled`: Set parameter globally, including this object.
 - `Material`: Material whose parameter to be set.
 - `Node`: Name of the parameter.
 - `Float`: float value.
@@ -186,6 +186,14 @@ TO DO.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_object_material_slot.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialSlotNode.hx)
 
 ## Light
+### Set Area Light Size
+Sets the size of the given area light.
+
+
+![Set Area Light Size node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetAreaLightSizeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_area_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetAreaLightSizeNode.hx)
+
 ### Set Light Color
 Sets the color of the given light.
 
@@ -201,6 +209,22 @@ Sets the strenght of the given light.
 ![Set Light Strength node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetLightStrengthNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_light_strength.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetLightStrengthNode.hx)
+
+### Set Spot Light Blend
+Sets the blend of the given spot light.
+
+
+![Set Spot Light Blend node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetSpotLightBlendNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_spot_light_blend.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetSpotLightBlendNode.hx)
+
+### Set Spot Light Size
+Sets the size of the given spot light.
+
+
+![Set Spot Light Size node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetSpotLightSizeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_spot_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetSpotLightSizeNode.hx)
 
 ## Object
 ### Get Distance
@@ -401,7 +425,9 @@ Sets the direct parent (nearest in the hierarchy) of the given object.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetParentNode.hx)
 
 ### Set Object Property
-Sets the value of the given object property. This node can be used to share variables between different traits. If the trait(s) you want to access the variable with are on different objects, use the *[`Global Object`](#global-object)* node to store the data. Every trait can access this one.
+Sets the value of the given object property.
+
+This node can be used to share variables between different traits. If the trait(s) you want to access the variable with are on different objects, use the *[`Global Object`](#global-object)* node to store the data. Every trait can access this one.
 
 **See also:**
 
@@ -449,6 +475,14 @@ Spawns an object bearing the given name, even if not present in the active scene
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_spawn_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnObjectByNameNode.hx)
 
 ## Scene
+### Add Object to Collection
+Add Object to a collection.
+
+
+![Add Object to Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNAddObjectToGroupNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_add_object_to_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddObjectToGroupNode.hx)
+
 ### Collection
 Returns the objects of the given collection as an array.
 
@@ -512,6 +546,14 @@ Removes the given collection from the scene.
 ![Remove Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveGroupNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_remove_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveGroupNode.hx)
+
+### Remove Object from Collection
+Remove Object from a collection.
+
+
+![Remove Object from Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveObjectFromGroupNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_remove_object_from_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveObjectFromGroupNode.hx)
 
 ### Remove Scene Active
 Removes the active scene.

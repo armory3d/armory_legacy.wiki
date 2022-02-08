@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.1**.*
+*This reference was built for **Armory 2022.2**.*
 
 ---
 ## Node Categories
@@ -42,7 +42,7 @@
 Logic nodes are used to control execution flow using branching, loops, gates etc.
 
 ### Alternate Output
-Activates the outputs `0` and `1` alternating every time it is active.
+Activates the outputs alternating every time it is active.
 
 
 ![Alternate Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNAlternateNode.jpg)
@@ -86,7 +86,9 @@ Sets the return value for the given function.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_function_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FunctionOutputNode.hx)
 
 ### Gate
-Logic nodes way to do "if" statements. When activated, it compares if its two inputs are being Equal, Greater Equal, Less Equal, Not Equal, or Between, regardless of variable type, and passes through its active input to the output that matches the result of the comparison. "And" and "Or" are being used for booleans only, and pass through the input when both booleans are true (And) or at least one (Or).
+Logic nodes way to do "if" statements. When activated, it compares if its two inputs are being Equal, Greater Equal, Less Equal, Not Equal, or Between, regardless of variable type, and passes through its active input to the output that matches the result of the comparison.
+
+"And" and "Or" are being used for booleans only, and pass through the input when both booleans are true (And) or at least one (Or).
 
 
 ![Gate node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNGateNode.jpg)
@@ -206,8 +208,8 @@ Activates the output when at least one connected input is activated. If multiple
 
 **Options:**
 
-- `Execution Mode`: The node's behaviour if multiple inputs are active on the same frame. 
-  - `Once Per Input`: If multiple inputs are active on one frame, activate the output for each active input individually (simple forwarding). 
+- `Execution Mode`: The node's behaviour if multiple inputs are active on the same frame.
+  - `Once Per Input`: If multiple inputs are active on one frame, activate the output for each active input individually (simple forwarding).
   - `Once Per Frame`: If multiple inputs are active on one frame, trigger the output only once.
 - `New`: Add a new input socket.
 - `X Button`: Remove the lowermost input socket.
@@ -259,8 +261,8 @@ Selects one of multiple values (of arbitrary types) based on some input state. T
 
 **Options:**
 
-- `Execution Mode`: Specifies the condition that determines what value to choose. 
-  - `From Index`: Select the value at the given index. If there is no value at that index, the value plugged in to the `Default` input is used instead (`null` if unconnected). 
+- `Execution Mode`: Specifies the condition that determines what value to choose.
+  - `From Index`: Select the value at the given index. If there is no value at that index, the value plugged in to the `Default` input is used instead (`null` if unconnected).
   - `From Input`: This mode uses input pairs of one action socket and one value socket. Depending on which action socket is activated, the associated value socket (the value with the same index as the activated action input) is forwarded to the `Value` output.
 - `New`: Add a new value to the list of values.
 - `X Button`: Remove the value with the highest index.
@@ -438,6 +440,28 @@ Returns the coordinates of the given gamepad.
 - `Gamepad`: the ID of the gamepad.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_gamepad_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GamepadCoordsNode.hx)
+
+### Gamepad Sticks
+Activates the output on the given gamepad event.
+
+**See also:**
+
+- *[`Gamepad Coords`](#gamepad-coords)*
+
+
+![Gamepad Sticks node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGamepadSticksNode.jpg)
+
+**Inputs:**
+
+- `Gamepad`: the ID of the gamepad.
+
+**Options:**
+
+- `state`: the state of the gamepad stick to listen to.
+- `stick`: the gamepad stick that should activate the output.
+- `axis`: the gamepad stick axis value
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_gamepad_sticks.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GamepadSticksNode.hx)
 
 ### Get Cursor Location
 Returns the mouse cursor location in screen coordinates (pixels).
@@ -746,7 +770,9 @@ Activates the output on the given virtual button event.
 The Native category contains nodes which interact with the system (Input/Output functionality, etc.) or Haxe.
 
 ### Call Haxe Static
-Calls the given static Haxe function and optionally passes arguments to it. **Compatibility info**: prior versions of this node didn't accept arguments and instead implicitly passed the current logic tree object as the first argument. In newer versions you need to pass that argument explicitly if the called function expects it.
+Calls the given static Haxe function and optionally passes arguments to it.
+
+**Compatibility info**: prior versions of this node didn't accept arguments and instead implicitly passed the current logic tree object as the first argument. In newer versions you need to pass that argument explicitly if the called function expects it.
 
 
 ![Call Haxe Static node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNCallHaxeStaticNode.jpg)
@@ -826,7 +852,7 @@ Print the given value to the console.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_print.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PrintNode.hx)
 
 ### Read File
-Returns the content of the given file.
+Reads the given file and returns its content.
 
 **See also:**
 
@@ -835,10 +861,20 @@ Returns the content of the given file.
 
 ![Read File node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNReadFileNode.jpg)
 
+**Inputs:**
+
+- `File`: the asset name of the file as used by Kha.
+- `Use cache`: if unchecked, re-read the file from disk every time the node is executed. Otherwise, cache the file after the first read and return the cached content.
+
+**Outputs:**
+
+- `Loaded`: activated after the file has been read. If the file doesn't exist, the output is not activated.
+- `Content`: the content of the file.
+
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_read_file.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ReadFileNode.hx)
 
 ### Read JSON
-Returns the content of the given JSON file.
+Reads the given JSON file and returns its content.
 
 **See also:**
 
@@ -847,10 +883,22 @@ Returns the content of the given JSON file.
 
 ![Read JSON node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNReadJsonNode.jpg)
 
+**Inputs:**
+
+- `File`: the asset name of the file as used by Kha.
+- `Use cache`: if unchecked, re-read the file from disk every time the node is executed. Otherwise, cache the file after the first read and return the cached content.
+
+**Outputs:**
+
+- `Loaded`: activated after the file has been read. If the file doesn't exist, the output is not activated.
+- `Dynamic`: the content of the file.
+
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_read_json.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ReadJsonNode.hx)
 
 ### Read Storage
-Reads a stored content.
+Reads a value from the application's default storage file. Each value is uniquely identified by a key.
+
+For a detailed explanation of the storage system, please read the documentation for the [`Write Storage`](#write-storage) node.
 
 **See also:**
 
@@ -898,7 +946,9 @@ Closes the application.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_shutdown.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ShutdownNode.hx)
 
 ### Write File
-Writes the given content in the given file.
+Writes the given string content to the given file. If the file already exists, the existing content of the file is overwritten.
+
+> **This node is currently only implemented on Krom**
 
 **See also:**
 
@@ -907,10 +957,17 @@ Writes the given content in the given file.
 
 ![Write File node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNWriteFileNode.jpg)
 
+**Inputs:**
+
+- `File`: the name of the file, relative to `Krom.getFilesLocation()`
+- `Content`: the content to write to the file.
+
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_write_file.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WriteFileNode.hx)
 
 ### Write JSON
-Writes the given content in the given JSON file.
+Writes the given content to the given JSON file. If the file already exists, the existing content of the file is overwritten.
+
+> **This node is currently only implemented on Krom**
 
 **See also:**
 
@@ -919,10 +976,27 @@ Writes the given content in the given JSON file.
 
 ![Write JSON node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNWriteJsonNode.jpg)
 
+**Inputs:**
+
+- `File`: the name of the file, relative to `Krom.getFilesLocation()`, including the file extension.
+- `Dynamic`: the content to write to the file. Can be any type that can be serialized to JSON.
+
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_write_json.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WriteJsonNode.hx)
 
 ### Write Storage
-Writes the given content in the given key.
+Writes a given value to the application's default storage file. Each value is uniquely identified by a key, which can be used to later read the value from the storage file.
+
+Each key can only refer to one value, so writing a second value with a key that is already used overwrites the already stored value with the second value.
+
+The location of the default storage file varies on different platforms, as implemented by the Kha storage API:
+- *Windows*: `%USERPROFILE%/Saved Games/<application name>/default.kha`
+- *Linux*: one of `$HOME/.<application name>/default.kha`, `$XDG_DATA_HOME/.<application name>/default.kha` or `$HOME/.local/share/default.kha`
+- *MacOS*: `~/Library/Application Support/<application name>/default.kha`
+- *iOS*: `~/Library/Application Support/<application name>/default.kha`
+- *Android*: `<internalDataPath>/<application package name>/files/default.kha`
+- *HTML 5*: saved in the local storage (web storage API) for the project's [origin](https://developer.mozilla.org/en-US/docs/Glossary/Origin).
+
+`<application name>` refers to the name set at `Armory Exporter > Name`, `<application package name>` is the generated package name on Android.
 
 **See also:**
 

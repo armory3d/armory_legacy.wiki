@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.1**.*
+*This reference was built for **Armory 2022.2**.*
 
 ---
 ## Node Categories
@@ -169,6 +169,14 @@ Removes the element from the given array by its value.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
 
+### Array Sample
+Take a sample of n items from an array (boolean option to remove those items from original array)
+
+
+![Array Sample node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySampleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_sample.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySampleNode.hx)
+
 ### Array Set
 Sets the value of the given array at the given index.
 
@@ -188,6 +196,14 @@ Removes the first element of the given array.
 ![Array Shift node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayShiftNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_shift.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayShiftNode.hx)
+
+### Array Shuffle
+Shuffle the items in the array and return a new array
+
+
+![Array Shuffle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayShuffleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_shuffle.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayShuffleNode.hx)
 
 ### Array Slice
 Creates a shallow copy of the given array in the specified range.
@@ -257,6 +273,21 @@ Converts degrees to radians.
 ![Deg to Rad node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNDegToRadNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_deg_to_rad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DegToRadNode.hx)
+
+### Float Delta Interpolate
+Linearly interpolate to a new value with specified interpolation `Rate`.
+
+
+![Float Delta Interpolate node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNFloatDeltaInterpolateNode.jpg)
+
+**Inputs:**
+
+- `From`: Value to interpolate from.
+- `To`: Value to interpolate to.
+- `Delta Time`: Delta Time.
+- `Rate`: Rate of interpolation.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_float_delta_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FloatDeltaInterpolateNode.hx)
 
 ### Map Range
 Converts the given value from a range to another range.
@@ -664,6 +695,19 @@ TO DO.
 ![Quaternion (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
+
+### Retain Value
+Retains the input value
+
+
+![Retain Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNRetainValueNode.jpg)
+
+**Inputs:**
+
+- `Retain`: Retains the value when exeuted.
+- `Value`: The value that should be retained.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_retain_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RetainValueNode.hx)
 
 ### Rotation
 A rotation, created from one of its possible mathematical representations
