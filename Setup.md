@@ -1,12 +1,12 @@
 ## Installation
 
 The Armory engine is distributed as a Blender add-on:
-- [Download](https://www.blender.org/download/) Blender 2.93 LTS (earlier versions are not supported).
-- [Download](https://armory3d.org/download.html) and unpack the Armory SDK.
-- In Blender, select `Edit > Preferences...` and navigate to the `Add-ons` tab.
-- Click the `Install...` button.
-- Select the `armory.py` file located in the extracted `ArmorySDK` folder.
-- Enable the Armory add-on in Blender: Simply click the checkbox next to `Render: Armory` from within `Preferences: Add-ons`.
+1. [Download](https://www.blender.org/download/) Blender 2.93 LTS (earlier versions are not supported).
+2. [Download](https://armory3d.org/download.html) and unpack the Armory SDK.
+3. In Blender, select `Edit > Preferences...` and navigate to the `Add-ons` tab.
+4. Click the `Install...` button.
+5. Select the `armory.py` file located in the extracted `ArmorySDK` folder.
+6. Enable the Armory add-on in Blender: Simply click the checkbox next to `Render: Armory` from within `Preferences: Add-ons`.
 
 Armory comes with a version of [Haxe](https://haxe.org/) and [Kha](https://kha.tech/), so you don't need to install those components separately.
 
@@ -43,37 +43,32 @@ If an environment variable `VISUAL` is set, the editor is selected from the path
 If both variables do not exist, the operating system tries to choose the correct editor itself.
 
 ### VS Code (recommended) | Kode Studio
-- Download and install [Visual Studio Code](https://code.visualstudio.com/) and the [Kha Extension pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack) or [Kode Studio](https://github.com/Kode/KodeStudio/releases).
-- Point `Code Editor Executable` to the executable file of your installed copy:
-  1. Open Armory addon's settings on the Blender Settings.
-  2. Toggle `Show advanced` if it's disabled.
-  3. Select the `VS Code | Kode Studio` option in the `Code Editor` dropdown.
-  4. Point to where the vs code executable is.
-    * For Windows, it may be in one of the following directories, depending of the version you have installed:
-      ```C:\Program Files (x86)\Microsoft VS Code\```,
-      ```C:\Program Files\Microsoft VS Code\```,
-      ```C:\Users\{UserName}\AppData\Local\Programs\Microsoft VS Code\```.
-    * For Linux, by default it's installed in ```/usr/bin/code``` or ```snap/bin/code``` if you are using snap. You can check the install dir  by running ```which code``` or ```whereis code``` on the terminal.
-
-    ![Setting up VS Code](https://github.com/armory3d/armory_wiki_images/blob/master/setup/code.gif "Setting up VS Code, as seen on Linux")
- 
-- Then, make sure the next three paths are setup properly in Visual Studio Code's Settings after installing the `Kha Extension Pack`:
-  ```
-  "haxe.executable": "ArmorySDK/Kha/Tools/haxe/haxe-linux64",
-  "kha.khaPath": "ArmorySDK/Kha",
-  "krom.kromPath": "ArmorySDK/Krom"
-  ``` 
-  To do so: 
-  1) Open the command palette by pressing F1.
-  2) Then type `Preferences: Open Settings (JSON)` to bring up the option.
-  3) Click the option and paste the above paths at the end of the file inside the brackets. 
-  4) Make sure to modify the paths so they point correctly to where the SDK with the specified subfolder is for each.
-  
+1. Download and install [Visual Studio Code](https://code.visualstudio.com/) and the [Kha Extension pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack) or [Kode Studio](https://github.com/Kode/KodeStudio/releases).
+2. Open Armory addon's settings on the Blender Settings.
+3. Toggle `Show Advanced` if it's disabled.
+4. Select the `VS Code | Kode Studio` option in the `Code Editor` dropdown.
+5. Point `Code Editor Executable` to the executable file of your installed copy:
+   - For **Windows**, it may be in one of the following directories, depending of the version you have installed:
+     - `C:\Program Files (x86)\Microsoft VS Code\`
+     - `C:\Program Files\Microsoft VS Code\`
+     - `C:\Users\{UserName}\AppData\Local\Programs\Microsoft VS Code\`
+   - For **Linux**, by default it's installed in `/usr/bin/code` or `snap/bin/code` if you are using snap. You can check the install dir by running `which code` or `whereis code` on the terminal.<br/><br/>
+   ![Setting up VS Code](https://github.com/armory3d/armory_wiki_images/blob/master/setup/code.gif "Setting up VS Code, as seen on Linux")
+6. Finally, to make sure the *Kha Extension Pack* uses the correct versions of Haxe, Kha and Krom:
+   1. Open the command palette by pressing F1.
+   2. Then type `Preferences: Open Settings (JSON)` and click on the option with that label.
+   3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets (**make sure to modify the paths below so that they correctly point to the respective subfolders in your SDK!**):
+      ```json
+      "haxe.executable": "ArmorySDK/Kha/Tools/haxe/haxe-linux64",
+      "kha.khaPath": "ArmorySDK/Kha",
+      "krom.kromPath": "ArmorySDK/Krom"
+      ```
+      Save the file after adding and modifiying these lines and you're good to go!
 
 ### Sublime Text
 - Download [Sublime Text](https://www.sublimetext.com/) + (optional) [Haxe Bundle](https://packagecontrol.io/packages/Haxe) from Sublime's [PackageControl](https://packagecontrol.io/installation)
-- Point `Code Editor Executable` to the executable file of your installed copy.
-- Then, a basic _[project_name].sublime-project_ file gets created if it doesn't exist yet.
+- In the Armory preferences, point `Code Editor Executable` to the executable file of your installed copy like it is explained in the section for [VSCode](#vs-code-recommended--kode-studio) above.
+- Then, for each project a basic _[project_name].sublime-project_ file gets created upon export if it doesn't exist yet.
 
 ### Custom
 - Point `Code Editor Executable` to the executable file of your custom editor.
