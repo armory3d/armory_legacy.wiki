@@ -57,11 +57,11 @@ If both variables do not exist, the operating system tries to choose the correct
 6. Finally, to make sure the *Kha Extension Pack* uses the correct versions of Haxe, Kha and Krom:
    1. Open the command palette by pressing F1.
    2. Then type `Preferences: Open Settings (JSON)` and click on the option with that label.
-   3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets (**make sure to modify the paths below so that they correctly point to the respective subfolders in your SDK!**):
+   3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets (**make sure to replace `<ArmorySDK>` below with your SDK path!**):
       ```json
-      "haxe.executable": "ArmorySDK/Kha/Tools/haxe/haxe-linux64",
-      "kha.khaPath": "ArmorySDK/Kha",
-      "krom.kromPath": "ArmorySDK/Krom"
+      "haxe.executable": "<ArmorySDK>/Kha/Tools/haxe/haxe-linux64",
+      "kha.khaPath": "<ArmorySDK>/Kha",
+      "krom.kromPath": "<ArmorySDK>/Krom"
       ```
       Save the file after adding and modifiying these lines and you're good to go!
 
