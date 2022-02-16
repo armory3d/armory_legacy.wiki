@@ -2,7 +2,14 @@
 
 The Armory engine is distributed as a Blender add-on:
 1. [Download](https://www.blender.org/download/) Blender 2.93 LTS (earlier versions are not supported).
-2. [Download](https://armory3d.org/download.html) and unpack the Armory SDK.
+2. [Download](https://armory3d.org/download.html) and unpack the Armory SDK.<br/><br/>
+   > **"Where should I unpack the SDK?"**
+   >
+   > You can unpack the SDK virtually everywhere, but to prevent strange errors:
+   > - make sure it is not in a location where Blender or Armory do not have the permission to read, write or execute files (e.g. in `C:\Program Files\` on Windows).
+   > - do not save the SDK in a path that is handled by a cloud software (e.g. OneDrive), the software might remove files on your local drive after synchronization with the cloud.
+   > <br/>
+   > The same goes for your personal project files!
 3. In Blender, select `Edit > Preferences...` and navigate to the `Add-ons` tab.
 4. Click the `Install...` button.
 5. Select the `armory.py` file located in the extracted `ArmorySDK` folder.
