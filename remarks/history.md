@@ -37,4 +37,4 @@
 
  - 2018 / September - Armory 0.5 is released with Blender 2.8 alpha support - [link](https://twitter.com/luboslenco/status/1004775294983659521)
 
- - 2020 / June - Armory 2021.06 is released with Blender 2.9 support
+ - 2021 / June - Armory 2021.06 is released with Blender 2.9 support
