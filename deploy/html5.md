@@ -12,7 +12,7 @@ Resulting files will be located at `blend_file_location/build_projectname/html5`
 
 *Note: To further minimize export size, check [Optimize for size](optimize?id=optimize-for-size).*
 
-<div style="width:75%">![](https://github.com/armory3d/armory_wiki_images/raw/master/deploy/html5/0.jpg)</div>
+<div style="width:75%"><img src="https://github.com/armory3d/armory_wiki_images/raw/master/deploy/html5/0.jpg"></div>
 
 ## Mobile browser
 
