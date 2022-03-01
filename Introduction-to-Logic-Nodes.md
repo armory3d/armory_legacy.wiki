@@ -14,7 +14,7 @@ The functionality of individual logic nodes is described in the [reference](http
 - [Sockets](#sockets)
   - [Socket Types](#socket-types)
   - [Variable Sockets](#variable-sockets)
-- [Variable Nodes](#variable-nodes)
+- [Tree Variables](#tree-variables)
 - [Node Groups](#node-groups)
 - [Performance](#performance)
 
@@ -161,14 +161,43 @@ The following is a list of sockets used in Armory's logic nodes. External logic 
 
 ### Variable Sockets
 
-Some sockets have a small dot inside of them. This dot tells you that this socket is an interface to a variable value that is stored between executions of this trait (over multiple frames). Nodes for working with variables can be found in the [Variable category](https://github.com/armory3d/armory/wiki/reference#variable).
+Some sockets have a small dot inside of them. This dot tells you that this socket is an interface to a variable value that is stored between executions of this trait (over multiple frames). Nodes with those sockets are called *variable nodes*, documentation for the individual nodes can be found in the [reference](https://github.com/armory3d/armory/wiki/reference#variable).
 
-## Variable Nodes
+## Tree Variables
 
-To ease the setting or getting the values of [variable nodes](https://github.com/armory3d/armory/wiki/reference_values#variable), `set variable` and `get variable` nodes may be used.
+By default, variable nodes do not share values with other variable nodes, instead each variable node has a unique identity just like any other node. However, multiple [variable nodes](#variable-sockets) can be linked together so that they share the same value at runtime. This helps to make node trees more readable.
 
-The usage involves giving an unique ID to the variable node in the `Sidebar` of the `Node Editor` as shown below:
-<img src="https://github.com/armory3d/armory_wiki_images/blob/master/logic_nodes/_introduction/set_variable_id_old.png" alt="Set node ID" width="733" height="367"> 
+> In previous versions of Armory, this could be done by assigning an ID to variable nodes, but since SDK 2020.03 there exists a new system for so-called *tree variables* as explained below. Files saved with older versions of Armory are automatically updated to the new system.
+
+Variable nodes share their values by linking them to the same *tree variable*. Each tree variable has a unique name, a color, and a data type that is identical to the type of the variable nodes linked to it. Variable nodes can only be linked to tree variables of the same type.
+
+Tree variables are managed in the `Tree Variables` panel of the `Armory` tab in the node editor's sidebar (default shortcut: `N`):
+
+![Tree Variables panel](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/tree_variables_panel_annotated.png)
+
+Explanations of the highlighted areas in the screenshot above:
+
+1. **New Var From Node**: creates a new tree variable and links the selected variable node to it. After linking, the selected node is colored in the variable's color, hides its input sockets and other settings, and shows that it is linked:
+   
+   ![Tree variable node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/tree_variable_node.png)
+
+   The tree variable's values can now be edited in the sidebar when the tree variable is selected in the list (see **7.** below).
+
+   > This operator is only available if the selected variable node is not yet linked to a tree variable.
+
+2. **Make Node Local**: unlinks the selected variable node from the selected tree variable. If the selected node was the last to link to the tree variable, the tree variable is removed since tree variables only exist as long as there are nodes that link to them. This is due to [technical reasons](https://github.com/armory3d/armory/pull/2439).
+
+   > This operator is only available if the selected variable node is linked to a tree variable.
+
+3. The list of tree variables that belong to the current logic tree. The color of a variable can be changed by clicking on the colored square and the name of the variable by double-clicking on the name. The arrows on the right next to the variable list move the selected variable up or down in the list.
+
+4. **Assign To Node**: assign the selected tree variable to the selected variable node.
+
+5. **Add Getter**: Convenience operator to add a new variable node that links to the selected tree variable. This operation is identical to creating a new variable node and using the **Assign To Node** operator.
+
+6. **Add Setter**: Convenience operator to add a new variable node that links to the selected tree variable and a [node that sets the variable's value](https://github.com/armory3d/armory/wiki/reference_values#set-variable).
+
+7. The value of the selected tree variable.
 
 ## Node Groups
 
