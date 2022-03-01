@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.2**.*
+*This reference was built for **Armory 2022.3**.*
 
 ---
 ## Node Categories
@@ -246,6 +246,14 @@ Stores an array of vector elements as a variable.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayVectorNode.hx)
 
 ## Math
+### Bitwise Math
+Perform bitwise math on integer values.
+
+
+![Bitwise Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNBitwiseMathNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_bitwise_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BitwiseMathNode.hx)
+
 ### Clamp
 Keeps the value inside the given bound.
 
