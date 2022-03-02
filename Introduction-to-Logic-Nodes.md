@@ -165,7 +165,7 @@ Some sockets have a small dot inside of them. This dot tells you that this socke
 
 ## Tree Variables
 
-By default, variable nodes do not share values with other variable nodes, instead each variable node has a unique identity just like any other node. However, multiple [variable nodes](#variable-sockets) can be linked together so that they share the same value at runtime. This helps to make node trees more readable.
+By default, indiviual variable nodes have a unique identity just like any other node. However, multiple [variable nodes](#variable-sockets) can be linked together so that they share the same value at runtime. This helps to make node trees more readable.
 
 > In previous versions of Armory, this could be done by assigning an ID to variable nodes, but since SDK 2020.03 there exists a new system for so-called *tree variables* as explained below. Files saved with older versions of Armory are automatically updated to the new system.
 
