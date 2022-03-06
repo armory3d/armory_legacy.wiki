@@ -3,11 +3,11 @@
 The Armory engine is distributed as a Blender add-on:
 1. [Download](https://www.blender.org/download/lts/2-93) Blender 2.93 LTS (earlier versions are not supported).
 2. [Download](https://armory3d.org/download.html) and unpack the Armory SDK.<br/><br/>
-   > **"Where should I unpack the SDK?"**
+   > ## "Where should I unpack the SDK?"
    >
    > You can unpack the SDK virtually everywhere, but to prevent strange errors:
-   > - make sure it is not in a location where Blender or Armory do not have the permission to read, write or execute files (e.g. in `C:\Program Files\` on Windows).
-   > - do not save the SDK in a path that is handled by a cloud software (e.g. OneDrive), the software might remove files on your local drive after synchronization with the cloud.
+   > - Make sure it is not in a location where Blender or Armory do not have the permission to read, write or execute files (e.g. in `C:\Program Files\` on Windows).
+   > - Do not save the SDK in a path that is handled by a cloud software (e.g. OneDrive), the software might remove files on your local drive after synchronization with the cloud.
    > <br/>
    > The same goes for your personal project files!
 3. In Blender, select `Edit > Preferences...` and navigate to the `Add-ons` tab.
@@ -24,9 +24,9 @@ Armory comes with a version of [Haxe](https://haxe.org/) and [Kha](https://kha.t
 <br>
   <ul>
   <li>Click on the small arrow that's on the left next to the now enabled checkbox in order to open the Armory settings page.</li>
-  <li>Check whether the `SDK Path` field contains the path to the Armory SDK folder (the SDK folder is the one that contains all the sub-folders: `armory`, `iron`, `Kha`, `Krom`, etc).</li>
-  <li>In case the `SDK Path` is blank: fill in the `SDK Path` field by clicking on the folder icon, then navigate to the location you have stored the Armory SDK folder and click on `Accept`.</li>
-  <li>Save your .blend file and hit the `Play` (F5) button, located in the `Properties > Render > Armory Player` panel to test whether the installation was successful.</li>
+  <li>Check whether the <code>SDK Path</code> field contains the path to the Armory SDK folder (the SDK folder is the one that contains all the sub-folders: <code>armory</code>, <code>iron</code>, <code>Kha</code>, <code>Krom</code>, etc).</li>
+  <li>In case the <code>SDK Path</code> is blank: fill in the <code>SDK Path</code> field by clicking on the folder icon, then navigate to the location you have stored the Armory SDK folder and click on <code>Accept</code>.</li>
+  <li>Save your .blend file and hit the <code>Play</code> (F5) button, located in the <code>Properties > Render > Armory Player</code> panel to test whether the installation was successful.</li>
   <li>If you don't see any user interface for Armory in Blender, check the console for error messages.</li>
 </details>
 
