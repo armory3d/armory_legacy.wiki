@@ -1,7 +1,7 @@
 ## Installation
 
 The Armory engine is distributed as a Blender add-on:
-1. [Download](https://www.blender.org/download/) Blender 2.93 LTS (earlier versions are not supported).
+1. [Download](https://www.blender.org/download/lts/2-93) Blender 2.93 LTS (earlier versions are not supported).
 2. [Download](https://armory3d.org/download.html) and unpack the Armory SDK.<br/><br/>
    > **"Where should I unpack the SDK?"**
    >
