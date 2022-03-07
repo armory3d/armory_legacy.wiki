@@ -199,6 +199,8 @@ Explanations of the highlighted areas in the screenshot above:
 
 7. The value of the selected tree variable.
 
+> If tree variables are used in [node groups](#node-groups), their values are unique per group instance. More information can be found in the [Special Cases](#special-cases) section of the node group documentation.
+
 ## Node Groups
 
 Node groups may be used to reduce the repetitive usage of logic nodes in a node tree and make the tree more elegant.
@@ -224,7 +226,11 @@ Group inputs only:
 
 ### Special Cases
 - Function nodes will not work when used inside a `node group`. However, it will work if used outside of the `node groups` itself.
-- Variable nodes are fully supported in a `node group`.
+- [Variable nodes](#variable-sockets) are fully supported in a `node group`.
+
+  Each variable node in a *group instance* (a group instance is one individual reference to a node group, so there is one instance per `Call Node Group` node) is also a unique instance at runtime (just as any other node), so variables are local per group instance.
+
+  When a variable node in a group is linked to a [tree variable](#tree-variables), the tree variable's value is only shared locally within a group instance and can't be changed from outside the group, the same goes for tree variables in the main tree which are also not accessible from inside the group. This holds true even if two tree variables with the same name and type exist in the main tree and the group tree. In this case the two variables with the same name are still treated as two different variables, depending on which tree references them.
 - Live patching does not work for nodes inside a `node group`. Any node outside a `node group` supports live patching.
 
 ## Performance
