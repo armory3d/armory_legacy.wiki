@@ -38,6 +38,44 @@ Embedding Armory projects into existing web pages is straightforward. Once the p
 </html>
 ```
 
+## How to run a Python localhost (Windows method)
+
+Exported HTML projects will require a localhost structure in order to run properly. Luckily Blender already ships with Python which can easily create one for us.
+
+### 1. Create a Windows batch script
+
+Make sure the script file's extension is of `.cmd` or `.bat` type.
+
+e.g. `My_Script.cmd` or `My_Script.bat`
+
+### 2. Edit -> Paste code:
+
+Edit the created script and paste in the batch code from below:
+
+```py
+@echo off
+
+SET PATH=python;C:\Program Files\Blender\2.93\python\bin
+
+SET EXPORT_DIR=D:\Projects\Armory3D\build_%PROJECT_NAME%\html5
+
+python -m http.server -d %WEB_DIR% 80
+```
+
+### 3. Modify file-paths
+
+Change the `PATH` & `EXPORT_DIR` variable string paths to fit your own file-paths.
+
+### 4. (Optional) Change port number
+
+Change the port number `80` to a different port if you want to use a different port or if the port is already in use.
+
+### 5. Enter `localhost:%PORT_NUMBER%`
+
+In a browser, if the port is still set to `80`, enter `localhost` (80 is default) or `localhost:80` into your browser's URL address.
+
+If you have changed your port value than enter `localhost:%PORT_NUMBER%` instead.
+
 ## Debug on mobile devices
 
 ### Chrome
