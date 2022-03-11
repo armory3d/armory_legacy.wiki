@@ -4,7 +4,7 @@ This page presents a quick start guide to let you easily **setup global illumina
 
 Armory features a fully dynamic global illumination technique based on a combination of voxel cone-tracing and screen-space ray-tracing. First, the scene is voxelized and processed into a 3D texture. This data is then used to gather ambient occlusion of the scene. Afterwards, screen-space ray-tracing is performed for detail.
 
-- Get the teapots [.blend scene](https://github.com/armory3d/armory_examples/tree/master/voxelao_teapots).
+- Get the teapots [.blend scene](https://github.com/armory3d/armory_examples/raw/master/render_voxelao_teapots/render_voxelao_teapots.blend).
 
 ## Requirements
 
@@ -73,7 +73,7 @@ Blender has a full path-tracing Cycles engine integrated. For static scenes, you
 - Run(F5)! Armory picks up baked materials.
 
 
-- Get [example .blend scene](https://github.com/armory3d/archviz_templates/tree/master/baked).
+- Get [example .blend scene](https://github.com/armory3d/archviz_templates/raw/master/baked.blend).
 
 ## Light probes
 
