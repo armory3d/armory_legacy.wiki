@@ -79,4 +79,5 @@ Blender has a full path-tracing Cycles engine integrated. For static scenes, you
 
 Currently supported light probe features:
 
-- See [example](https://github.com/armory3d/armory_examples/tree/master/light_probes)
+- Cubemap example [.blend](https://github.com/armory3d/armory_examples/tree/master/light_probes_cubemap)
+- Plane example [.blend](https://github.com/armory3d/armory_examples/tree/master/light_probes_plane)
