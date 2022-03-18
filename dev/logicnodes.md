@@ -188,7 +188,7 @@ It defines the action to be taken with the old node (`self`). There are three al
 
 2. If a `ArmLogicTreeNode` object is returned, the current node is replaced with the returned node. However, you must do all the update handling yourself (e.g. setting all connections between the new node and other nodes). This can be useful when working with nodes which support varying numbers of inputs or outputs.
 
-3. If  a list of `ArmLogicTreeNode` objects is returned, the same as above applies but for multiple new nodes.
+3. If a `list` of `ArmLogicTreeNode` objects is returned, the same as above applies but for multiple new nodes.
 
 You might also raise exceptions if the update failed for whatever reasons.
 
