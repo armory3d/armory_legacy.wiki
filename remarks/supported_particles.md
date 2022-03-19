@@ -17,8 +17,8 @@ Particle systems are currently in experimental stage and will be further improve
 - Emission - Start
 - Emission - End
 - Emission - Lifetime
-- Emission - Random
-- Emission - Emit From (Verts, Volume)
+- Emission - Lifetime Randomness
+- Emission - Emit From (Vertices, Faces, Volume)
 - Velocity - Emitter Object
 - Velocity - Random
 - Physics (No, Newtonian)
