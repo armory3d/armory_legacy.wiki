@@ -7,7 +7,7 @@ Before running on mobile device, make sure the project is optimized to consume m
 
 Create a new preset in `Properties - Render - Armory Exporter` and select Android target. Hit `Publish` to generate android project files.
 
-To proceed, install and run [Android Studio](https://developer.android.com/studio/index.html). Select `Open an existing Android Studio project`. The project is located at `blend_file_location/build_projectname/android-native-hl-build/projectname`.
+To proceed, install and run [Android Studio](https://bit.ly/3iMm4gd). Select `Open an existing Android Studio project`. The project is located at `blend_file_location/build_projectname/android-native-hl-build/projectname`.
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/deploy/android/0.jpg)
 
