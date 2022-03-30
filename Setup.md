@@ -13,7 +13,7 @@ The Armory engine is distributed as a Blender add-on:
 3. In Blender, select `Edit > Preferences...` and navigate to the `Add-ons` tab.
 4. Click the `Install...` button.
 5. Select the `armory.py` file located in the extracted `ArmorySDK` folder.
-6. Enable the Armory add-on in Blender: Simply click the checkbox next to `Render: Armory` from within `Preferences: Add-ons`.
+6. Enable the Armory add-on in Blender: Simply click the checkbox next to `Game Engine: Armory` from within `Preferences: Add-ons`.
 
 Armory comes with a version of [Haxe](https://haxe.org/) and [Kha](https://kha.tech/), so you don't need to install those components separately.
 
