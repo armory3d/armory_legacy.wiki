@@ -1,6 +1,6 @@
 # UI Editor
 
-To launch the 2D editor - switch to `Properties - Scene` tab in Blender and add a new `UI` trait in the `Armory Traits` panel. Press the `New Canvas` button. `Edit Canvas` button will then launch the editor.
+To launch the 2D editor - switch to `Properties - Scene` tab in Blender and add a new `UI` trait in the `Armory Scene Traits` panel. Press the `New Canvas` button. The `Edit Canvas` button will then launch the editor.
 
 - Use toolbar on the left to place new elements
 - Select element placed on the canvas using right-click
