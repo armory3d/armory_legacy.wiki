@@ -1,6 +1,8 @@
 # UI Editor
 
-## Blender 3D
+<img src="https://github.com/armory3d/armory2d/raw/master/img.jpg">
+
+# Setup - Blender 3D
 
 **1. To launch the 2D editor go to the `Properties (editor) - Scene (tab)` in Blender:**
 
@@ -26,7 +28,7 @@
 
 <img src="https://user-images.githubusercontent.com/69180012/161153059-41f47db5-37c3-44c2-9472-3b385d22d03f.png">
 
-## 2D Editor
+# 2D Editor
 
 - Use the left-toolbar to create new elements:
 
