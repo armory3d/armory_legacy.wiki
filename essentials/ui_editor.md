@@ -34,7 +34,7 @@
 
 - Select existing UI elements by `clicking` on a UI element's bounds.
 - Move/translate existing UI elements by `clicking + dragging` within a UI element's bounds.
-- Make sure to click the `Project - Save` button in the right-panel before quitting the editor in order for changes to be remembered.
+- Make sure to click the `Project - Save` button in the right-panel before quitting the editor in order for changes to be remembered:
 
 <img src="https://user-images.githubusercontent.com/69180012/161150537-3623abb0-a851-45dd-9fa1-588f7b5a2c3d.png">
 
