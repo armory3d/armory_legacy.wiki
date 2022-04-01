@@ -326,10 +326,10 @@ Activates the output when the given event is received.
 **See also:**
 
 - *[`Send Event to Object`](#send-event-to-object)*
-- *[`Send Event`](#send-event)*
+- *[`Send Global Event`](#send-event)*
 
-
-![On Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnEventNode.jpg)
+![image](https://user-images.githubusercontent.com/69180012/161345152-1f9d5a9f-a068-4633-ad47-d96fada5b683.png)
+<!-- ![On Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnEventNode.jpg) -->
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_event.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnEventNode.hx)
 
@@ -373,7 +373,7 @@ Sends a event to the given object.
 
 **See also:**
 
-- *[`Send Event`](#send-event)*
+- *[`Send Global Event`](#send-event)*
 - *[`On Event`](#on-event)*
 
 
