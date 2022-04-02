@@ -5,7 +5,7 @@ The Armory engine is distributed as a Blender add-on & external SDK.
 # Installation
 
 1. **[Download](https://www.blender.org/download/lts/2-93) Blender 2.93 LTS (earlier and 2.93+ versions are not supported).**
-2. **[Download](https://armory3d.org/download) and unpack the Armory SDK.**
+2. **[Download](https://armory3d.org/download) and unpack the Armory SDK.**<br><br>
    > ## **"Where should I unpack the SDK?"**
    >
    > **You can unpack the SDK virtually everywhere, but to prevent strange errors:**
