@@ -4,8 +4,11 @@ The Armory engine is distributed as a Blender add-on & external SDK.
 
 # Installation
 
-1. **[Download](https://www.blender.org/download/lts/2-93) Blender 2.93 LTS (earlier and 2.93+ versions are not supported).**
-2. **[Download](https://armory3d.org/download) and unpack the Armory SDK.**<br><br>
+1. **[Download](https://www.blender.org/download/lts/2-93) latest Blender 2.93 LTS.**<br />
+Earlier versions are no longer supported and 2.93+ versions are not fully compatible with Armory3D.
+
+2. **[Download](https://armory3d.org/download) and unpack the Armory SDK.**
+
    > ## **"Where should I unpack the SDK?"**
    >
    > **You can unpack the SDK virtually everywhere, but to prevent strange errors:**
@@ -13,17 +16,29 @@ The Armory engine is distributed as a Blender add-on & external SDK.
    > - **Do not save the SDK in a path that is handled by a cloud software (e.g. OneDrive), the software might remove files on your local drive after synchronization with the cloud.**
    >
    > **The same goes for your personal project files!**
-3. **In Blender, navigate to the `User Preferences` Editor:**<br>
-  ![image](https://user-images.githubusercontent.com/69180012/161357087-ed567968-efb4-41d8-a9ab-93827cf3fa55.png)
-4. **Navigate to the `Add-ons` panel:**<br>
+
+3. **In Blender, navigate to `Edit - User Preferences`:**
+
+![image](https://user-images.githubusercontent.com/69180012/161402565-62398241-6d5e-408c-949e-ad0b443195f6.png)
+
+4. **Navigate to the `Add-ons` panel:**
+
    ![image](https://user-images.githubusercontent.com/69180012/161357265-1bec525b-77be-44f5-a2d5-8188b5d60e80.png)
-5. **Click the `Install...` button:**<br>
+
+5. **Click the `Install...` button:**
+
    ![image](https://user-images.githubusercontent.com/69180012/161357286-b4134fa9-2d42-4cdb-b33b-c02af1f6216b.png)
-6. **Navigate to your extracted `armsdk` folder, then select the addon script `armory.py`:**<br>
+
+6. **Navigate to your extracted `armsdk` folder, then select the addon script `armory.py`:**
+
   ![image](https://user-images.githubusercontent.com/69180012/161357354-7855bed9-95f1-49bc-a64c-91d9e4425c7d.png)
-7. **Once the addon is successfully installed, enter the keyword "armory" into the search-bar:**<br>
+
+7. **Once the addon is successfully installed, enter the keyword "armory" into the search-bar:**
+
    ![image](https://user-images.githubusercontent.com/69180012/161357518-4ab63880-0c84-45c2-aa40-b551ccf0504c.png)
-8. **Finally, enable the Armory add-on via the `checkbox` that should now be accessible/visible:**<br>
+
+8. **Finally, enable the Armory add-on via the `checkbox` that should now be accessible/visible:**
+
    ![image](https://user-images.githubusercontent.com/69180012/161357705-60a7fc5c-e0e6-4ba3-b669-40fd5772a5e0.png)
 
 > If you experience issues installing or using Armory, please look at [Wiki: Troubleshooting](https://github.com/armory3d/armory/wiki/troubleshooting) first. You can also open an issue in the [issue tracker](https://github.com/armory3d/armory/issues) on GitHub.
@@ -34,11 +49,12 @@ The Armory engine is distributed as a Blender add-on & external SDK.
    - Check whether the `SDK Path` field that points to the Armory SDK folder is correct.
      The SDK folder is the folder that contains all of the sub-folders: `armory`, `iron`, `Kha`, `Krom`, etc).
 
-     **In case the `SDK Path` is blank**: fill in the `SDK Path` field by clicking on the folder icon, then navigate to the file path at which you have stored the Armory SDK folder and then click on the `Accept` button.
+     **IF the `SDK Path` is blank**: fill in the `SDK Path` field by clicking on the folder icon, then navigate to the file path at which you have stored the Armory SDK folder and then click on the `Accept` button.
 
-- Save your `.blend` file and hit the `Play` (F5) button, located in the `Properties > Render > Armory Player` panel to test whether the installation was successful.
+- Save your `.blend` file and hit the `Play` (F5) button, located in the `Properties - Render - Armory Player` panel to test whether the installation was successful.
 
-- If you do not see any user-interface relating to Armory in Blender, check the console for error messages. On Windows the console can be opened via `Window > Toggle System Console`, on other operating systems you need to run Blender from a terminal to see the console output.
+- If you do not see any user-interface relating to Armory in Blender, check the console for error messages.<br />
+On Windows the console can be opened via `Window - Toggle System Console`, on other operating systems you need to run Blender from a terminal to see the console output.
 
 
 # Next Steps
@@ -51,7 +67,7 @@ Continue to the [Playground tutorial](playground) to learn more. There is also a
 
 You can choose which external code-editor Armory should open scripts in.
 
-- In Blender, navigate to the `User Preferences`Editor.
+- In Blender, navigate to the `User Preferences` Editor.
 
 - Navigate to the `Add-ons` tab.
 
