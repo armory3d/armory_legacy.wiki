@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Misc* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.3**.*
+*This reference was built for **Armory 2022.4**.*
 
 ---
 ## Node Categories
@@ -117,7 +117,7 @@ Returns the current window resolution.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_window_resolution.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WindowInfoNode.hx)
 
 ### Group Input Node
-Input for a given a node tree.
+Input for a node group.
 
 
 ![Group Input Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupInputsNode.jpg)
@@ -135,7 +135,7 @@ Sets the connected chain of nodes as a group of nodes.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_group_nodes.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GroupOutputNode.hx)
 
 ### Group Output Node
-Output for a given a node tree.
+Output for a node group.
 
 
 ![Group Output Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupOutputsNode.jpg)

@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.3**.*
+*This reference was built for **Armory 2022.4**.*
 
 ---
 ## Node Categories
@@ -168,6 +168,14 @@ Removes the element from the given array by its value.
 ![Array Remove by Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveValueNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
+
+### Array Resize
+Resize the array to the given length. For more details, please take a look at the documentation of `Array.resize()` in the [Haxe API](https://api.haxe.org/Array.html#resize).
+
+
+![Array Resize node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayResizeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_resize.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayResizeNode.hx)
 
 ### Array Sample
 Take a sample of n items from an array (boolean option to remove those items from original array)
@@ -705,7 +713,7 @@ TO DO.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
 
 ### Retain Value
-Retains the input value
+Retains the input value.
 
 
 ![Retain Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNRetainValueNode.jpg)

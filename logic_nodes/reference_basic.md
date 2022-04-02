@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.3**.*
+*This reference was built for **Armory 2022.4**.*
 
 ---
 ## Node Categories
@@ -282,10 +282,16 @@ Activates the outputs depending of the value. If the "value" is equal to "case 1
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_switch_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SwitchNode.hx)
 
 ### Value Changed
-Sends a signal to `Changed` output whether the connected value is changed and a signal to `Unchanged` if the connected value returns to initial. Does not works with `null` value.
+Upon activation through the `In` input, this node checks whether the given value is different than the value from the last execution of this node.
 
 
 ![Value Changed node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNValueChangedNode.jpg)
+
+**Outputs:**
+
+- `Changed`: Activates if the value has changed compared to the last time the node was executed or if the node is executed for the first time and there is no value for comparison yet.
+- `Unchanged`: Activates if the value is the same as it was when the node was executed the last time.
+- `Is Initial`: Activates if the value is equal to the value at the first time the node was executed or if the node is executed for the first time. This output works independently of the `Changed` or `Unchanged` outputs.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_value_changed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ValueChangedNode.hx)
 
@@ -326,10 +332,10 @@ Activates the output when the given event is received.
 **See also:**
 
 - *[`Send Event to Object`](#send-event-to-object)*
-- *[`Send Global Event`](#send-event)*
+- *[`Send Global Event`](#send-global-event)*
 
-![image](https://user-images.githubusercontent.com/69180012/161345152-1f9d5a9f-a068-4633-ad47-d96fada5b683.png)
-<!-- ![On Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnEventNode.jpg) -->
+
+![On Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnEventNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_event.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnEventNode.hx)
 
@@ -373,7 +379,7 @@ Sends a event to the given object.
 
 **See also:**
 
-- *[`Send Global Event`](#send-event)*
+- *[`Send Event`](#send-event)*
 - *[`On Event`](#on-event)*
 
 
