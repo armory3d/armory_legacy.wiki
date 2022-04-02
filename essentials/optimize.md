@@ -9,17 +9,17 @@ To keep the builds times low:
 - Enable `Compilation Server` in Armory add-on preferences
 - Enable `Armory Project - Flags - Cache Build`
 
-`Khamake Threads` will enable multi-threaded shader/asset compiling. `Compilation Server` will allow Haxe to compile faster. `Cache Build` will allow Armory to reuse data from previous compilation.
+Increasing the value of `Khamake Threads` will enable multi-threaded shader/asset compiling if the CPU is capable enough. `Compilation Server` will allow Haxe to compile faster. `Cache Build` will allow Armory to reuse data from previous compilation.
 
 Depending on the CPU, the repeated builds of scenes like the [first_person](https://github.com/armory3d/armory_templates/tree/master/first_person) template should fit into one second.
 
 ## Optimize for size
 
 - Enable `Armory Exporter - DCE`
+- Disable `Armory Exporter - Compiler Inline`
+- Enable `Armory Exporter - Binary Scene Data`
 - Enable `Armory Exporter - Optimize Data`
 - Enable `Armory Exporter - Asset Compression`
-- Disable `Armory Exporter - Compiler Inline`
-- Enable `Armory Project - Flags - Minimize Data`
 - If unused, disable `Armory Project - Modules - Audio`
 
 Inspect `Armory Render Path` to ensure features which are not in use are off. Disabling particles, skinning, shadows, decals, translucency or certain post-processing features will bring the size further down.
@@ -32,9 +32,9 @@ Armory supports multiple physics engines - see [oimo_module](https://github.com/
 
 ## Optimize for performance
 
-- Enable `Armory Exporter - Optimize Data`
 - Enable `Armory Exporter - Compiler Inline`
-- Enable `Armory Project - Minimize Data`
+- Enable `Armory Exporter - Binary Scene Data`
+- Enable `Armory Exporter - Optimize Data`
 - Enable `Armory Project - Flags - Batch Meshes` (experimental)
 - Enable `Armory Project - Flags - Batch Materials` (experimental)
 
