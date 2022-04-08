@@ -21,6 +21,8 @@ Armory SDK can be used on **Windows**, **Linux** and **macOS**. Projects can be 
 - [Game Templates](https://github.com/armory3d/armory_templates/releases)
 - [Examples](https://github.com/armory3d/armory_examples/releases)
 
+> You can try the templates and examples [online in your browser](https://armory3d.github.io/armory_examples_browser/)!
+
 ### License
 
 Armory is distributed under [zlib license](https://github.com/armory3d/armory/blob/master/LICENSE.md). This means Armory is free to use for any purposes, including development of proprietary closed-source software and selling copies of your work. 
