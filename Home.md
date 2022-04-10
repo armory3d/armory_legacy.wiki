@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Welcome
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/intro.jpg)
