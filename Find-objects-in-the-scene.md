@@ -163,8 +163,4 @@ var notVisible = objsNotVisible(sceneParent,array,true);
 var notVisible = objsNotVisible(sceneParent,array);
 ```
 
-With that general structure for the function we can write many other functions that could find objects invisible to camera, objects that have a trait in particular, objects whose name have a substring in particular in their name, objects that are in a certain position or rotation, etc.   
-Some of those functions are already available in the example found below:
-
-Example:
-- [Github](https://github.com/armory3d/armory_examples/blob/master/script_examples/script_find_objects_scene/Sources/arm/FindObjects.hx)
+With that general structure for the function we can write many other functions that could find objects invisible to camera, objects that have a trait in particular, objects whose name have a substring in particular in their name, objects that are in a certain position or rotation, etc.
