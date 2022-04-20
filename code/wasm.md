@@ -37,13 +37,13 @@ int main() {
 }
 ```
 
-You can compile this `C` source into `Wasm` live at [webassembly.studio](https://webassembly.studio/?f=kl1f79ll4x). Place the resulting `.wasm` file into the `blend_location/Bundled` folder.
+You can compile this `C` source into `Wasm` live at [webassembly.studio](https://webassembly-studio.kamenokosoft.com/). Place the resulting `.wasm` file into the `blend_location/Bundled` folder.
 
 Select cube and navigate to `Properties - Object - Armory Traits`. Create a new `Wasm` trait and fill the `Module` property. Hit Play(`F5`) and watch the cube rotate!
 
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/code/wasm/1.jpg)
 
-- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/web_assembly/c_trait)
+- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/wasm_trait_c)
 
 
 ## Programming Armory in Rust
@@ -77,9 +77,9 @@ pub extern "C" fn main() -> i32 {
 }
 ```
 
-You can compile this `Rust` source into `Wasm` live at [webassembly.studio](https://webassembly.studio/?f=qi0imd4j9t).
+You can compile this `Rust` source into `Wasm` live at [webassembly.studio](https://webassembly-studio.kamenokosoft.com/).
 
-- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/web_assembly/rust_trait)
+- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/wasm_trait_rust)
 
 
 ## Call Wasm from Haxe
@@ -95,7 +95,7 @@ float test() {
 }
 ```
 
-You can compile this `C` source into `Wasm` live at [webassembly.studio](https://webassembly.studio/?f=gkkao6y44ga). Place the resulting `.wasm` file into the `blend_location/Bundled` folder.
+You can compile this `C` source into `Wasm` live at [webassembly.studio](https://webassembly-studio.kamenokosoft.com/). Place the resulting `.wasm` file into the `blend_location/Bundled` folder.
 
 To call `test()` from Haxe:
 
@@ -123,4 +123,4 @@ class MyTrait extends iron.Trait {
 
 ```
 
-- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/web_assembly/call_wasm)
+- Example at [GitHub](https://github.com/armory3d/armory_examples/tree/master/wasm_call)
