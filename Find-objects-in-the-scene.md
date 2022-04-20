@@ -26,7 +26,7 @@ We can obtain a root to all objects in the with the following line:
 var sceneParent = iron.Scene.active.sceneParent;
 ```
 
-then we know that with the .children variable of the [Object Class](https://armory3d.org/manual/api/iron/object/Object.html) we can access an array of the full list of objects that are related to the root:   
+then we know that with the .children variable of the [Object Class](https://api.armory3d.org/iron/object/Object.html) we can access an array of the full list of objects that are related to the root:   
 ```
 root
 │   Camera
@@ -167,4 +167,4 @@ With that general structure for the function we can write many other functions t
 Some of those functions are already available in the example found below:
 
 Example:
-- [https://github.com/armory3d/armory_examples/../FindObjects.hx](https://github.com/armory3d/armory_examples/blob/master/script_examples/script_find_objects_scene/Sources/arm/FindObjects.hx)
+- [Github](https://github.com/armory3d/armory_examples/blob/master/script_examples/script_find_objects_scene/Sources/arm/FindObjects.hx)
