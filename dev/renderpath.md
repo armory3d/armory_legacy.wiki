@@ -44,7 +44,7 @@ For effects which do not fit into a single pass
 
 See [material_shaders](https://github.com/armory3d/armory_examples/tree/master/material_shaders) example.
 
-- Create new [material definition](https://github.com/armory3d/armory_examples/blob/master/material_shaders/Bundled/MyMaterial/MyMaterial.json) in `blend_root/Bundled/your_material`
+- Create new [material definition](https://github.com/armory3d/armory_examples/blob/master/material_shaders/Bundled/MyCustomMaterial/MyCustomMaterial.json) in `blend_root/Bundled/your_material`
 - In Blender, select material and set `Properties - Material - Armory Props - Custom Material` to `your_material`
 - Create `your_material.vert.glsl` and `your_material.frag.glsl` shaders (.geom, .tesc, .tese are optional) in `blend_root/Shaders`
 
