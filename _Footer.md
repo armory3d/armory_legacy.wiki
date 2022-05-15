@@ -1,1 +1,1 @@
-https://armory3d.org/
+[armory3d.org](https://armory3d.org/) | [Our wiki on Github](https://github.com/armory3d/armory/wiki) | [Join our Discord!](https://discord.gg/Az4z7Tbp6W)
