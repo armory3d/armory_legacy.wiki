@@ -63,6 +63,29 @@
     <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
+
+
+
+
+<!-- Published Games #7-8 -->
+<table>
+  <tr>
+    <th>Spaceshippingpong</th>
+  </tr>
+  <tr>
+    <td><a href="https://officernickwilde.itch.io/spaceshippingpong"><img src="https://i.imgur.com/Y5yqQhw.png" width="512"></a></td>
+  </tr>
+  <tr>
+    <td>Made by&nbsp;<i>officernickwilde, aka danieljackson#0286 (Discord), ItsCubeTime (github)</i></td>
+  </tr>
+  <tr>
+    <td><a href="https://officernickwilde.itch.io/spaceshippingpong">Play in browser on itch.io</a></td>
+  </tr>
+</table>
+<!-- Published Games #7-8 END -->
+
+
+
 <h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
 <ul>
     <li><a href="https://www.itch.io/jam/armory-3d-community-game-jam/results">itch.io</a></li>
