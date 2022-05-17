@@ -66,6 +66,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | RGB to BW | `RGBTOBW` | ✔ | |
 | Separate RGB | `SEPBRGB` | ✔ | |
 | Separate XYZ | `SEPBXYZ` | ✔ | |
+| Shader to RGB | `SHADERTORGB` | ❌ | |
 | Vector Math | `VECT_MATH` | ✔ | Modulo operator behaves differently in Blender/Armory with negative numbers |
 | Wavelength | `WAVELENGTH` | ✔ | |
 
