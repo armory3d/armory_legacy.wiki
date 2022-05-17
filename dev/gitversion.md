@@ -16,7 +16,7 @@ Afterwards, select `Update SDK` and inspect the command line for details - the p
 ```
 git clone --recursive https://github.com/armory3d/armsdk
 cd armsdk
-git submodule foreach --recursive git pull origin master
+git submodule foreach --recursive git pull origin main
 ```
 
 - In Blender, navigate to `Edit - Preferences... - Add-ons - Armory`. Uncheck `Bundled SDK` and set path to the newly cloned `armsdk` folder.
@@ -25,8 +25,8 @@ git submodule foreach --recursive git pull origin master
 
 ```
 cd armsdk
-git submodule foreach --recursive git pull origin master
-git pull origin master
+git submodule foreach --recursive git pull origin main
+git pull origin main
 ```
 
 ---
