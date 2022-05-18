@@ -8,6 +8,7 @@ Materials are built with [EEVEE & Cycles](https://docs.blender.org/manual/en/dev
 - [Displacement](#displacement)
 - [Blending](#blending)
 - [Transparency](#transparency)
+- [Read depth/Depth Textures](#read-depthdepth-textures)
 - [Material parameters](#material-parameters)
 - [Shader uniforms](#shader-uniforms)
   - [Available uniforms](#available-uniforms)
@@ -38,6 +39,20 @@ Examples:
 
 - Connect an alpha map to the Principled BSDF input of a material.
 - Material properties: Armory Props: Uncheck Alpha Test.
+
+## Read Depth/Depth Textures
+Some materials need to read the scene's depth (e.g. for soft particles, sea foam etc.), which can be achieved by enabling the `Armory Props > Read Depth` option. Materials with this option then get access to a texture storing the content of the depth buffer.
+
+> This feature is currently unavailable on the forward render path if the compositor is disabled (`Render Properties > Armory Render Path > Compositor`).
+
+> The feature can be globally toggled on or off for a selected render path in `Armory Render Path > Renderer > Depth Texture`. If this option is set to `Auto`, the feature will be enabled only when there are materials in the exported scene with `Read Depth` enabled.
+
+While rendering a frame, all materials with the `Read Depth` option enabled will be rendered after all the other materials without that option enabled. In between the rendering of both of those material sets, the depth buffer is copied to a _dedicated depth texture_ so that the following depth-reading materials can read from it while simultaneously writing their depth to the _actual depth buffer_. Note that because of this order, all materials with the `Read Depth` option enabled will not be visible on the depth texture.
+
+If a depth texture is used, it can be accessed via the `depthtex` [shader uniform](#shader-uniforms). The depth is stored in the red channel (x value) and the values depend on the near/far values of the active camera.
+
+Examples:
+- https://github.com/armory3d/armory_examples/tree/master/material_depth_texture
 
 ## Material parameters
 
