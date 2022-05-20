@@ -41,7 +41,7 @@
   </tr>
   <tr>
     <td><a href="https://porchman.itch.io/snorkel-explorer">itch.io</a>&nbsp;|&nbsp;<a href="https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237">Discourse Thread</a></td>
-    <td><a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05">Play in Browser</a></td>
+    <td><a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05">DriveToWeb</a></td>
   </tr>
 </table>
 <!-- Published Games #5-6 -->
