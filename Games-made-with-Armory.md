@@ -47,35 +47,39 @@
 <!-- Published Games #5-6 -->
 <table>
   <tr>
+    <th>Vibe Car Armory3D</th>
     <th>Cubuesque</th>
-    <th>Obstacle Roads!</th>
   </tr>
   <tr>
+    <td><a href="https://rockettt.itch.io/vibecar"><img src="https://img.itch.zone/aW1nLzcxMTIzNTIuanBn/original/M2O3ZP.jpg" width="512" alt="Vibe Car Armory3D"></a></td>
     <td><a href="https://mokauno.itch.io/cubuesque"><img src="https://img.itch.zone/aW1hZ2UvNjUxODMzLzM1NDQ4MjYucG5n/original/wRAbGc.png" width="512" alt="Cubuesque"></a></td>
-    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads"><img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!"></a></td>
   </tr>
   <tr>
+    <td>Made by&nbsp;<i>Rocket</i></td>
     <td>Made by&nbsp;<i>mokauno</i></td>
-    <td>Made by&nbsp;<i>GA Development</i></td>
   </tr>
   <tr>
+    <td><a href="https://rockettt.itch.io/vibecar">itch.io</a></td>
     <td><a href="https://mokauno.itch.io/cubuesque">itch.io</a>&nbsp;|&nbsp;<a href="https://forums.armory3d.org/t/cubuesque-project/4057">Discourse Thread</a></td>
-    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
-<!-- Published Games #7 -->
+<!-- Published Games #7-8 -->
 <table>
   <tr>
     <th>Space Ship Ping Pong</th>
+    <th>Obstacle Roads!</th>
   </tr>
   <tr>
     <td><a href="https://officernickwilde.itch.io/spaceshippingpong"><img src="https://i.imgur.com/Y5yqQhw.png" width="512"></a></td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads"><img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!"></a></td>
   </tr>
   <tr>
     <td>Made by&nbsp;<i>officernickwilde</i></td>
+    <td>Made by&nbsp;<i>GA Development</i></td>
   </tr>
   <tr>
     <td><a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></td>
+    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
 <h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
