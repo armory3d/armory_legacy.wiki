@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.4**.*
+*This reference was built for **Armory 2022.6**.*
 
 ---
 ## Node Categories
@@ -304,6 +304,20 @@ Linearly interpolate to a new value with specified interpolation `Rate`.
 - `Rate`: Rate of interpolation.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_float_delta_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FloatDeltaInterpolateNode.hx)
+
+### Key Interpolate Node
+Linearly interpolate to 1.0 if input is true and interpolate to 0.0 if input is false.
+
+
+![Key Interpolate Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNKeyInterpolateNode.jpg)
+
+**Inputs:**
+
+- `Key State`: Interpolate to 1.0 if true and 0.0 if false.
+- `Init`: Initial value in the range 0.0 to 1.0.
+- `Rate`: Rate of interpolation.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_key_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/KeyInterpolateNode.hx)
 
 ### Map Range
 Converts the given value from a range to another range.
