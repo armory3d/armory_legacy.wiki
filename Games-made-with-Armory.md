@@ -82,6 +82,20 @@
     <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
+<!-- Published Games #9 -->
+<table>
+  <tr>
+    <th>Different Shape 3D</th>
+  </tr>
+  <tr>
+    <td><a href="https://dzynek.itch.io/different-shape-3d"><img src="https://dzynek.pl/images/armory3d/DifferentShape3D/Screenshot_1.png" width="512" alt="Different Shape 3D"></a></td>
+  <tr>
+    <td>Made by&nbsp;<i>Dzynek Studio</i></td>
+  <tr>
+    <td><a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></td>
+  </tr>
+</table>
+
 <h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
 <ul>
     <li><a href="https://www.itch.io/jam/armory-3d-community-game-jam/results">itch.io</a></li>
