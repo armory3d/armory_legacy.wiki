@@ -2,8 +2,8 @@
 <p>Feel welcome to add your own Armory-made games to this list!</p>
 <h2 id="game-categories">Game Categories</h2>
 <ul>
-    <li><a href="#published-games">Published Games</a></li>
-    <li><a href="#community-game-jam-entries">Community Game-Jam Entries</a></li>
+  <li><a href="#published-games">Published Games</a></li>
+  <li><a href="#community-game-jam-entries">Community Game-Jam Entries</a></li>
 </ul>
 <h2 id="published-games">Published Games</h2>
 <!-- Published Games #1-2 -->
@@ -66,43 +66,42 @@
 <!-- Published Games #7-8 -->
 <table>
   <tr>
-    <th>Space Ship Ping Pong</th>
+    <th>Different Shape 3D</th>
     <th>Obstacle Roads!</th>
   </tr>
   <tr>
-    <td><a href="https://officernickwilde.itch.io/spaceshippingpong"><img src="https://i.imgur.com/Y5yqQhw.png" width="512"></a></td>
+    <td><a href="https://dzynek.itch.io/different-shape-3d"><img src="https://dzynek.pl/images/armory3d/DifferentShape3D/Screenshot_1.png" width="512" alt="Different Shape 3D"></a></td>
     <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads"><img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!"></a></td>
   </tr>
   <tr>
-    <td>Made by&nbsp;<i>officernickwilde</i></td>
+    <td>Made by&nbsp;<i>Dzynek Studio</i></td>
     <td>Made by&nbsp;<i>GA Development</i></td>
   </tr>
   <tr>
-    <td><a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></td>
+    <td><a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></td>
     <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
 <!-- Published Games #9-10 -->
 <table>
   <tr>
-    <th>Different Shape 3D</th>
-<th>Retro Asteroid</th>
+    <th>Retro Asteroid</th>
+    <th>Space Ship Ping Pong</th>
   </tr>
   <tr>
-    <td><a href="https://dzynek.itch.io/different-shape-3d"><img src="https://dzynek.pl/images/armory3d/DifferentShape3D/Screenshot_1.png" width="512" alt="Different Shape 3D"></a></td>
-<td><a href="https://www.dzynek.pl/games-online/22-retro-asteroid-armory3d"><img src="https://www.dzynek.pl/images/games/RetroAsteroid.jpg" width="512" alt="Different Shape 3D"></a></td>
+    <td><a href="https://dzynek.pl/games-online/22-retro-asteroid-armory3d"><img src="https://www.dzynek.pl/images/games/RetroAsteroid.jpg" width="512" alt="Retro Asteroid"></a></td>
+    <td><a href="https://officernickwilde.itch.io/spaceshippingpong"><img src="https://i.imgur.com/Y5yqQhw.png" width="512" alt="Space Ship Ping Pong"></a></td>
   <tr>
-    <td>Made by&nbsp;<i>Dzynek Studio</i></td>
-<td>Made by&nbsp;<i>Dzynek Studio</i></td>
+  <td>Made by&nbsp;<i>Dzynek Studio</i></td>
+  <td>Made by&nbsp;<i>officernickwilde</i></td>
   <tr>
-    <td><a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></td>
-<td><a href="https://www.dzynek.pl/games-online/22-retro-asteroid-armory3d">dzynek.pl</a></td>
+    <td><a href="https://dzynek.pl/games-online/22-retro-asteroid-armory3d">dzynek.pl</a></td>
+    <td><a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></td>
   </tr>
 </table>
-
 <h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
 <ul>
-    <li><a href="https://www.itch.io/jam/armory-3d-community-game-jam/results">itch.io</a></li>
+  <li><a href="https://www.itch.io/jam/armory-3d-community-game-jam/results">itch.io</a></li>
 </ul>
 <!-- Community Game Jam Entries #1-2 -->
 <table>
