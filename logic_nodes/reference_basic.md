@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.6**.*
+*This reference was built for **Armory 2022.8**.*
 
 ---
 ## Node Categories
@@ -248,6 +248,20 @@ Converts a signal to a boolean value. If the input signal is active, the boolean
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ToBoolNode.hx)
 
+### Pulse
+Sends a signal repeatedly between the given time interval until you stop it.
+
+
+![Pulse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNPulseNode.jpg)
+
+**Inputs:**
+
+- `Start`: Starts to send the signals
+- `Stop`: Stops to send the signals
+- `Interval`: The interval between the signals
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_pulse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PulseNode.hx)
+
 ### Select
 Selects one of multiple values (of arbitrary types) based on some input state. The exact behaviour of this node is specified by the `Execution Mode` option (see below).
 
@@ -346,6 +360,14 @@ Activates the output on the first frame of execution of the logic tree.
 ![On Init node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnInitNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_init.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnInitNode.hx)
+
+### On Render2D
+Registers a 2D rendering callback to activate its output on each frame after the frame has been drawn and other non-2D render callbacks have been executed.
+
+
+![On Render2D node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnRender2DNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_render2d.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnRender2DNode.hx)
 
 ### On Timer
 Activates the output when a given time elapsed (optionally repeating the timer).

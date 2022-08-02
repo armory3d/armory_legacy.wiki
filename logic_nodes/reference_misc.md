@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Misc* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.6**.*
+*This reference was built for **Armory 2022.8**.*
 
 ---
 ## Node Categories
@@ -167,10 +167,28 @@ Waits a specified amount of seconds until passing through the incoming signal.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_sleep.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SleepNode.hx)
 
 ### Timer
-Creates a timer.
+Runs a timer with a specified amount of repetitions.
 
 
 ![Timer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNTimerNode.jpg)
+
+**Inputs:**
+
+- `Start`: Start the timer or continue if paused. In both cases, the values of `Duration` and `Repeat` are (re-)evaluated.
+- `Pause`: Pause the timer.
+- `Stop`: Stop and reset the timer. This does not activate any outputs.
+- `Duration`: The time in seconds that the timer runs.
+- `Repeat`: The number of times the timer will repeat, or 0 for infinite repetition.
+
+**Outputs:**
+
+- `Out`: Activated after each repetition.
+- `Done`: Activated after the last repetition (never activated if `Repeat` is 0).
+- `Running`: Whether the timer is currently running.
+- `Time Passed`: The time in seconds that has passed since the current repetition started, excluding pauses.
+- `Time Left`: The time left in seconds until the timer is done or the next repetition starts.
+- `Progress`: Percentage of the timer's progress of the current repetition (`Time Passed/Duration`).
+- `Repetitions`: The index of the current repetition, starting at 0.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TimerNode.hx)
 
