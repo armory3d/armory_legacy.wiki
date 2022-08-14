@@ -91,7 +91,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Magic Texture | `TEX_MAGIC` | 🔵 | |
 | Musgrave Texture | `TEX_MUSGRAVE` | 🔵 | |
 | Noise Texture | `TEX_NOISE` | ✔ | |
-| Sky Texture | `TEX_VORONOI` | 🔵 | World shader only. Supported sky models: `Hosek/Wilkie` and `Nishita`. `Preetham` will use `Hosek/Wilkie` . |
+| Sky Texture | `TEX_SKY` | 🔵 | World shader only. Supported sky models: `Hosek/Wilkie` and `Nishita`. `Preetham` will use `Hosek/Wilkie` . |
 | Voronoi Texture | `TEX_VORONOI` | 🔵 | |
 | Wave Texture | `TEX_WAVE` | 🔵 | |
 
