@@ -1,7 +1,7 @@
 # Shadow Map Atlasing
 
 ### NOTE: 
-> This feature it's relatively new, and because of that it is disabled by default to provide some stability for projects before it's tested enough. By keeping it disabled, the code related to it gets completely removed when compiling.
+> This feature is relatively new, and because of that, it's disabled by default to provide some stability for projects until it's adequately tested. While disabled, the code related to the feature is completely removed when compiling.
 
 ## Sections
 
