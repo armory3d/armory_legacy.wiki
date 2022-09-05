@@ -160,7 +160,7 @@ Save it as "luttexture.jpg" using the adjustments you've made.
 
 | Blend Example |
 | :--- |
-| [https://github.com/armory3d/armory\_examples/tree/master/render\_lut\_colorgrading](https://github.com/armory3d/armory_examples/tree/master/render_lut_colorgrading) |
+| [https://github.com/armory3d/armory\_examples/tree/master/render\_lut\_colorgrading](https://github.com/armory3d/armory_examples/tree/master/render_colorgrading) |
 
 ## Motion Blur
 
