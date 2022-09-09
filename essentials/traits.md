@@ -62,11 +62,11 @@ Variables that should be visible in Blender have to be preceded with `@prop` [me
 The following data types are supported:
 | Primitive/basic types | Iron object types | Iron float vectors |
 | --- | --- | --- |
-| `Int` | [`iron.object.Object`](https://armory3d.org/api/iron/object/Object.html) | [`iron.math.Vec2`](https://armory3d.org/api/iron/math/Vec2.html) |
-| `Float` | [`iron.object.CameraObject`](https://armory3d.org/api/iron/object/CameraObject.html) | [`iron.math.Vec3`](https://armory3d.org/api/iron/math/Vec3.html)
-| `Boolean` | [`iron.object.LightObject`](https://armory3d.org/api/iron/object/LightObject.html) | [`iron.math.Vec4`](https://armory3d.org/api/iron/math/Vec4.html)
-| `String` | [`iron.object.MeshObject`](https://armory3d.org/api/iron/object/MeshObject.html) | |
-| | [`iron.object.SpeakerObject`](https://armory3d.org/api/iron/object/SpeakerObject.html) | |
+| `Int` | [`iron.object.Object`](https://api.armory3d.org/iron/object/Object.html) | [`iron.math.Vec2`](https://api.armory3d.org/iron/math/Vec2.html) |
+| `Float` | [`iron.object.CameraObject`](https://api.armory3d.org/iron/object/CameraObject.html) | [`iron.math.Vec3`](https://api.armory3d.org/iron/math/Vec3.html)
+| `Boolean` | [`iron.object.LightObject`](https://api.armory3d.org/iron/object/LightObject.html) | [`iron.math.Vec4`](https://api.armory3d.org/iron/math/Vec4.html)
+| `String` | [`iron.object.MeshObject`](https://api.armory3d.org/iron/object/MeshObject.html) | |
+| | [`iron.object.SpeakerObject`](https://api.armory3d.org/iron/object/SpeakerObject.html) | |
 
 ### Properties Example
 ```haxe
