@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.8**.*
+*This reference was built for **Armory 2022.9**.*
 
 ---
 ## Node Categories
@@ -49,7 +49,7 @@ Returns the active camera.
 
 ![Get Camera Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNActiveCameraNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/camera/LN_get_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ActiveCameraNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ActiveCameraNode.hx)
 
 ### Get Camera FOV
 Returns the field of view (FOV) of the given camera.
@@ -61,7 +61,7 @@ Returns the field of view (FOV) of the given camera.
 
 ![Get Camera FOV node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraFovNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/camera/LN_get_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetCameraFovNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraFovNode.hx)
 
 ### Set Camera Active
 Sets the active camera.
@@ -73,7 +73,7 @@ Sets the active camera.
 
 ![Set Camera Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/camera/LN_set_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetCameraNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraNode.hx)
 
 ### Set Camera FOV
 Sets the field of view (FOV) of the given camera.
@@ -85,7 +85,7 @@ Sets the field of view (FOV) of the given camera.
 
 ![Set Camera FOV node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraFovNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/camera/LN_set_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetCameraFovNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraFovNode.hx)
 
 ## Material
 ### Get Object Material
@@ -94,7 +94,7 @@ Returns the material of the given object.
 
 ![Get Object Material node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNGetMaterialNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_get_object_material.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMaterialNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_get_object_material.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMaterialNode.hx)
 
 ### Material
 Stores the given material as a variable.
@@ -102,7 +102,7 @@ Stores the given material as a variable.
 
 ![Material node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNMaterialNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_material.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaterialNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_material.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MaterialNode.hx)
 
 ### Set Material Image Param
 Set an image value material parameter to the specified object.
@@ -123,7 +123,7 @@ Set an image value material parameter to the specified object.
 - `Node`: Name of the parameter.
 - `Image`: Name of the image.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_image_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialImageParamNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_set_material_image_param.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMaterialImageParamNode.hx)
 
 ### Set Material RGB Param
 Set a color or vector value material parameter to the specified object.
@@ -144,7 +144,7 @@ Set a color or vector value material parameter to the specified object.
 - `Node`: Name of the parameter.
 - `Color`: Color or vector input.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_rgb_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialRgbParamNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_set_material_rgb_param.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMaterialRgbParamNode.hx)
 
 ### Set Material Value Param
 Set a float value material parameter to the specified object.
@@ -165,7 +165,7 @@ Set a float value material parameter to the specified object.
 - `Node`: Name of the parameter.
 - `Float`: float value.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_material_value_param.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialValueParamNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_set_material_value_param.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMaterialValueParamNode.hx)
 
 ### Set Object Material (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Object Material Slot`](#set-object-material-slot). 
@@ -175,7 +175,7 @@ Sets the material of the given object.
 
 ![Set Object Material (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNSetMaterialNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_set_object_material.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_object_material.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMaterialNode.hx)
 
 ### Set Object Material Slot
 TO DO.
@@ -183,7 +183,7 @@ TO DO.
 
 ![Set Object Material Slot node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/material/LNSetMaterialSlotNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/material/LN_set_object_material_slot.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMaterialSlotNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/material/LN_set_object_material_slot.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMaterialSlotNode.hx)
 
 ## Light
 ### Set Area Light Size
@@ -192,7 +192,7 @@ Sets the size of the given area light.
 
 ![Set Area Light Size node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetAreaLightSizeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_area_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetAreaLightSizeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/light/LN_set_area_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetAreaLightSizeNode.hx)
 
 ### Set Light Color
 Sets the color of the given light.
@@ -200,7 +200,7 @@ Sets the color of the given light.
 
 ![Set Light Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetLightColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_light_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetLightColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/light/LN_set_light_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetLightColorNode.hx)
 
 ### Set Light Strength
 Sets the strenght of the given light.
@@ -208,7 +208,7 @@ Sets the strenght of the given light.
 
 ![Set Light Strength node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetLightStrengthNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_light_strength.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetLightStrengthNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/light/LN_set_light_strength.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetLightStrengthNode.hx)
 
 ### Set Spot Light Blend
 Sets the blend of the given spot light.
@@ -216,7 +216,7 @@ Sets the blend of the given spot light.
 
 ![Set Spot Light Blend node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetSpotLightBlendNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_spot_light_blend.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetSpotLightBlendNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/light/LN_set_spot_light_blend.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetSpotLightBlendNode.hx)
 
 ### Set Spot Light Size
 Sets the size of the given spot light.
@@ -224,7 +224,7 @@ Sets the size of the given spot light.
 
 ![Set Spot Light Size node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/light/LNSetSpotLightSizeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/light/LN_set_spot_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetSpotLightSizeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/light/LN_set_spot_light_size.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetSpotLightSizeNode.hx)
 
 ## Object
 ### Get Distance
@@ -238,7 +238,7 @@ Returns the euclidian distance between the two given objects.
 
 ![Get Distance node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetDistanceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_distance.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetDistanceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_distance.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetDistanceNode.hx)
 
 ### Get Object By Uid
 Searches for a object with this uid in the current active scene and returns it.
@@ -246,7 +246,7 @@ Searches for a object with this uid in the current active scene and returns it.
 
 ![Get Object By Uid node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectByUidNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_by_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectByUidNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_by_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetObjectByUidNode.hx)
 
 ### Get Object Child
 Returns the child of the given object by the child object's name.
@@ -254,7 +254,7 @@ Returns the child of the given object by the child object's name.
 
 ![Get Object Child node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetChildNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_child.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetChildNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_child.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetChildNode.hx)
 
 ### Get Object Children
 Returns the children of the given object.
@@ -262,7 +262,7 @@ Returns the children of the given object.
 
 ![Get Object Children node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetChildrenNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_children.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetChildrenNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_children.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetChildrenNode.hx)
 
 ### Get Object Mesh
 Returns the mesh of the given object.
@@ -270,7 +270,7 @@ Returns the mesh of the given object.
 
 ![Get Object Mesh node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetMeshNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMeshNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMeshNode.hx)
 
 ### Get Object Name
 Returns the name of the given object.
@@ -278,7 +278,7 @@ Returns the name of the given object.
 
 ![Get Object Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetNameNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetNameNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetNameNode.hx)
 
 ### Get Object Offscreen
 Returns if the given object is offscreen. Don't works if culling is disabled.
@@ -286,7 +286,7 @@ Returns if the given object is offscreen. Don't works if culling is disabled.
 
 ![Get Object Offscreen node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectOffscreenNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_offscreen.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectOffscreenNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_offscreen.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetObjectOffscreenNode.hx)
 
 ### Get Object Parent
 Returns the direct parent (nearest in the hierarchy) of the given object.
@@ -298,7 +298,7 @@ Returns the direct parent (nearest in the hierarchy) of the given object.
 
 ![Get Object Parent node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetParentNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetParentNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetParentNode.hx)
 
 ### Get Object Property
 Returns the value of the given object property.
@@ -310,7 +310,7 @@ Returns the value of the given object property.
 
 ![Get Object Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetPropertyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetPropertyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetPropertyNode.hx)
 
 ### Get Object Uid
 Returns the uid of the given object.
@@ -318,7 +318,7 @@ Returns the uid of the given object.
 
 ![Get Object Uid node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetUidNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetUidNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_uid.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetUidNode.hx)
 
 ### Get Object Visible
 Returns whether the given object or its visual components are visible.
@@ -330,7 +330,7 @@ Returns whether the given object or its visual components are visible.
 
 ![Get Object Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetVisibleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetVisibleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetVisibleNode.hx)
 
 ### Get Object by Name
 Searches for a object that uses the given name in the current active scene and returns it.
@@ -338,7 +338,7 @@ Searches for a object that uses the given name in the current active scene and r
 
 ![Get Object by Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNGetObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_get_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_get_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetObjectNode.hx)
 
 ### Mesh
 Stores the given mesh as a variable.
@@ -346,7 +346,7 @@ Stores the given mesh as a variable.
 
 ![Mesh node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNMeshNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MeshNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MeshNode.hx)
 
 ### Object
 Stores the given object as a variable.
@@ -354,7 +354,7 @@ Stores the given object as a variable.
 
 ![Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ObjectNode.hx)
 
 ### Raycast Closest Object
 it takes an objects array and returns true of false if at least one of those objects is touched at screen (x, y), the object that is touched and the (x,y, z) position of that touch if returned
@@ -362,7 +362,7 @@ it takes an objects array and returns true of false if at least one of those obj
 
 ![Raycast Closest Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRaycastClosestObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_raycast_closest_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RaycastClosestObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_raycast_closest_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RaycastClosestObjectNode.hx)
 
 ### Raycast Object
 it takes an object and returns true or false if the object is touched at screen (x, y) and the (x,y, z) position of that touch if returned
@@ -370,7 +370,7 @@ it takes an object and returns true or false if the object is touched at screen 
 
 ![Raycast Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRaycastObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_raycast_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RaycastObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_raycast_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RaycastObjectNode.hx)
 
 ### Remove Object
 Removes the given object from the scene.
@@ -378,7 +378,7 @@ Removes the given object from the scene.
 
 ![Remove Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRemoveObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_remove_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_remove_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveObjectNode.hx)
 
 ### Remove Object Parent
 Removes the parent of the given object.
@@ -386,7 +386,7 @@ Removes the parent of the given object.
 
 ![Remove Object Parent node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNClearParentNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_remove_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ClearParentNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_remove_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClearParentNode.hx)
 
 ### Self Object
 Returns the object that owns the trait.
@@ -394,7 +394,7 @@ Returns the object that owns the trait.
 
 ![Self Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSelfNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_self_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SelfNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_self_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SelfNode.hx)
 
 ### Set Object Mesh
 Sets the mesh of the given object.
@@ -402,7 +402,7 @@ Sets the mesh of the given object.
 
 ![Set Object Mesh node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetMeshNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMeshNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_mesh.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMeshNode.hx)
 
 ### Set Object Name
 Sets the name of the given object.
@@ -410,7 +410,7 @@ Sets the name of the given object.
 
 ![Set Object Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetNameNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetNameNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetNameNode.hx)
 
 ### Set Object Parent
 Sets the direct parent (nearest in the hierarchy) of the given object.
@@ -422,7 +422,7 @@ Sets the direct parent (nearest in the hierarchy) of the given object.
 
 ![Set Object Parent node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetParentNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetParentNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetParentNode.hx)
 
 ### Set Object Property
 Sets the value of the given object property.
@@ -436,7 +436,7 @@ This node can be used to share variables between different traits. If the trait(
 
 ![Set Object Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetPropertyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetPropertyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_property.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetPropertyNode.hx)
 
 ### Set Object Shape Key
 Sets shape key value of the object
@@ -444,7 +444,7 @@ Sets shape key value of the object
 
 ![Set Object Shape Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetObjectShapeKeyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_shape_key.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetObjectShapeKeyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_shape_key.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetObjectShapeKeyNode.hx)
 
 ### Set Object Visible
 Sets whether the given object is visible.
@@ -456,7 +456,7 @@ Sets whether the given object is visible.
 
 ![Set Object Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetVisibleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_set_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVisibleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetVisibleNode.hx)
 
 ### Spawn Object
 Spawns the given object if present in the current active scene. The spawned object has the same name of its instance, but they are treated as different objects.
@@ -464,7 +464,7 @@ Spawns the given object if present in the current active scene. The spawned obje
 
 ![Spawn Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSpawnObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_spawn_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_spawn_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SpawnObjectNode.hx)
 
 ### Spawn Object By Name
 Spawns an object bearing the given name, even if not present in the active scene
@@ -472,7 +472,7 @@ Spawns an object bearing the given name, even if not present in the active scene
 
 ![Spawn Object By Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSpawnObjectByNameNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/object/LN_spawn_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnObjectByNameNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_spawn_object_by_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SpawnObjectByNameNode.hx)
 
 ## Scene
 ### Add Object to Collection
@@ -481,7 +481,7 @@ Add Object to a collection.
 
 ![Add Object to Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNAddObjectToGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_add_object_to_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddObjectToGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_add_object_to_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AddObjectToGroupNode.hx)
 
 ### Collection
 Returns the objects of the given collection as an array.
@@ -493,7 +493,7 @@ Returns the objects of the given collection as an array.
 
 ![Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GroupNode.hx)
 
 ### Create Collection
 Creates a collection.
@@ -501,7 +501,7 @@ Creates a collection.
 
 ![Create Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNAddGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_create_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_create_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AddGroupNode.hx)
 
 ### Get Collection
 Searches for a collection of objects with the given name and outputs the collection's objects as an array, if found.
@@ -513,7 +513,7 @@ Searches for a collection of objects with the given name and outputs the collect
 
 ![Get Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNGetGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_get_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_get_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetGroupNode.hx)
 
 ### Get Scene Active
 Returns the active scene.
@@ -521,7 +521,7 @@ Returns the active scene.
 
 ![Get Scene Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNActiveSceneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_get_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ActiveSceneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_get_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ActiveSceneNode.hx)
 
 ### Get Scene Root
 Returns the root object of the current scene.
@@ -529,7 +529,7 @@ Returns the root object of the current scene.
 
 ![Get Scene Root node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSceneRootNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_get_scene_root.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SceneRootNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_get_scene_root.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SceneRootNode.hx)
 
 ### Global Object
 Gives access to a global object which can be used to share information between different traits.
@@ -537,7 +537,7 @@ Gives access to a global object which can be used to share information between d
 
 ![Global Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNGlobalObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_global_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GlobalObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_global_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GlobalObjectNode.hx)
 
 ### Remove Collection
 Removes the given collection from the scene.
@@ -545,7 +545,7 @@ Removes the given collection from the scene.
 
 ![Remove Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_remove_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_remove_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveGroupNode.hx)
 
 ### Remove Object from Collection
 Remove Object from a collection.
@@ -553,7 +553,7 @@ Remove Object from a collection.
 
 ![Remove Object from Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveObjectFromGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_remove_object_from_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveObjectFromGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_remove_object_from_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveObjectFromGroupNode.hx)
 
 ### Remove Scene Active
 Removes the active scene.
@@ -561,7 +561,7 @@ Removes the active scene.
 
 ![Remove Scene Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveActiveSceneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_remove_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveActiveSceneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_remove_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveActiveSceneNode.hx)
 
 ### Scene
 Stores the given scene as a variable.
@@ -569,7 +569,7 @@ Stores the given scene as a variable.
 
 ![Scene node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSceneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SceneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SceneNode.hx)
 
 ### Set Scene Active
 Sets the active scene.
@@ -577,7 +577,7 @@ Sets the active scene.
 
 ![Set Scene Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSetSceneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_set_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetSceneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_set_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetSceneNode.hx)
 
 ### Spawn Collection
 Spawns a new instance of the selected collection. Each spawned instance has an empty owner object to control the instance as a whole (like Blender uses it for collection instances).
@@ -597,7 +597,7 @@ Spawns a new instance of the selected collection. Each spawned instance has an e
 - `All Objects`: all objects in the last spawned collection.
 - `Owner Object`: The owning object of the last spawned collection's instance.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_spawn_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnCollectionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_spawn_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SpawnCollectionNode.hx)
 
 ### Spawn Scene
 Spawns the given scene.
@@ -605,7 +605,7 @@ Spawns the given scene.
 
 ![Spawn Scene node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSpawnSceneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/scene/LN_spawn_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SpawnSceneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_spawn_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SpawnSceneNode.hx)
 
 ## Trait
 ### Add Trait to Object
@@ -614,7 +614,7 @@ Adds trait to the given object.
 
 ![Add Trait to Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNAddTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_add_trait_to_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_add_trait_to_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AddTraitNode.hx)
 
 ### Get Object Trait
 Searches for a trait with the specified name which is applied to the given object and returns that trait.
@@ -622,7 +622,7 @@ Searches for a trait with the specified name which is applied to the given objec
 
 ![Get Object Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_object_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_get_object_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTraitNode.hx)
 
 ### Get Object Traits
 Returns all traits from the given object.
@@ -630,7 +630,7 @@ Returns all traits from the given object.
 
 ![Get Object Traits node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetObjectTraitsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_object_traits.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetObjectTraitsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_get_object_traits.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetObjectTraitsNode.hx)
 
 ### Get Trait Name
 Returns the name and the class type of the given trait.
@@ -638,7 +638,7 @@ Returns the name and the class type of the given trait.
 
 ![Get Trait Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetTraitNameNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_trait_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTraitNameNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_get_trait_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTraitNameNode.hx)
 
 ### Get Trait Paused
 Returns whether the given trait is paused.
@@ -646,7 +646,7 @@ Returns whether the given trait is paused.
 
 ![Get Trait Paused node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNGetTraitPausedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_get_trait_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTraitPausedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_get_trait_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTraitPausedNode.hx)
 
 ### Pause Trait (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Trait Paused`](#set-trait-paused). 
@@ -656,7 +656,7 @@ Pauses the given trait.
 
 ![Pause Trait (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNPauseTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_pause_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PauseTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_pause_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PauseTraitNode.hx)
 
 ### Remove Trait
 Removes the given trait.
@@ -664,7 +664,7 @@ Removes the given trait.
 
 ![Remove Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNRemoveTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_remove_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_remove_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveTraitNode.hx)
 
 ### Resume Trait (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Trait Paused`](#set-trait-paused). 
@@ -674,7 +674,7 @@ Resumes the given trait.
 
 ![Resume Trait (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNResumeTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_resume_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ResumeTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_resume_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ResumeTraitNode.hx)
 
 ### Self Trait
 Returns the trait that owns this node.
@@ -682,7 +682,7 @@ Returns the trait that owns this node.
 
 ![Self Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNSelfTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_self_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SelfTraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_self_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SelfTraitNode.hx)
 
 ### Set Trait Paused
 Sets the paused state of the given trait.
@@ -690,7 +690,7 @@ Sets the paused state of the given trait.
 
 ![Set Trait Paused node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNSetTraitPausedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_set_trait_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTraitPausedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_set_trait_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTraitPausedNode.hx)
 
 ### Trait
 Stores the given trait as a variable. If the trait was not found or was not exported, an error is thrown ([more information](https://github.com/armory3d/armory/wiki/troubleshooting#trait-not-exported)).
@@ -698,5 +698,5 @@ Stores the given trait as a variable. If the trait was not found or was not expo
 
 ![Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNTraitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/trait/LN_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TraitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TraitNode.hx)
 

@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Misc* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.8**.*
+*This reference was built for **Armory 2022.9**.*
 
 ---
 ## Node Categories
@@ -45,7 +45,7 @@ Returns a vector depending on the respective boolean state.
 
 ![Boolean to Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNVectorFromBooleanNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_boolean_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromBooleanNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_boolean_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorFromBooleanNode.hx)
 
 ### Call Node Group
 Calls the given group of nodes.
@@ -53,7 +53,7 @@ Calls the given group of nodes.
 
 ![Call Node Group node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNCallGroupNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_call_group.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CallGroupNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_call_group.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallGroupNode.hx)
 
 ### Default if Null
 Returns the connected value only if it is not `null`, otherwise the `default` value is returned.
@@ -66,7 +66,7 @@ Returns the connected value only if it is not `null`, otherwise the `default` va
 - `Value`: the one that will be eventually null
 - `Default`: will be returned in case the primary value is null
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_default_if_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DefaultIfNullNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_default_if_null.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DefaultIfNullNode.hx)
 
 ### Get Application Time
 Returns the application execution time and the delta time.
@@ -74,7 +74,7 @@ Returns the application execution time and the delta time.
 
 ![Get Application Time node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNTimeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_application_time.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TimeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_get_application_time.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TimeNode.hx)
 
 ### Get Debug Console Settings
 Returns the debug console settings.
@@ -82,7 +82,7 @@ Returns the debug console settings.
 
 ![Get Debug Console Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGetDebugConsoleSettings.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_debug_console_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetDebugConsoleSettings.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_get_debug_console_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetDebugConsoleSettings.hx)
 
 ### Get Display Resolution
 Returns the current display resolution.
@@ -94,7 +94,7 @@ Returns the current display resolution.
 
 ![Get Display Resolution node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNDisplayInfoNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_display_resolution.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DisplayInfoNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_get_display_resolution.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DisplayInfoNode.hx)
 
 ### Get Frames Per Second
 Get the frames per second count.
@@ -102,7 +102,7 @@ Get the frames per second count.
 
 ![Get Frames Per Second node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGetFPSNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_fps.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetFPSNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_get_fps.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetFPSNode.hx)
 
 ### Get Window Resolution
 Returns the current window resolution.
@@ -114,7 +114,7 @@ Returns the current window resolution.
 
 ![Get Window Resolution node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNWindowInfoNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_get_window_resolution.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WindowInfoNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_get_window_resolution.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WindowInfoNode.hx)
 
 ### Group Input Node
 Input for a node group.
@@ -122,7 +122,7 @@ Input for a node group.
 
 ![Group Input Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupInputsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_group_input.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GroupInputsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_group_input.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GroupInputsNode.hx)
 
 ### Group Nodes (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Group Input Node`](#group-input-node). 
@@ -132,7 +132,7 @@ Sets the connected chain of nodes as a group of nodes.
 
 ![Group Nodes (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupOutputNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_group_nodes.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GroupOutputNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_group_nodes.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GroupOutputNode.hx)
 
 ### Group Output Node
 Output for a node group.
@@ -140,7 +140,7 @@ Output for a node group.
 
 ![Group Output Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupOutputsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_group_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GroupOutputsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_group_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GroupOutputsNode.hx)
 
 ### Set Debug Console Settings
 Sets the debug console settings.
@@ -148,7 +148,7 @@ Sets the debug console settings.
 
 ![Set Debug Console Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNSetDebugConsoleSettings.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_set_debug_console_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetDebugConsoleSettings.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_set_debug_console_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetDebugConsoleSettings.hx)
 
 ### Set Time Scale
 Sets the global time scale.
@@ -156,7 +156,7 @@ Sets the global time scale.
 
 ![Set Time Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNSetTimeScaleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_set_time_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTimeScaleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_set_time_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTimeScaleNode.hx)
 
 ### Sleep
 Waits a specified amount of seconds until passing through the incoming signal.
@@ -164,7 +164,7 @@ Waits a specified amount of seconds until passing through the incoming signal.
 
 ![Sleep node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNSleepNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_sleep.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SleepNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_sleep.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SleepNode.hx)
 
 ### Timer
 Runs a timer with a specified amount of repetitions.
@@ -190,7 +190,7 @@ Runs a timer with a specified amount of repetitions.
 - `Progress`: Percentage of the timer's progress of the current repetition (`Time Passed/Duration`).
 - `Repetitions`: The index of the current repetition, starting at 0.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/miscellaneous/LN_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TimerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TimerNode.hx)
 
 ## Layout
 ### Frame

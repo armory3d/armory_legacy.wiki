@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.8**.*
+*This reference was built for **Armory 2022.9**.*
 
 ---
 ## Node Categories
@@ -45,7 +45,7 @@ Stores the given action as a variable.
 
 ![Action node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNAnimActionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_action.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AnimActionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AnimActionNode.hx)
 
 ### Blend Action
 Interpolates between the two given actions.
@@ -53,7 +53,7 @@ Interpolates between the two given actions.
 
 ![Blend Action node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNBlendActionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_blend_action.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BlendActionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_blend_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BlendActionNode.hx)
 
 ### Bone FK
 Applies forward kinematics in the given object bone.
@@ -61,7 +61,7 @@ Applies forward kinematics in the given object bone.
 
 ![Bone FK node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNBoneFKNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_bone_fk.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BoneFKNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_bone_fk.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BoneFKNode.hx)
 
 ### Bone IK
 Performs inverse kinematics on the selected armature with specified bone.
@@ -81,7 +81,7 @@ Performs inverse kinematics on the selected armature with specified bone.
 - `Precision`: Presition of IK to stop at. It is described as a tolerence in length. Typically 0.01 is a good value.
 - `Roll Angle`: Roll the bones along their local axis with specified radians. set 0 for no extra roll.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_bone_ik.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BoneIKNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_bone_ik.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BoneIKNode.hx)
 
 ### Get Action State
 Returns the information about the current action of the given object.
@@ -89,7 +89,7 @@ Returns the information about the current action of the given object.
 
 ![Get Action State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNAnimationStateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_action_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AnimationStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_get_action_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AnimationStateNode.hx)
 
 ### Get Bone FK IK Only
 Get if a particular bone is animated by Forward kinematics or Inverse kinematics only.
@@ -97,7 +97,7 @@ Get if a particular bone is animated by Forward kinematics or Inverse kinematics
 
 ![Get Bone FK IK Only node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetBoneFkIkOnlyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetBoneFkIkOnlyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_get_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetBoneFkIkOnlyNode.hx)
 
 ### Get Bone Transform
 Returns bone transform in world space.
@@ -105,7 +105,7 @@ Returns bone transform in world space.
 
 ![Get Bone Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetBoneTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_bone_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetBoneTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_get_bone_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetBoneTransformNode.hx)
 
 ### Get Tilesheet State
 Returns the information about the current tilesheet of the given object.
@@ -113,7 +113,7 @@ Returns the information about the current tilesheet of the given object.
 
 ![Get Tilesheet State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetTilesheetStateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_get_tilesheet_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTilesheetStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_get_tilesheet_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTilesheetStateNode.hx)
 
 ### On Action Marker
 Activates the output when the object action reaches the action marker.
@@ -121,7 +121,7 @@ Activates the output when the object action reaches the action marker.
 
 ![On Action Marker node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNOnActionMarkerNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_on_action_marker.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnActionMarkerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_on_action_marker.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnActionMarkerNode.hx)
 
 ### Pause Action (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Action Paused`](#set-action-paused). 
@@ -131,7 +131,7 @@ Pauses the given action.
 
 ![Pause Action (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPauseActionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_pause_action.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PauseActionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_pause_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PauseActionNode.hx)
 
 ### Pause Tilesheet (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Tilesheet Paused`](#set-tilesheet-paused). 
@@ -141,7 +141,7 @@ Pauses the given tilesheet action.
 
 ![Pause Tilesheet (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPauseTilesheetNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_pause_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PauseTilesheetNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_pause_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PauseTilesheetNode.hx)
 
 ### Play Action (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Play Action From`](#play-action-from). 
@@ -151,7 +151,7 @@ Plays the given action.
 
 ![Play Action (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPlayActionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_play_action.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PlayActionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_play_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PlayActionNode.hx)
 
 ### Play Action From
 Plays action starting from the given frame.
@@ -159,7 +159,7 @@ Plays action starting from the given frame.
 
 ![Play Action From node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPlayActionFromNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_play_action_from.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PlayActionFromNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_play_action_from.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PlayActionFromNode.hx)
 
 ### Play Tilesheet
 Plays the given tilesheet action.
@@ -167,7 +167,7 @@ Plays the given tilesheet action.
 
 ![Play Tilesheet node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPlayTilesheetNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_play_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PlayTilesheetNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_play_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PlayTilesheetNode.hx)
 
 ### Remove Parent Bone
 Removes the given object parent to the given bone.
@@ -175,7 +175,7 @@ Removes the given object parent to the given bone.
 
 ![Remove Parent Bone node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNRemoveParentBoneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_remove_parent_bone.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveParentBoneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_remove_parent_bone.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveParentBoneNode.hx)
 
 ### Resume Action (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Action Paused`](#set-action-paused). 
@@ -185,7 +185,7 @@ Resumes the given action.
 
 ![Resume Action (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNResumeActionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_resume_action.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ResumeActionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_resume_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ResumeActionNode.hx)
 
 ### Resume Tilesheet (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Tilesheet Paused`](#set-tilesheet-paused). 
@@ -195,7 +195,7 @@ Resumes the given tilesheet action.
 
 ![Resume Tilesheet (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNResumeTilesheetNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_resume_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ResumeTilesheetNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_resume_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ResumeTilesheetNode.hx)
 
 ### Set Action Paused
 Sets the action paused state of the given object.
@@ -203,7 +203,7 @@ Sets the action paused state of the given object.
 
 ![Set Action Paused node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetActionPausedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_action_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetActionPausedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_action_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetActionPausedNode.hx)
 
 ### Set Action Speed
 Sets the current action playback speed of the given object.
@@ -211,7 +211,7 @@ Sets the current action playback speed of the given object.
 
 ![Set Action Speed node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetActionSpeedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_action_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetActionSpeedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_action_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetActionSpeedNode.hx)
 
 ### Set Bone FK IK Only
 Set particular bone to be animated by Forward kinematics or Inverse kinematics only. All other animations will be ignored
@@ -219,7 +219,7 @@ Set particular bone to be animated by Forward kinematics or Inverse kinematics o
 
 ![Set Bone FK IK Only node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetBoneFkIkOnlyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetBoneFkIkOnlyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_bone_fk_ik_only.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetBoneFkIkOnlyNode.hx)
 
 ### Set Parent Bone
 Sets the given object parent to the given bone.
@@ -227,7 +227,7 @@ Sets the given object parent to the given bone.
 
 ![Set Parent Bone node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetParentBoneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_parent_bone.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetParentBoneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_parent_bone.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetParentBoneNode.hx)
 
 ### Set Particle Speed
 Sets the speed of the given particle source.
@@ -235,7 +235,7 @@ Sets the speed of the given particle source.
 
 ![Set Particle Speed node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetParticleSpeedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_particle_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetParticleSpeedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_particle_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetParticleSpeedNode.hx)
 
 ### Set Tilesheet Paused
 Sets the tilesheet paused state of the given object.
@@ -243,7 +243,7 @@ Sets the tilesheet paused state of the given object.
 
 ![Set Tilesheet Paused node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetTilesheetPausedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/animation/LN_set_tilesheet_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTilesheetPausedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_tilesheet_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTilesheetPausedNode.hx)
 
 ## Navmesh
 ### Get Agent Data
@@ -252,7 +252,7 @@ Gets the speed and turn duration of the agent
 
 ![Get Agent Data node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGetAgentDataNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_get_agent_data.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetAgentDataNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_get_agent_data.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetAgentDataNode.hx)
 
 ### Go to Location
 Makes a NavMesh agent go to location.
@@ -260,7 +260,7 @@ Makes a NavMesh agent go to location.
 
 ![Go to Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGoToLocationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_go_to_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GoToLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_go_to_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GoToLocationNode.hx)
 
 ### Navigable Location
 TO DO.
@@ -268,7 +268,7 @@ TO DO.
 
 ![Navigable Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNNavigableLocationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_navigable_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/NavigableLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_navigable_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NavigableLocationNode.hx)
 
 ### Pick NavMesh Location
 Pick a location coordinates in the given NavMesh.
@@ -276,7 +276,7 @@ Pick a location coordinates in the given NavMesh.
 
 ![Pick NavMesh Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNPickLocationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_pick_navmesh_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PickLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_pick_navmesh_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PickLocationNode.hx)
 
 ### Stop Agent
 Stops the given NavMesh agent.
@@ -284,7 +284,7 @@ Stops the given NavMesh agent.
 
 ![Stop Agent node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNStopAgentNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/navmesh/LN_stop_agent.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/StopAgentNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_stop_agent.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/StopAgentNode.hx)
 
 ## Transform
 ### Append Transform
@@ -293,7 +293,7 @@ Appends transform to the given object.
 
 ![Append Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNAppendTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_append_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AppendTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_append_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AppendTransformNode.hx)
 
 ### Get Object Location
 Get the location of the given object in world coordinates.
@@ -311,7 +311,7 @@ Get the location of the given object in world coordinates.
 
 - `Parent Relative`: If enabled, transforms the world coordinates into object parent local coordinates
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetLocationNode.hx)
 
 ### Get Object Rotation
 Returns the current rotation of the given object.
@@ -319,7 +319,7 @@ Returns the current rotation of the given object.
 
 ![Get Object Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetRotationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_object_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetRotationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_object_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetRotationNode.hx)
 
 ### Get Object Scale
 Returns the scale of the given object.
@@ -327,7 +327,7 @@ Returns the scale of the given object.
 
 ![Get Object Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetScaleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_object_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetScaleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_object_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetScaleNode.hx)
 
 ### Get Object Transform
 Returns the transformation of the given object. An object's transform consists of vectors describing its global location, rotation and scale.
@@ -335,7 +335,7 @@ Returns the transformation of the given object. An object's transform consists o
 
 ![Get Object Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_object_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_object_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTransformNode.hx)
 
 ### Get World Orientation
 Returns the world orientation of the given object.
@@ -343,7 +343,7 @@ Returns the world orientation of the given object.
 
 ![Get World Orientation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetWorldNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_get_world_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetWorldNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_world_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetWorldNode.hx)
 
 ### Look At
 Returns *a* rotation that makes something look away from X,Y or Z, and instead look in the 'from->to' direction
@@ -351,7 +351,7 @@ Returns *a* rotation that makes something look away from X,Y or Z, and instead l
 
 ![Look At node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNLookAtNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_look_at.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LookAtNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_look_at.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LookAtNode.hx)
 
 ### Rotate Object
 Rotates the given object.
@@ -359,7 +359,7 @@ Rotates the given object.
 
 ![Rotate Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNRotateObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_rotate_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotateObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_rotate_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotateObjectNode.hx)
 
 ### Rotate Object Around Axis (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Rotate Object`](#rotate-object). 
@@ -369,7 +369,7 @@ Deprecated. It is recommended to use the 'Rotate Object' node instead.
 
 ![Rotate Object Around Axis (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNRotateObjectAroundAxisNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_rotate_object_around_axis.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotateObjectAroundAxisNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_rotate_object_around_axis.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotateObjectAroundAxisNode.hx)
 
 ### Scale Object (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Object Scale`](#set-object-scale). 
@@ -379,7 +379,7 @@ Deprecated. 'Use Set Object Scale' instead.
 
 ![Scale Object (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNScaleObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_scale_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScaleObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_scale_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ScaleObjectNode.hx)
 
 ### Separate Rotation
 Decompose a rotation into one of its mathematical representations
@@ -387,7 +387,7 @@ Decompose a rotation into one of its mathematical representations
 
 ![Separate Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSeparateRotationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_separate_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateRotationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_separate_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateRotationNode.hx)
 
 ### Separate Transform
 Separates the transform of the given object.
@@ -395,7 +395,7 @@ Separates the transform of the given object.
 
 ![Separate Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSeparateTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_separate_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_separate_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateTransformNode.hx)
 
 ### Set Object Location
 Set the location of the given object in world coordinates.
@@ -413,7 +413,7 @@ Set the location of the given object in world coordinates.
 
 - `Parent Relative`: If enabled, transforms the world coordinates into object parent local coordinates
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_set_object_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetLocationNode.hx)
 
 ### Set Object Rotation
 Sets the rotation of the given object.
@@ -421,7 +421,7 @@ Sets the rotation of the given object.
 
 ![Set Object Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSetRotationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetRotationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_set_object_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetRotationNode.hx)
 
 ### Set Object Scale
 Sets the scale of the given object.
@@ -429,7 +429,7 @@ Sets the scale of the given object.
 
 ![Set Object Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSetScaleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetScaleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_set_object_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetScaleNode.hx)
 
 ### Set Object Transform
 Sets the transform of the given object.
@@ -437,7 +437,7 @@ Sets the transform of the given object.
 
 ![Set Object Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNSetTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_set_object_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_set_object_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTransformNode.hx)
 
 ### Transform Math
 Operates the two given transform values.
@@ -445,7 +445,7 @@ Operates the two given transform values.
 
 ![Transform Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNTransformMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_transform_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TransformMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_transform_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TransformMathNode.hx)
 
 ### Transform to Vector
 Returns vector from the given transform.
@@ -453,7 +453,7 @@ Returns vector from the given transform.
 
 ![Transform to Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorFromTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_transform_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorFromTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_transform_to_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorFromTransformNode.hx)
 
 ### Translate Object
 Translates (moves) the given object using the given vector in world coordinates.
@@ -461,7 +461,7 @@ Translates (moves) the given object using the given vector in world coordinates.
 
 ![Translate Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNTranslateObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_translate_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TranslateObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_translate_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TranslateObjectNode.hx)
 
 ### Translate On Local Axis
 Translates (moves) the given object using the given vector in the local coordinates.
@@ -469,7 +469,7 @@ Translates (moves) the given object using the given vector in the local coordina
 
 ![Translate On Local Axis node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNTranslateOnLocalAxisNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_translate_on_local_axis.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TranslateOnLocalAxisNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_translate_on_local_axis.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TranslateOnLocalAxisNode.hx)
 
 ### Vector to Object Orientation
 Transform world coordinates into object oriented coordinates (in other words: apply object rotation to it).
@@ -483,7 +483,7 @@ Transform world coordinates into object oriented coordinates (in other words: ap
 
 ![Vector to Object Orientation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNVectorToObjectOrientationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_vector_to_object_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorToObjectOrientationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_vector_to_object_orientation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorToObjectOrientationNode.hx)
 
 ### World Vector to Local Space
 Transform world coordinates into object local coordinates.
@@ -497,7 +497,7 @@ Transform world coordinates into object local coordinates.
 
 ![World Vector to Local Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNWorldVectorToLocalSpaceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/transform/LN_world_vector_to_local_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WorldVectorToLocalSpaceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_world_vector_to_local_space.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WorldVectorToLocalSpaceNode.hx)
 
 ## Physics
 ### Add Physics Constraint
@@ -532,7 +532,7 @@ Add a physics constraint to constrain two rigid bodies if not already present.
 - `Angular limits`: Limits to constarin rotation. Specified in degrees. Range (-360 to +360)
 - `Add Constarint`: Option to add custom constraint to `Generic Spring` type.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_add_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddPhysicsConstraintNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_add_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AddPhysicsConstraintNode.hx)
 
 ### Add Rigid Body
 Adds a rigid body to an object if not already present.
@@ -559,6 +559,7 @@ Adds a rigid body to an object if not already present.
 - `Margin`: Length of the collision margin. Must be > 0.
 - `Linear Damping`: Damping for linear translation. Recommended range 0 to 1.
 - `Angular Damping`: Damping for angular translation. Recommended range 0 to 1.
+- `Angular Friction`: Rolling or angular friction. Recommended range >= 0
 - `Use Deactivation`: Deactive this rigid body when below the Linear and Angular velocity threshold. Enable to improve performance.
 - `Linear Velocity Threshold`: Velocity below which decativation occurs if enabled.
 - `Angular Velocity Threshold`: Velocity below which decativation occurs if enabled.
@@ -570,7 +571,7 @@ Adds a rigid body to an object if not already present.
 - `Rigid body`: Object to which rigid body was added.
 - `Out`: activated after rigid body is added.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_Add_rigid_body.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AddRigidBodyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_Add_rigid_body.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AddRigidBodyNode.hx)
 
 ### Apply Force
 Applies force in the given rigid body.
@@ -589,7 +590,7 @@ Applies force in the given rigid body.
 - `Force`: the force vector
 - `On Local Axis`: if `true`, interpret the force vector as in object space
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_force.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyForceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_force.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyForceNode.hx)
 
 ### Apply Force At Location
 Applies force in the given rigid body at the given position.
@@ -610,7 +611,7 @@ Applies force in the given rigid body at the given position.
 - `Location`: the location where to apply the force
 - `Location On Local Axis`: if `true`, use the location relative to the objects location, otherwise use world coordinates
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_force_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyForceAtLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_force_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyForceAtLocationNode.hx)
 
 ### Apply Impulse
 Applies impulse in the given rigid body.
@@ -629,7 +630,7 @@ Applies impulse in the given rigid body.
 - `Impulse`: the impulse vector
 - `On Local Axis`: if `true`, interpret the impulse vector as in object space
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_impulse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyImpulseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_impulse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyImpulseNode.hx)
 
 ### Apply Impulse At Location
 Applies impulse in the given rigid body at the given position.
@@ -650,7 +651,7 @@ Applies impulse in the given rigid body at the given position.
 - `Location`: the location where to apply the impulse
 - `Location On Local Axis`: if `true`, use the location relative to the objects location, otherwise use world coordinates
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_impulse_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyImpulseAtLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_impulse_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyImpulseAtLocationNode.hx)
 
 ### Apply Torque
 Applies torque to the given rigid body.
@@ -658,7 +659,7 @@ Applies torque to the given rigid body.
 
 ![Apply Torque node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNApplyTorqueNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_torque.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyTorqueNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_torque.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyTorqueNode.hx)
 
 ### Apply Torque Impulse
 Applies torque impulse in the given rigid body.
@@ -666,7 +667,7 @@ Applies torque impulse in the given rigid body.
 
 ![Apply Torque Impulse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNApplyTorqueImpulseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_apply_torque_impulse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ApplyTorqueImpulseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_torque_impulse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyTorqueImpulseNode.hx)
 
 ### Get RB Contacts
 Returns an array with all objects that are colliding with the given object.
@@ -678,7 +679,7 @@ Returns an array with all objects that are colliding with the given object.
 
 ![Get RB Contacts node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetContactsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_get_rb_contacts.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetContactsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_contacts.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetContactsNode.hx)
 
 ### Get RB Data
 Returns the data of the given rigid body.
@@ -686,7 +687,7 @@ Returns the data of the given rigid body.
 
 ![Get RB Data node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetRigidBodyDataNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_get_rb_data.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetRigidBodyDataNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_data.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetRigidBodyDataNode.hx)
 
 ### Get RB First Contact
 Returns the first object that is colliding with the given object.
@@ -698,7 +699,7 @@ Returns the first object that is colliding with the given object.
 
 ![Get RB First Contact node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetFirstContactNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_get_rb_first_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetFirstContactNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_first_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetFirstContactNode.hx)
 
 ### Get RB Velocity
 Returns the world velocity of the given rigid body.
@@ -706,7 +707,7 @@ Returns the world velocity of the given rigid body.
 
 ![Get RB Velocity node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetVelocityNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_get_rb_velocity.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetVelocityNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_velocity.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetVelocityNode.hx)
 
 ### Get World Gravity
 Returns the world gravity.
@@ -718,7 +719,7 @@ Returns the world gravity.
 
 ![Get World Gravity node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetGravityNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_get_world_gravity.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetGravityNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_world_gravity.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetGravityNode.hx)
 
 ### Has Contact
 Returns whether the given rigid body has contact with another given rigid body.
@@ -726,7 +727,7 @@ Returns whether the given rigid body has contact with another given rigid body.
 
 ![Has Contact node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNHasContactNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_has_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/HasContactNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_has_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/HasContactNode.hx)
 
 ### Has Contact Array
 Returns whether the given rigid body has contact with other given rigid bodies.
@@ -734,7 +735,7 @@ Returns whether the given rigid body has contact with other given rigid bodies.
 
 ![Has Contact Array node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNHasContactArrayNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_has_contact_array.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/HasContactArrayNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_has_contact_array.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/HasContactArrayNode.hx)
 
 ### On Contact
 Activates the output when the rigid body make contact with another rigid body.
@@ -748,7 +749,7 @@ Activates the output when the rigid body make contact with another rigid body.
 - `End`: the output is activated on the frame after the last frame when the two objects had contact
 - `Overlap`: the output is activated on each frame the object have contact
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_on_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnContactNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_on_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnContactNode.hx)
 
 ### On Contact Array
 Activates the output when the given rigid body make contact with other given rigid bodies.
@@ -756,7 +757,7 @@ Activates the output when the given rigid body make contact with other given rig
 
 ![On Contact Array node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNOnContactArrayNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_on_contact_array.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnContactArrayNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_on_contact_array.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnContactArrayNode.hx)
 
 ### On Volume Trigger
 Activates the output when the given object enters, overlaps or leaves the bounding box of the given trigger object. (Note: Works even if objects are not Rigid Bodies).
@@ -769,7 +770,7 @@ Activates the output when the given object enters, overlaps or leaves the boundi
 - `RB`: this object is taken as the entering object
 - `Trigger`: this object is used as the volume trigger
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_on_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnVolumeTriggerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_on_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnVolumeTriggerNode.hx)
 
 ### Physics Constraint
 Custom physics constraint to add to `Add Physics Constarint` node.
@@ -792,7 +793,7 @@ Custom physics constraint to add to `Add Physics Constarint` node.
 - `Limit Lower`: Lower limit of the consraint in that particular axis
 - `Limit Upper`: Upper limit of the constraint in that particular axis. (`lower limit` = `upper limit`) --> Fully constrained. (`lower limit` < `upper limit`) --> Partially constrained (`lower limit` > `upper limit`) --> Full freedom.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PhysicsConstraintNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_physics_constraint.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PhysicsConstraintNode.hx)
 
 ### Pick RB
 Picks the rigid body in the given location using the screen coordinates (2D).
@@ -815,7 +816,7 @@ Picks the rigid body in the given location using the screen coordinates (2D).
 - `Hit`: the hit position in world coordinates
 - `Normal`: the hit normal in world coordinates
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_pick_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PickObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_pick_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PickObjectNode.hx)
 
 ### RB Is Active
 Returns whether the given rigid body is active or sleeping.
@@ -823,7 +824,7 @@ Returns whether the given rigid body is active or sleeping.
 
 ![RB Is Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNIsRigidBodyActiveNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_is_rb_active.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsRigidBodyActiveNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_is_rb_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IsRigidBodyActiveNode.hx)
 
 ### Ray Cast
 Casts a physics ray and returns the first object that is hit by this ray.
@@ -847,7 +848,7 @@ Casts a physics ray and returns the first object that is hit by this ray.
 - `Hit`: the hit position in world coordinates
 - `Normal`: the surface normal of the hit position relative to the world
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_ray_cast.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CastPhysicsRayNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_ray_cast.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CastPhysicsRayNode.hx)
 
 ### Remove RB
 Removes the rigid body from the given object.
@@ -855,7 +856,7 @@ Removes the rigid body from the given object.
 
 ![Remove RB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNRemovePhysicsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_remove_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemovePhysicsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_remove_rb.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemovePhysicsNode.hx)
 
 ### Set RB Activation State
 Sets the rigid body simulation state of the given object.
@@ -863,7 +864,7 @@ Sets the rigid body simulation state of the given object.
 
 ![Set RB Activation State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetActivationStateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_set_rb_activation_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetActivationStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_set_rb_activation_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetActivationStateNode.hx)
 
 ### Set RB Friction
 Sets the friction of the given rigid body.
@@ -871,7 +872,7 @@ Sets the friction of the given rigid body.
 
 ![Set RB Friction node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetFrictionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_set_rb_friction.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetFrictionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_set_rb_friction.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetFrictionNode.hx)
 
 ### Set RB Gravity Enabled
 Sets whether the gravity is enabled for the given rigid body.
@@ -879,7 +880,7 @@ Sets whether the gravity is enabled for the given rigid body.
 
 ![Set RB Gravity Enabled node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetGravityEnabledNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_set_rb_gravity_enabled.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetGravityEnabledNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_set_rb_gravity_enabled.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetGravityEnabledNode.hx)
 
 ### Set RB Velocity
 Sets the velocity of the given rigid body.
@@ -887,7 +888,7 @@ Sets the velocity of the given rigid body.
 
 ![Set RB Velocity node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetVelocityNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_set_rb_velocity.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVelocityNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_set_rb_velocity.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetVelocityNode.hx)
 
 ### Set World Gravity
 Sets the world gravity.
@@ -899,7 +900,7 @@ Sets the world gravity.
 
 ![Set World Gravity node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNSetGravityNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_set_world_gravity.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetGravityNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_set_world_gravity.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetGravityNode.hx)
 
 ### Volume Trigger
 Returns `true` if the given rigid body enters, overlaps or leaves the given volume trigger.
@@ -912,5 +913,5 @@ Returns `true` if the given rigid body enters, overlaps or leaves the given volu
 - `RB`: this object is taken as the entering object
 - `Trigger`: this object is used as the volume trigger
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/physics/LN_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VolumeTriggerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_volume_trigger.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VolumeTriggerNode.hx)
 

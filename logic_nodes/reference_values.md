@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.8**.*
+*This reference was built for **Armory 2022.9**.*
 
 ---
 ## Node Categories
@@ -51,7 +51,7 @@ Adds the given value to the given array.
 - `Modify Original`: if `false`, the input array is copied before adding the value.
 - `Unique Values`: if `true`, values may occur only once in that array (only primitive data types are supported).
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_add.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayAddNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_add.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayAddNode.hx)
 
 ### Array Boolean
 Stores an array of boolean elements as a variable.
@@ -59,7 +59,7 @@ Stores an array of boolean elements as a variable.
 
 ![Array Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayBooleanNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayBooleanNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayBooleanNode.hx)
 
 ### Array Color
 Stores an array of color elements as a variable.
@@ -67,7 +67,7 @@ Stores an array of color elements as a variable.
 
 ![Array Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayColorNode.hx)
 
 ### Array Contains
 Returns whether the given array contains the given value.
@@ -75,7 +75,7 @@ Returns whether the given array contains the given value.
 
 ![Array Contains node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayInArrayNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayInArrayNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayInArrayNode.hx)
 
 ### Array Dynamic
 Stores the given array as a variable.
@@ -83,7 +83,7 @@ Stores the given array as a variable.
 
 ![Array Dynamic node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayNode.hx)
 
 ### Array Float
 Stores an array of float elements as a variable.
@@ -91,7 +91,7 @@ Stores an array of float elements as a variable.
 
 ![Array Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayFloatNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayFloatNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayFloatNode.hx)
 
 ### Array Get
 Returns the value of the given array at the given index.
@@ -99,7 +99,7 @@ Returns the value of the given array at the given index.
 
 ![Array Get node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_get.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayGetNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetNode.hx)
 
 ### Array Integer
 Stores an array of integer elements as a variable.
@@ -107,7 +107,7 @@ Stores an array of integer elements as a variable.
 
 ![Array Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayIntegerNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayIntegerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayIntegerNode.hx)
 
 ### Array Length
 Returns the length of the given array.
@@ -115,7 +115,7 @@ Returns the length of the given array.
 
 ![Array Length node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayLengthNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_length.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayLengthNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_length.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayLengthNode.hx)
 
 ### Array Loop
 Loops through each item of the given array.
@@ -123,7 +123,7 @@ Loops through each item of the given array.
 
 ![Array Loop node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayLoopNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_loop_node.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayLoopNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_loop_node.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayLoopNode.hx)
 
 ### Array Object
 Stores an array of object elements as a variable.
@@ -131,7 +131,7 @@ Stores an array of object elements as a variable.
 
 ![Array Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayObjectNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayObjectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayObjectNode.hx)
 
 ### Array Pop
 Removes the last element of the given array.
@@ -143,7 +143,7 @@ Removes the last element of the given array.
 
 ![Array Pop node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayPopNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_pop.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayPopNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_pop.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayPopNode.hx)
 
 ### Array Remove by Index
 Removes the element from the given array by its index.
@@ -155,7 +155,7 @@ Removes the element from the given array by its index.
 
 ![Array Remove by Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_index.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_remove_by_index.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayRemoveNode.hx)
 
 ### Array Remove by Value
 Removes the element from the given array by its value.
@@ -167,7 +167,7 @@ Removes the element from the given array by its value.
 
 ![Array Remove by Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayRemoveValueNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_remove_by_value.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayRemoveValueNode.hx)
 
 ### Array Resize
 Resize the array to the given length. For more details, please take a look at the documentation of `Array.resize()` in the [Haxe API](https://api.haxe.org/Array.html#resize).
@@ -175,7 +175,7 @@ Resize the array to the given length. For more details, please take a look at th
 
 ![Array Resize node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayResizeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_resize.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayResizeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_resize.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayResizeNode.hx)
 
 ### Array Sample
 Take a sample of n items from an array (boolean option to remove those items from original array)
@@ -183,7 +183,7 @@ Take a sample of n items from an array (boolean option to remove those items fro
 
 ![Array Sample node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySampleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_sample.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySampleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_sample.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySampleNode.hx)
 
 ### Array Set
 Sets the value of the given array at the given index.
@@ -191,7 +191,7 @@ Sets the value of the given array at the given index.
 
 ![Array Set node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySetNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_set.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySetNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_set.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySetNode.hx)
 
 ### Array Shift
 Removes the first element of the given array.
@@ -203,7 +203,7 @@ Removes the first element of the given array.
 
 ![Array Shift node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayShiftNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_shift.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayShiftNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_shift.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayShiftNode.hx)
 
 ### Array Shuffle
 Shuffle the items in the array and return a new array
@@ -211,7 +211,7 @@ Shuffle the items in the array and return a new array
 
 ![Array Shuffle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayShuffleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_shuffle.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayShuffleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_shuffle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayShuffleNode.hx)
 
 ### Array Slice
 Creates a shallow copy of the given array in the specified range.
@@ -223,7 +223,7 @@ Creates a shallow copy of the given array in the specified range.
 
 ![Array Slice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySliceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_slice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySliceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_slice.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySliceNode.hx)
 
 ### Array Splice
 Removes the given amount of elements from the given array.
@@ -235,7 +235,7 @@ Removes the given amount of elements from the given array.
 
 ![Array Splice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySpliceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_splice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArraySpliceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_splice.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySpliceNode.hx)
 
 ### Array String
 Stores an array of string elements as a variable.
@@ -243,7 +243,7 @@ Stores an array of string elements as a variable.
 
 ![Array String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayStringNode.hx)
 
 ### Array Vector
 Stores an array of vector elements as a variable.
@@ -251,7 +251,7 @@ Stores an array of vector elements as a variable.
 
 ![Array Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayVectorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/array/LN_array_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ArrayVectorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayVectorNode.hx)
 
 ## Math
 ### Bitwise Math
@@ -260,7 +260,7 @@ Perform bitwise math on integer values.
 
 ![Bitwise Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNBitwiseMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_bitwise_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BitwiseMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_bitwise_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BitwiseMathNode.hx)
 
 ### Clamp
 Keeps the value inside the given bound.
@@ -272,7 +272,7 @@ Keeps the value inside the given bound.
 
 ![Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNClampNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ClampNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClampNode.hx)
 
 ### Compare
 Compares values.
@@ -280,7 +280,7 @@ Compares values.
 
 ![Compare node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNCompareNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_compare.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CompareNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_compare.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CompareNode.hx)
 
 ### Deg to Rad
 Converts degrees to radians.
@@ -288,7 +288,7 @@ Converts degrees to radians.
 
 ![Deg to Rad node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNDegToRadNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_deg_to_rad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DegToRadNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_deg_to_rad.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DegToRadNode.hx)
 
 ### Float Delta Interpolate
 Linearly interpolate to a new value with specified interpolation `Rate`.
@@ -303,7 +303,7 @@ Linearly interpolate to a new value with specified interpolation `Rate`.
 - `Delta Time`: Delta Time.
 - `Rate`: Rate of interpolation.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_float_delta_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FloatDeltaInterpolateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_float_delta_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/FloatDeltaInterpolateNode.hx)
 
 ### Key Interpolate Node
 Linearly interpolate to 1.0 if input is true and interpolate to 0.0 if input is false.
@@ -317,7 +317,7 @@ Linearly interpolate to 1.0 if input is true and interpolate to 0.0 if input is 
 - `Init`: Initial value in the range 0.0 to 1.0.
 - `Rate`: Rate of interpolation.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_key_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/KeyInterpolateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_key_interpolate.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/KeyInterpolateNode.hx)
 
 ### Map Range
 Converts the given value from a range to another range.
@@ -329,7 +329,7 @@ Converts the given value from a range to another range.
 
 ![Map Range node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMapRangeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_map_range.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MapRangeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_map_range.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MapRangeNode.hx)
 
 ### Math
 Mathematical operations on values.
@@ -337,7 +337,7 @@ Mathematical operations on values.
 
 ![Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MathNode.hx)
 
 ### Math Expression
 Mathematical operations on values.
@@ -345,7 +345,7 @@ Mathematical operations on values.
 
 ![Math Expression node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathExpressionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_math_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MathExpressionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_math_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MathExpressionNode.hx)
 
 ### Matrix Math
 Multiplies matrices.
@@ -353,7 +353,7 @@ Multiplies matrices.
 
 ![Matrix Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMatrixMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_matrix_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MatrixMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_matrix_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MatrixMathNode.hx)
 
 ### Mix
 Interpolates between the two given values.
@@ -361,7 +361,7 @@ Interpolates between the two given values.
 
 ![Mix node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMixNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_mix.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MixNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_mix.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MixNode.hx)
 
 ### Mix Vector
 Interpolates between the two given vectors.
@@ -369,7 +369,7 @@ Interpolates between the two given vectors.
 
 ![Mix Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMixNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_mix_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMixNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_mix_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorMixNode.hx)
 
 ### Quaternion Math
 Mathematical operations on quaternions.
@@ -377,7 +377,7 @@ Mathematical operations on quaternions.
 
 ![Quaternion Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNQuaternionMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_quaternion_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_quaternion_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/QuaternionMathNode.hx)
 
 ### Rad to Deg
 Converts radians to degrees.
@@ -385,7 +385,7 @@ Converts radians to degrees.
 
 ![Rad to Deg node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNRadToDegNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rad_to_deg.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RadToDegNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_rad_to_deg.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RadToDegNode.hx)
 
 ### Rotation Math
 Mathematical operations on rotations.
@@ -393,7 +393,7 @@ Mathematical operations on rotations.
 
 ![Rotation Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNRotationMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_rotation_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotationMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_rotation_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotationMathNode.hx)
 
 ### Screen to World Space
 Transforms the given screen coordinates into world coordinates.
@@ -401,7 +401,7 @@ Transforms the given screen coordinates into world coordinates.
 
 ![Screen to World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
 
 ### Separate Quaternion (do not use: quaternions sockets have been 
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Do not use quaternion sockets.
@@ -411,7 +411,7 @@ Splits the given quaternion into X, Y, Z and W.
 
 ![Separate Quaternion (do not use: quaternions sockets have been  node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateQuaternionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateQuaternionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateQuaternionNode.hx)
 
 ### Separate RGB
 Splits the given color into RGB (red, green and blue).
@@ -419,7 +419,7 @@ Splits the given color into RGB (red, green and blue).
 
 ![Separate RGB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_rgb.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_separate_rgb.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateColorNode.hx)
 
 ### Separate XYZ
 Splits the given vector into X, Y and Z.
@@ -427,10 +427,10 @@ Splits the given vector into X, Y and Z.
 
 ![Separate XYZ node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateVectorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_separate_xyz.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SeparateVectorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_separate_xyz.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateVectorNode.hx)
 
 ### Tween Float
-Tween a float value
+Tween a float value.
 
 
 ![Tween Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenFloatNode.jpg)
@@ -450,10 +450,10 @@ Tween a float value
 - `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
 - `Value`: Current tween value
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenFloatNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_tween_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TweenFloatNode.hx)
 
 ### Tween Rotation
-Tween rotation
+Tween rotation.
 
 
 ![Tween Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenRotationNode.jpg)
@@ -473,10 +473,10 @@ Tween rotation
 - `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
 - `Value`: Current tween value
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenRotationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_tween_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TweenRotationNode.hx)
 
 ### Tween Transform
-Tween Transform
+Tween Transform.
 
 
 ![Tween Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenTransformNode.jpg)
@@ -496,10 +496,10 @@ Tween Transform
 - `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
 - `Value`: Current tween value
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenTransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_tween_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TweenTransformNode.hx)
 
 ### Tween Vector
-Tween a vector value
+Tween a vector value.
 
 
 ![Tween Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNTweenVectorNode.jpg)
@@ -519,7 +519,7 @@ Tween a vector value
 - `Done`: Executed when tween is successfully completed. Not executed if tweening is stopped mid-way
 - `Value`: Current tween value
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_tween_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TweenVectorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_tween_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TweenVectorNode.hx)
 
 ### Vector Clamp
 Keeps the vector value inside the given range.
@@ -527,7 +527,7 @@ Keeps the vector value inside the given range.
 
 ![Vector Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorClampToSizeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorClampToSizeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_vector_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorClampToSizeNode.hx)
 
 ### Vector Math
 Mathematical operations on vectors.
@@ -535,7 +535,7 @@ Mathematical operations on vectors.
 
 ![Vector Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMathNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_vector_math.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorMathNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_vector_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorMathNode.hx)
 
 ### World to Screen Space
 Transforms the given world coordinates into screen coordinates.
@@ -543,7 +543,7 @@ Transforms the given world coordinates into screen coordinates.
 
 ![World to Screen Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNWorldToScreenSpaceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/math/LN_world_to_screen_space.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WorldToScreenSpaceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_world_to_screen_space.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WorldToScreenSpaceNode.hx)
 
 ## Random
 ### Random Boolean
@@ -552,7 +552,7 @@ Generates a random boolean.
 
 ![Random Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomBooleanNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomBooleanNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomBooleanNode.hx)
 
 ### Random Choice
 Choose a random value from a given array.
@@ -560,7 +560,7 @@ Choose a random value from a given array.
 
 ![Random Choice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomChoiceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_choice.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomChoiceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_choice.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomChoiceNode.hx)
 
 ### Random Color
 Generates a random color.
@@ -568,7 +568,7 @@ Generates a random color.
 
 ![Random Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomColorNode.hx)
 
 ### Random Float
 Generates a random float.
@@ -576,7 +576,7 @@ Generates a random float.
 
 ![Random Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomFloatNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomFloatNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomFloatNode.hx)
 
 ### Random Integer
 Generates a random integer.
@@ -584,7 +584,7 @@ Generates a random integer.
 
 ![Random Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomIntegerNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomIntegerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomIntegerNode.hx)
 
 ### Random Output
 Activate a random output when the input is activated.
@@ -592,7 +592,7 @@ Activate a random output when the input is activated.
 
 ![Random Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomOutputNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomOutputNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomOutputNode.hx)
 
 ### Random Vector
 Generates a random vector.
@@ -600,7 +600,7 @@ Generates a random vector.
 
 ![Random Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomVectorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/random/LN_random_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RandomVectorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomVectorNode.hx)
 
 ## String
 ### Concatenate String
@@ -609,7 +609,7 @@ Concatenates the given string.
 
 ![Concatenate String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNConcatenateStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_concatenate_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ConcatenateStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_concatenate_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ConcatenateStringNode.hx)
 
 ### Parse Float
 Returns the floats that are in the given string.
@@ -617,7 +617,7 @@ Returns the floats that are in the given string.
 
 ![Parse Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNParseFloatNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_parse_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ParseFloatNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_parse_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ParseFloatNode.hx)
 
 ### Split String
 Splits the given string.
@@ -625,7 +625,7 @@ Splits the given string.
 
 ![Split String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNSplitStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_split_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SplitStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_split_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SplitStringNode.hx)
 
 ### String
 Stores the given string as a variable.
@@ -633,7 +633,7 @@ Stores the given string as a variable.
 
 ![String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/StringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/StringNode.hx)
 
 ### String Case
 Changes the given string case.
@@ -641,7 +641,7 @@ Changes the given string case.
 
 ![String Case node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNCaseStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_case.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CaseStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string_case.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CaseStringNode.hx)
 
 ### String Contains
 Returns whether the given string contains a given part.
@@ -649,7 +649,7 @@ Returns whether the given string contains a given part.
 
 ![String Contains node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNContainsStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ContainsStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ContainsStringNode.hx)
 
 ### String Length
 Returns the length of the given string.
@@ -657,7 +657,7 @@ Returns the length of the given string.
 
 ![String Length node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNLengthStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_string_length.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LengthStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string_length.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LengthStringNode.hx)
 
 ### Sub String
 Returns a part of the given string.
@@ -665,7 +665,7 @@ Returns a part of the given string.
 
 ![Sub String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNSubStringNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/string/LN_sub_string.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SubStringNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_sub_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SubStringNode.hx)
 
 ## Variable
 ### Boolean
@@ -674,7 +674,7 @@ Stores the given boolean as a variable. A boolean value has just two states: `tr
 
 ![Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNBooleanNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BooleanNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BooleanNode.hx)
 
 ### Color
 Stores the given color as a variable.
@@ -682,7 +682,7 @@ Stores the given color as a variable.
 
 ![Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_color.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ColorNode.hx)
 
 ### Dynamic
 Stores the given dynamic value (a value with an arbitrary type) as a variable.
@@ -690,7 +690,7 @@ Stores the given dynamic value (a value with an arbitrary type) as a variable.
 
 ![Dynamic node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNDynamicNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_dynamic.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DynamicNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_dynamic.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DynamicNode.hx)
 
 ### Float
 Stores the given float as a variable. If the set float value has more than 3 decimal places, the displayed value in the node will be rounded, but when you click on it you can still edit the exact value which will be used in the game as well.
@@ -698,7 +698,7 @@ Stores the given float as a variable. If the set float value has more than 3 dec
 
 ![Float node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNFloatNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_float.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FloatNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/FloatNode.hx)
 
 ### Integer
 Stores the given integer (a whole number) as a variable.
@@ -706,7 +706,7 @@ Stores the given integer (a whole number) as a variable.
 
 ![Integer node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNIntegerNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IntegerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_integer.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IntegerNode.hx)
 
 ### Mask
 TO DO.
@@ -714,7 +714,7 @@ TO DO.
 
 ![Mask node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNMaskNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MaskNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_mask.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MaskNode.hx)
 
 ### Quaternion (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Do not use quaternion sockets.
@@ -724,7 +724,7 @@ TO DO.
 
 ![Quaternion (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNQuaternionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/QuaternionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/QuaternionNode.hx)
 
 ### Retain Value
 Retains the input value.
@@ -737,7 +737,7 @@ Retains the input value.
 - `Retain`: Retains the value when exeuted.
 - `Value`: The value that should be retained.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_retain_value.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RetainValueNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_retain_value.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RetainValueNode.hx)
 
 ### Rotation
 A rotation, created from one of its possible mathematical representations
@@ -745,7 +745,7 @@ A rotation, created from one of its possible mathematical representations
 
 ![Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNRotationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RotationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotationNode.hx)
 
 ### Set Variable
 Sets the value of the given variable.
@@ -758,7 +758,7 @@ Sets the value of the given variable.
 - `Variable`: this socket must be connected to a variable node (recognized by the little dot inside the socket). The value that is stored inside the connected node is changed upon activation.
 - `Value`: the value that should be written into the variable.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_set_variable.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVariableNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_set_variable.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetVariableNode.hx)
 
 ### Transform
 Stores the location, rotation and scale values as a transform.
@@ -766,7 +766,7 @@ Stores the location, rotation and scale values as a transform.
 
 ![Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNTransformNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/TransformNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TransformNode.hx)
 
 ### Vector
 Stores the given 3D vector as a variable.
@@ -774,5 +774,5 @@ Stores the given 3D vector as a variable.
 
 ![Vector node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNVectorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/variable/LN_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/VectorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorNode.hx)
 

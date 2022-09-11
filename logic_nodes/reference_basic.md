@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.8**.*
+*This reference was built for **Armory 2022.9**.*
 
 ---
 ## Node Categories
@@ -47,7 +47,7 @@ Activates the outputs alternating every time it is active.
 
 ![Alternate Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNAlternateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_alternate_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/AlternateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_alternate_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AlternateNode.hx)
 
 ### Branch
 Activates its `true` or `false` output, according to the state of the plugged-in boolean.
@@ -55,7 +55,7 @@ Activates its `true` or `false` output, according to the state of the plugged-in
 
 ![Branch node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNBranchNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_branch.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/BranchNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_branch.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/BranchNode.hx)
 
 ### Call Function
 Calls the given function that was created by the [Function](#function) node.
@@ -63,7 +63,7 @@ Calls the given function that was created by the [Function](#function) node.
 
 ![Call Function node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNCallFunctionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_call_function.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CallFunctionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_call_function.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallFunctionNode.hx)
 
 ### Function
 Creates a reusable function that can be called by the [Call Function](#call-function) node.
@@ -71,7 +71,7 @@ Creates a reusable function that can be called by the [Call Function](#call-func
 
 ![Function node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNFunctionNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_function.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FunctionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_function.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/FunctionNode.hx)
 
 ### Function Output
 Sets the return value for the given function.
@@ -83,7 +83,7 @@ Sets the return value for the given function.
 
 ![Function Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNFunctionOutputNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_function_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/FunctionOutputNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_function_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/FunctionOutputNode.hx)
 
 ### Gate
 Logic nodes way to do "if" statements. When activated, it compares if its two inputs are being Equal, Greater Equal, Less Equal, Not Equal, or Between, regardless of variable type, and passes through its active input to the output that matches the result of the comparison.
@@ -93,7 +93,7 @@ Logic nodes way to do "if" statements. When activated, it compares if its two in
 
 ![Gate node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNGateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_gate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_gate.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GateNode.hx)
 
 ### Invert Boolean
 Inverts the plugged-in boolean. If its input is `true` it outputs `false`.
@@ -101,7 +101,7 @@ Inverts the plugged-in boolean. If its input is `true` it outputs `false`.
 
 ![Invert Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNNotNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_invert_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/NotNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_invert_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NotNode.hx)
 
 ### Invert Output
 Activates the output if the input is not active.
@@ -109,7 +109,7 @@ Activates the output if the input is not active.
 
 ![Invert Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNInverseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_invert_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/InverseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_invert_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/InverseNode.hx)
 
 ### Is False
 Passes through its activation only if the plugged-in boolean equals `false`.
@@ -121,7 +121,7 @@ Passes through its activation only if the plugged-in boolean equals `false`.
 
 ![Is False node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsFalseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_is_false.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsFalseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_is_false.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IsFalseNode.hx)
 
 ### Is Not Null
 Passes through its activation only if the plugged-in value is not `null`.
@@ -133,7 +133,7 @@ Passes through its activation only if the plugged-in value is not `null`.
 
 ![Is Not Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsNotNoneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_is_not_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsNotNoneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_is_not_null.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IsNotNoneNode.hx)
 
 ### Is Null
 Passes through its activation only if the plugged-in value is `null` (no value).
@@ -145,7 +145,7 @@ Passes through its activation only if the plugged-in value is `null` (no value).
 
 ![Is Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsNoneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_is_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsNoneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_is_null.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IsNoneNode.hx)
 
 ### Is True
 Passes through its activation only if the plugged-in boolean equals `true`.
@@ -157,7 +157,7 @@ Passes through its activation only if the plugged-in boolean equals `true`.
 
 ![Is True node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNIsTrueNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_is_true.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/IsTrueNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_is_true.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IsTrueNode.hx)
 
 ### Loop
 Resembles a for-loop (`for (i in from...to)`) that is executed at once when this node is activated.
@@ -181,7 +181,7 @@ Resembles a for-loop (`for (i in from...to)`) that is executed at once when this
 - `Index`: The index for the current iteration
 - `Done`: Activated once when the looping is done
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_loop.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LoopNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_loop.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LoopNode.hx)
 
 ### Loop Break
 Terminates the currently executing loop (only one loop is executed at once).
@@ -194,7 +194,7 @@ Terminates the currently executing loop (only one loop is executed at once).
 
 ![Loop Break node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNLoopBreakNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_loop_break.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LoopBreakNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_loop_break.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LoopBreakNode.hx)
 
 ### Merge
 Activates the output when at least one connected input is activated. If multiple inputs are active, the behaviour is specified by the `Execution Mode` option.
@@ -214,7 +214,7 @@ Activates the output when at least one connected input is activated. If multiple
 - `New`: Add a new input socket.
 - `X Button`: Remove the lowermost input socket.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_merge.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_merge.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergeNode.hx)
 
 ### Null
 A `null` value that can be used in comparisons and conditions.
@@ -222,7 +222,7 @@ A `null` value that can be used in comparisons and conditions.
 
 ![Null node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNNoneNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_null.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/NoneNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_null.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NoneNode.hx)
 
 ### Once Per Frame
 Activates the output only once per frame if receives one or more inputs in that frame If there is no input, there will be no output
@@ -230,7 +230,7 @@ Activates the output only once per frame if receives one or more inputs in that 
 
 ![Once Per Frame node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNOncePerFrameNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_once_per_frame.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OncePerFrameNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_once_per_frame.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OncePerFrameNode.hx)
 
 ### Output Sequence
 Activates the outputs one by one sequentially and repeatedly.
@@ -238,7 +238,7 @@ Activates the outputs one by one sequentially and repeatedly.
 
 ![Output Sequence node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNSequenceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SequenceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_output_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SequenceNode.hx)
 
 ### Output to Boolean
 Converts a signal to a boolean value. If the input signal is active, the boolean is `true`; if not, the boolean is `false`.
@@ -246,7 +246,7 @@ Converts a signal to a boolean value. If the input signal is active, the boolean
 
 ![Output to Boolean node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNToBoolNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_output_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ToBoolNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_output_to_boolean.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ToBoolNode.hx)
 
 ### Pulse
 Sends a signal repeatedly between the given time interval until you stop it.
@@ -260,7 +260,7 @@ Sends a signal repeatedly between the given time interval until you stop it.
 - `Stop`: Stops to send the signals
 - `Interval`: The interval between the signals
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_pulse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PulseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_pulse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PulseNode.hx)
 
 ### Select
 Selects one of multiple values (of arbitrary types) based on some input state. The exact behaviour of this node is specified by the `Execution Mode` option (see below).
@@ -281,7 +281,7 @@ Selects one of multiple values (of arbitrary types) based on some input state. T
 - `New`: Add a new value to the list of values.
 - `X Button`: Remove the value with the highest index.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_select.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SelectNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_select.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SelectNode.hx)
 
 ### Switch Output
 Activates the outputs depending of the value. If the "value" is equal to "case 1", the output "case 1" will be activated.
@@ -293,7 +293,7 @@ Activates the outputs depending of the value. If the "value" is equal to "case 1
 
 - `Default`: Activated if the input value does not match any case.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_switch_output.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SwitchNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_switch_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SwitchNode.hx)
 
 ### Value Changed
 Upon activation through the `In` input, this node checks whether the given value is different than the value from the last execution of this node.
@@ -307,7 +307,7 @@ Upon activation through the `In` input, this node checks whether the given value
 - `Unchanged`: Activates if the value is the same as it was when the node was executed the last time.
 - `Is Initial`: Activates if the value is equal to the value at the first time the node was executed or if the node is executed for the first time. This output works independently of the `Changed` or `Unchanged` outputs.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_value_changed.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ValueChangedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_value_changed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ValueChangedNode.hx)
 
 ### While True
 Loops while the condition is `true`.
@@ -329,7 +329,7 @@ Loops while the condition is `true`.
 - `Loop`: Activated on every iteration step
 - `Done`: Activated when the loop is done executing
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/logic/LN_while_true.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WhileNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_while_true.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WhileNode.hx)
 
 ## Event
 ### On Application State
@@ -338,7 +338,7 @@ Listens to different application state changes.
 
 ![On Application State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnApplicationStateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_application_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnApplicationStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_application_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnApplicationStateNode.hx)
 
 ### On Event
 Activates the output when the given event is received.
@@ -351,7 +351,7 @@ Activates the output when the given event is received.
 
 ![On Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnEventNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_event.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnEventNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_event.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnEventNode.hx)
 
 ### On Init
 Activates the output on the first frame of execution of the logic tree.
@@ -359,7 +359,7 @@ Activates the output on the first frame of execution of the logic tree.
 
 ![On Init node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnInitNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_init.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnInitNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_init.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnInitNode.hx)
 
 ### On Render2D
 Registers a 2D rendering callback to activate its output on each frame after the frame has been drawn and other non-2D render callbacks have been executed.
@@ -367,7 +367,7 @@ Registers a 2D rendering callback to activate its output on each frame after the
 
 ![On Render2D node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnRender2DNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_render2d.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnRender2DNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_render2d.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnRender2DNode.hx)
 
 ### On Timer
 Activates the output when a given time elapsed (optionally repeating the timer).
@@ -380,7 +380,7 @@ Activates the output when a given time elapsed (optionally repeating the timer).
 - `Duration`: the time in seconds after which to activate the output
 - `Repeat`: whether to repeat the timer
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnTimerNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_timer.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnTimerNode.hx)
 
 ### On Update
 Activates the output on every frame.
@@ -394,7 +394,7 @@ Activates the output on every frame.
 - `Late Update`: activates the output after all non-late updates are calculated.
 - `Physics Pre-Update`: activates the output before calculating the physics. Only available when using a physics engine.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_on_update.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnUpdateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_update.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnUpdateNode.hx)
 
 ### Send Event to Object
 Sends a event to the given object.
@@ -412,7 +412,7 @@ Sends a event to the given object.
 - `Event`: the identifier of the event
 - `Object`: the receiving object
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_send_event_to_object.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SendEventNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_send_event_to_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SendEventNode.hx)
 
 ### Send Global Event
 Sends the given event to all objects in the scene.
@@ -429,7 +429,7 @@ Sends the given event to all objects in the scene.
 
 - `Event`: the identifier of the event
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/event/LN_send_global_event.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SendGlobalEventNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_send_global_event.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SendGlobalEventNode.hx)
 
 ## Input
 ### Gamepad
@@ -451,7 +451,7 @@ Activates the output on the given gamepad event.
 - `State`: the state of the gamepad button to listen to.
 - `Button`: the gamepad button that should activate the output.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_gamepad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedGamepadNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_gamepad.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedGamepadNode.hx)
 
 ### Gamepad Coords
 Returns the coordinates of the given gamepad.
@@ -467,7 +467,7 @@ Returns the coordinates of the given gamepad.
 
 - `Gamepad`: the ID of the gamepad.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_gamepad_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GamepadCoordsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_gamepad_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GamepadCoordsNode.hx)
 
 ### Gamepad Sticks
 Activates the output on the given gamepad event.
@@ -489,7 +489,7 @@ Activates the output on the given gamepad event.
 - `stick`: the gamepad stick that should activate the output.
 - `axis`: the gamepad stick axis value
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_gamepad_sticks.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GamepadSticksNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_gamepad_sticks.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GamepadSticksNode.hx)
 
 ### Get Cursor Location
 Returns the mouse cursor location in screen coordinates (pixels).
@@ -497,7 +497,7 @@ Returns the mouse cursor location in screen coordinates (pixels).
 
 ![Get Cursor Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetCursorLocationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_cursor_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetCursorLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_cursor_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCursorLocationNode.hx)
 
 ### Get Cursor State
 Returns the state of the mouse cursor.
@@ -515,7 +515,7 @@ Returns the state of the mouse cursor.
 - `Is Hidden`: `true` if the mouse cursor is hidden.
 - `Is Locked`: `true` if the mouse cursor is locked.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_cursor_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetCursorStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_cursor_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCursorStateNode.hx)
 
 ### Get Gamepad Started
 .
@@ -523,7 +523,7 @@ Returns the state of the mouse cursor.
 
 ![Get Gamepad Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetGamepadStartedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_gamepad_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetGamepadStartedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_gamepad_started.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetGamepadStartedNode.hx)
 
 ### Get Input Map Key
 Get key data if it exists in the input map.
@@ -531,7 +531,7 @@ Get key data if it exists in the input map.
 
 ![Get Input Map Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetInputMapKeyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetInputMapKeyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetInputMapKeyNode.hx)
 
 ### Get Keyboard Started
 .
@@ -539,7 +539,7 @@ Get key data if it exists in the input map.
 
 ![Get Keyboard Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetKeyboardStartedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_keyboard_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetKeyboardStartedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_keyboard_started.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetKeyboardStartedNode.hx)
 
 ### Get Mouse Lock (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Cursor State`](#get-cursor-state). 
@@ -549,7 +549,7 @@ Deprecated. It is recommended to use the 'Get Cursor State' node instead.
 
 ![Get Mouse Lock (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseLockNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_get_mouse_lock.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseLockNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_get_mouse_lock.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMouseLockNode.hx)
 
 ### Get Mouse Movement
 Get the movement coordinates of the mouse and the mouse wheel delta. The multiplied output variants default to -1 to invert the values.
@@ -557,7 +557,7 @@ Get the movement coordinates of the mouse and the mouse wheel delta. The multipl
 
 ![Get Mouse Movement node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseMovementNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_mouse_movement.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseMovementNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_mouse_movement.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMouseMovementNode.hx)
 
 ### Get Mouse Started
 .
@@ -565,7 +565,7 @@ Get the movement coordinates of the mouse and the mouse wheel delta. The multipl
 
 ![Get Mouse Started node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseStartedNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_mouse_started.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseStartedNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_mouse_started.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMouseStartedNode.hx)
 
 ### Get Mouse Visible (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Cursor State`](#get-cursor-state). 
@@ -575,7 +575,7 @@ Deprecated. It is recommended to use the 'Get Cursor State' node instead.
 
 ![Get Mouse Visible (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetMouseVisibleNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_get_mouse_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetMouseVisibleNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_get_mouse_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMouseVisibleNode.hx)
 
 ### Get Touch Location
 Returns the location of the last touch event in screen coordinates (pixels).
@@ -583,7 +583,7 @@ Returns the location of the last touch event in screen coordinates (pixels).
 
 ![Get Touch Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetTouchLocationNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_touch_location.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTouchLocationNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_touch_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTouchLocationNode.hx)
 
 ### Get Touch Movement
 Returns the movement values of the current touch event.
@@ -591,7 +591,7 @@ Returns the movement values of the current touch event.
 
 ![Get Touch Movement node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNGetTouchMovementNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_get_touch_movement.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetTouchMovementNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_get_touch_movement.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTouchMovementNode.hx)
 
 ### Keyboard
 Activates the output on the given keyboard button event.
@@ -599,7 +599,7 @@ Activates the output on the given keyboard button event.
 
 ![Keyboard node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedKeyboardNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_keyboard.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedKeyboardNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_keyboard.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedKeyboardNode.hx)
 
 ### Mouse
 Activates the output on the given mouse event.
@@ -607,7 +607,7 @@ Activates the output on the given mouse event.
 
 ![Mouse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedMouseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_mouse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedMouseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_mouse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedMouseNode.hx)
 
 ### Mouse Coords (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Cursor Location`](#get-cursor-location). 
@@ -617,7 +617,7 @@ Deprecated. It is recommended to use 'Get Cursor Location' node and the 'Get Mou
 
 ![Mouse Coords (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMouseCoordsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_mouse_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MouseCoordsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_mouse_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MouseCoordsNode.hx)
 
 ### On Gamepad (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Gamepad`](#gamepad). 
@@ -627,7 +627,7 @@ Deprecated. It is recommended to use the 'Gamepad' node instead.
 
 ![On Gamepad (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnGamepadNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_on_gamepad.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnGamepadNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_on_gamepad.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnGamepadNode.hx)
 
 ### On Input Map
 Send a signal if any input map key is started or released.
@@ -635,7 +635,7 @@ Send a signal if any input map key is started or released.
 
 ![On Input Map node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnInputMapNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_on_input_map.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnInputMapNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_on_input_map.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnInputMapNode.hx)
 
 ### On Keyboard (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Keyboard`](#keyboard). 
@@ -645,7 +645,7 @@ Deprecated. It is recommended to use the 'Keyboard' node instead.
 
 ![On Keyboard (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnKeyboardNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_on_keyboard.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnKeyboardNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_on_keyboard.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnKeyboardNode.hx)
 
 ### On Mouse (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Mouse`](#mouse). 
@@ -655,7 +655,7 @@ Deprecated. It is recommended to use the 'Mouse' node instead.
 
 ![On Mouse (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnMouseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_on_mouse.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnMouseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_on_mouse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnMouseNode.hx)
 
 ### On Surface (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Surface`](#surface). 
@@ -665,7 +665,7 @@ Deprecated. Is recommended to use the 'Surface' node instead.
 
 ![On Surface (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnSurfaceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_on_surface.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnSurfaceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_on_surface.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnSurfaceNode.hx)
 
 ### On Swipe
 Activates the output on the given swipe event.
@@ -673,7 +673,7 @@ Activates the output on the given swipe event.
 
 ![On Swipe node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnSwipeNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_on_swipe.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnSwipeNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_on_swipe.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnSwipeNode.hx)
 
 ### On Tap Screen
 Activates the output on tap screen event.
@@ -694,7 +694,7 @@ Activates the output on tap screen event.
 - `Tap Number`: number of the last tap
 - `Coords`: the coordinates of the last tap
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_on_tap_screen.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnTapScreen.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_on_tap_screen.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnTapScreen.hx)
 
 ### On Virtual Button (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Virtual Button`](#virtual-button). 
@@ -704,7 +704,7 @@ Deprecated. Is recommended to use 'Virtual Button' node instead.
 
 ![On Virtual Button (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNOnVirtualButtonNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_on_virtual_button.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/OnVirtualButtonNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_on_virtual_button.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnVirtualButtonNode.hx)
 
 ### Remove Input Map Key
 Remove input map key.
@@ -712,7 +712,7 @@ Remove input map key.
 
 ![Remove Input Map Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNRemoveInputMapKeyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_remove_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/RemoveInputMapKeyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_remove_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveInputMapKeyNode.hx)
 
 ### Sensor Coords
 TO DO.
@@ -720,7 +720,7 @@ TO DO.
 
 ![Sensor Coords node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNSensorCoordsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_sensor_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SensorCoordsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_sensor_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SensorCoordsNode.hx)
 
 ### Set Cursor State
 Sets the state of the mouse cursor.
@@ -738,7 +738,7 @@ Sets the state of the mouse cursor.
 - `Hide`: hide/unhide the mouse cursor.
 - `Lock`: lock/unlock the mouse cursor.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_set_cursor_state.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetCursorStateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_set_cursor_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCursorStateNode.hx)
 
 ### Set Input Map Key
 Set input map key.
@@ -746,7 +746,7 @@ Set input map key.
 
 ![Set Input Map Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNSetInputMapKeyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_set_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetInputMapKeyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_set_input_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetInputMapKeyNode.hx)
 
 ### Set Mouse Lock (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Cursor State`](#set-cursor-state). 
@@ -756,7 +756,7 @@ Deprecated. It is recommended to use the 'Set Cursor State' node instead.
 
 ![Set Mouse Lock (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNSetMouseLockNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_set_mouse_lock.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetMouseLockNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_mouse_lock.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMouseLockNode.hx)
 
 ### Set Mouse Visible (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Cursor State`](#set-cursor-state). 
@@ -766,7 +766,7 @@ Deprecated. It is recommended to use the 'Set Cursor State' node instead.
 
 ![Set Mouse Visible (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNShowMouseNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_set_mouse_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ShowMouseNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_mouse_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ShowMouseNode.hx)
 
 ### Surface Coords (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Get Touch Movement`](#get-touch-movement), [`Get Touch Location`](#get-touch-location). 
@@ -776,7 +776,7 @@ Deprecated. Is recommended to use 'Get Touch Location' and 'Get Touch Movement' 
 
 ![Surface Coords (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNSurfaceCoordsNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/deprecated/LN_surface_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SurfaceCoordsNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_surface_coords.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SurfaceCoordsNode.hx)
 
 ### Touch
 Activates the output on the given touch event.
@@ -784,7 +784,7 @@ Activates the output on the given touch event.
 
 ![Touch node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedSurfaceNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_touch.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedSurfaceNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_touch.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedSurfaceNode.hx)
 
 ### Virtual Button
 Activates the output on the given virtual button event.
@@ -792,7 +792,7 @@ Activates the output on the given virtual button event.
 
 ![Virtual Button node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNMergedVirtualButtonNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/input/LN_virtual_button.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/MergedVirtualButtonNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_virtual_button.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedVirtualButtonNode.hx)
 
 ## Native
 The Native category contains nodes which interact with the system (Input/Output functionality, etc.) or Haxe.
@@ -813,7 +813,7 @@ Calls the given static Haxe function and optionally passes arguments to it.
 
 - `Result`: the result of the function.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_call_haxe_static.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/CallHaxeStaticNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_call_haxe_static.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallHaxeStaticNode.hx)
 
 ### Detect Mobile Browser
 Determines the mobile browser or not (works only for web browsers).
@@ -821,7 +821,7 @@ Determines the mobile browser or not (works only for web browsers).
 
 ![Detect Mobile Browser node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNDetectMobileBrowserNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_detect_mobile_browser.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/DetectMobileBrowserNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_detect_mobile_browser.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DetectMobileBrowserNode.hx)
 
 ### Expression
 Evaluates a Haxe expression and returns its output.
@@ -833,7 +833,7 @@ Evaluates a Haxe expression and returns its output.
 
 - `Result`: the result of the expression.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ExpressionNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ExpressionNode.hx)
 
 ### Get Haxe Property
 Returns a property of an Haxe object (via the Reflection API).
@@ -845,7 +845,7 @@ Returns a property of an Haxe object (via the Reflection API).
 
 ![Get Haxe Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNGetHaxePropertyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_get_haxe_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetHaxePropertyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_get_haxe_property.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetHaxePropertyNode.hx)
 
 ### Get System Language
 Returns the language of the current system.
@@ -853,7 +853,7 @@ Returns the language of the current system.
 
 ![Get System Language node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNGetSystemLanguage.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_get_system_language.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetSystemLanguage.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_get_system_language.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetSystemLanguage.hx)
 
 ### Get System Name
 Returns the name of the current system.
@@ -861,7 +861,7 @@ Returns the name of the current system.
 
 ![Get System Name node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNGetSystemName.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_get_system_name.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/GetSystemName.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_get_system_name.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetSystemName.hx)
 
 ### Load URL
 Load the given URL in a new tab (works only for web browsers).
@@ -869,7 +869,7 @@ Load the given URL in a new tab (works only for web browsers).
 
 ![Load URL node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNLoadUrlNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_loadUrl.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/LoadUrlNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_loadUrl.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LoadUrlNode.hx)
 
 ### Print
 Print the given value to the console.
@@ -877,7 +877,7 @@ Print the given value to the console.
 
 ![Print node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNPrintNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_print.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/PrintNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_print.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PrintNode.hx)
 
 ### Read File
 Reads the given file and returns its content.
@@ -899,7 +899,7 @@ Reads the given file and returns its content.
 - `Loaded`: activated after the file has been read. If the file doesn't exist, the output is not activated.
 - `Content`: the content of the file.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_read_file.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ReadFileNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_read_file.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ReadFileNode.hx)
 
 ### Read JSON
 Reads the given JSON file and returns its content.
@@ -921,7 +921,7 @@ Reads the given JSON file and returns its content.
 - `Loaded`: activated after the file has been read. If the file doesn't exist, the output is not activated.
 - `Dynamic`: the content of the file.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_read_json.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ReadJsonNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_read_json.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ReadJsonNode.hx)
 
 ### Read Storage
 Reads a value from the application's default storage file. Each value is uniquely identified by a key.
@@ -935,7 +935,7 @@ For a detailed explanation of the storage system, please read the documentation 
 
 ![Read Storage node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNReadStorageNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_read_storage.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ReadStorageNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_read_storage.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ReadStorageNode.hx)
 
 ### Script
 Executes the given script.
@@ -943,7 +943,7 @@ Executes the given script.
 
 ![Script node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNScriptNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_script.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ScriptNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_script.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ScriptNode.hx)
 
 ### Set Haxe Property
 Sets a property of an Haxe object (via the Reflection API).
@@ -955,7 +955,7 @@ Sets a property of an Haxe object (via the Reflection API).
 
 ![Set Haxe Property node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNSetHaxePropertyNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_set_haxe_property.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetHaxePropertyNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_set_haxe_property.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetHaxePropertyNode.hx)
 
 ### Set Vibrate
 Pulses the vibration hardware on the device for time in milliseconds, if such hardware exists.
@@ -963,7 +963,7 @@ Pulses the vibration hardware on the device for time in milliseconds, if such ha
 
 ![Set Vibrate node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNSetVibrateNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_set_vibrate.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/SetVibrateNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_set_vibrate.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetVibrateNode.hx)
 
 ### Shutdown
 Closes the application.
@@ -971,7 +971,7 @@ Closes the application.
 
 ![Shutdown node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNShutdownNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_shutdown.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/ShutdownNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_shutdown.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ShutdownNode.hx)
 
 ### Write File
 Writes the given string content to the given file. If the file already exists, the existing content of the file is overwritten.
@@ -990,7 +990,7 @@ Writes the given string content to the given file. If the file already exists, t
 - `File`: the name of the file, relative to `Krom.getFilesLocation()`
 - `Content`: the content to write to the file.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_write_file.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WriteFileNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_write_file.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WriteFileNode.hx)
 
 ### Write JSON
 Writes the given content to the given JSON file. If the file already exists, the existing content of the file is overwritten.
@@ -1009,7 +1009,7 @@ Writes the given content to the given JSON file. If the file already exists, the
 - `File`: the name of the file, relative to `Krom.getFilesLocation()`, including the file extension.
 - `Dynamic`: the content to write to the file. Can be any type that can be serialized to JSON.
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_write_json.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WriteJsonNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_write_json.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WriteJsonNode.hx)
 
 ### Write Storage
 Writes a given value to the application's default storage file. Each value is uniquely identified by a key, which can be used to later read the value from the storage file.
@@ -1033,5 +1033,5 @@ The location of the default storage file varies on different platforms, as imple
 
 ![Write Storage node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNWriteStorageNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/master/blender/arm/logicnode/native/LN_write_storage.py) | [Haxe](https://github.com/armory3d/armory/blob/master/Sources/armory/logicnode/WriteStorageNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_write_storage.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WriteStorageNode.hx)
 
