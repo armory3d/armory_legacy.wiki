@@ -3,6 +3,7 @@
 ## Table of Content:
 - [Introduction](#introduction)
 - [Trait Events](#trait-events)
+  - [Canvas Trait Events](#canvas-trait-events)
 - [Trait Properties](#trait-properties)
   - [Supported Property Types](#supported-property-types)
   - [Properties Example](#properties-example)
@@ -49,6 +50,17 @@ Each trait exposes events to make it possible to get notified about its life-cyc
 - `Trait.notifyOnRender2D()` - update 2D rendering here
 
 As the scene is being built asynchronously, `onInit` events can get called at a time when not all scene objects are present yet. If the trait construction depends on other scene objects, use the `Scene.active.notifyOnInit()` event which gets called as soon as the scene is fully constructed.
+
+### Canvas Trait Events
+
+The UI canvas of UI traits ([`CanvasScript`](https://api.armory3d.org/armory/trait/internal/CanvasScript.html)) is also loaded asynchronously and possibly unavailable at the time of the trait's instantiation. To reliably call functions of `CanvasScript` traits, make sure to only call them from within a callback that is passed to [`CanvasScript.notifyOnReady()`](https://api.armory3d.org/armory/trait/internal/CanvasScript.html#notifyOnReady):
+
+```haxe
+canvas = Scene.active.getTrait(CanvasScript);
+canvas.notifyOnReady(() -> {
+	canvas.getElement("myElement").width = 200;
+});
+```
 
 ## Trait Properties
 
