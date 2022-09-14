@@ -58,6 +58,7 @@ The UI canvas of UI traits ([`CanvasScript`](https://api.armory3d.org/armory/tra
 ```haxe
 canvas = Scene.active.getTrait(CanvasScript);
 canvas.notifyOnReady(() -> {
+	// Here you can safely interact with the canvas
 	canvas.getElement("myElement").width = 200;
 });
 ```
