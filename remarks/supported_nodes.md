@@ -59,12 +59,15 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Blackbody | `BLACKBODY` | ✔ | |
 | Clamp | `CLAMP` | ✔ | |
 | Color Ramp | `VALTORGB` | 🔵 | Only color output with constant or linear RGB interpolation |
-| Combine HSV | `COMBHSV` | ✔ | |
-| Combine RGB | `COMBRGB` | ✔ | |
+| Combine Color | `COMBINE_COLOR` | 🔵 | HSL mode is not supported |
+| Combine HSV | `COMBHSV` | ✔ | Deprecated. Was replaced by the `Combine Color` node. |
+| Combine RGB | `COMBRGB` | ✔ | Deprecated. Was replaced by the `Combine Color` node. |
 | Combine XYZ | `COMBXYZ` | ✔ | |
 | Math | `MATH` | 🔵 | Most operators are supported but some are still missing |
 | RGB to BW | `RGBTOBW` | ✔ | |
-| Separate RGB | `SEPBRGB` | ✔ | |
+| Separate Color | `SEPARATE_COLOR` | 🔵 | HSL mode is not supported |
+| Separate HSV | `SEPBHSV` | ✔ | Deprecated. Was replaced by the `Separate Color` node. |
+| Separate RGB | `SEPBRGB` | ✔ | Deprecated. Was replaced by the `Separate Color` node. |
 | Separate XYZ | `SEPBXYZ` | ✔ | |
 | Shader to RGB | `SHADERTORGB` | ❌ | |
 | Vector Math | `VECT_MATH` | ✔ | Modulo operator behaves differently in Blender/Armory with negative numbers |
