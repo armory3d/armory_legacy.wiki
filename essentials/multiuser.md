@@ -2,22 +2,15 @@
 
 This page discusses tools to help multiple people work on the same project.
 
-## Linked Proxy
-Project can be split into several individual `.blend` files. These `.blend` files are then combined into the main file using Blenders linking functionality. See [example](https://github.com/armory3d/armory_examples/tree/master/linked_proxy).
+## Library Overrides
+Project can be split into several individual .blend files. These .blend files are then combined into the main file using Blenders [linking functionality](https://docs.blender.org/manual/en/latest/files/linked_libraries/link_append.html#link).
 
-### Proxy Tools
-Once the objects are linked in the main file, locate helper tools in `Properties - Object - Armory Proxy`. In this panel you can turn full hierarchy of linked objects into proxies using the `Make Proxy` operator. To do so you must select the linked object.
+By default, linked data cannot be changed in the file to which a Blender data block (e.g. an object) is linked. However, Blender provides a system called *Library Overrides* that can be used for locally modifying linked data (see [Blender Manual: Library Overrides](https://docs.blender.org/manual/en/latest/files/linked_libraries/library_overrides.html)). With library overrides, specific properties of linked data blockscan be overridden while keeping the data synced. This is not only true for regular Blender properties, but also for trait properties for example!
 
-![Proxy tools screenshot](https://github.com/armory3d/armory_wiki_images/raw/master/multiuser/proxy_tools.jpg)
+> Please note that the library overrides system is still in heavy development, and as such may have limited functionality as well as some bugs/issues. Armory support will follow along where possible.
 
-You can also manage which properties to keep in sync with the original linked object. To find out more about the different properties, hover over them to see a tooltip. Checked properties are automatically synced at `.blend` load. You can also trigger the sync manually by pressing `ctrl + shift + o -> enter`.
-
-The proxy panel has two more operators:
-- `Toggle All`: toggles all synchronization properties
-- `Apply to All`: applies the synchronization settings to all objects in the .blend file that have the same proxy object
-
-### Editing linked data
-Blender comes with a handy add-on which lets you jump straight into the source `.blend` of the selected linked object. Enable `Edit Linked Library` add-on to unlock this functionality. A video explaining how to use the add-on can be found [here](https://vimeo.com/41440647).
+## Editing Linked Data
+Blender comes with a handy add-on which lets you jump straight into the source .blend of the selected linked object. Enable the [`Edit Linked Library` add-on](https://docs.blender.org/manual/en/latest/addons/object/edit_linked_library.html) in the Blender preferences to unlock this functionality. A video explaining how to use the add-on can be found [here](https://vimeo.com/41440647).
 
 ## Project Root
-If you keep `.blend` files in sub-folders it's necessary to set the project root folder. Set `Properties - Render - Armory Project - Modules - Root` to the location of main `.blend` file. With project root correctly setup `.blend` files in sub-folders will be able to find the haxe traits, and it's also possible to `Play` the `.blend` files on their own.
+If you store .blend files in sub-folders, it is necessary to set the project's root folder. Set `Render Properties > Armory Project > Modules > Root` to the directory of the project's main .blend file. With the project root set up correctly, .blend files in sub-folders are able to find the project's data and sources such as Haxe traits, so that you can play the .blend files on their own without path-related issues.
