@@ -2,7 +2,7 @@
 
 ## Armory Updater
 
-Navigate to `Edit - Preferences... - Add-ons - Armory`. Before updating, you may need to [install Git](https://git-scm.com/) first. When installing Git on Windows, select `Use Git from the Windows Command Prompt` option.
+Pressing the Update SDK button will automatically install the git version. If you don't have Git installed navigate to `Edit - Preferences... - Add-ons - Armory`. Before updating, you may need to [install Git](https://git-scm.com/) first. When installing Git on Windows, select `Use Git from the Windows Command Prompt` option.
 
 Afterwards, select `Update SDK` and inspect the command line for details - the process should take just a minute. Once done, restart Blender for changes to take effect. If something goes wrong, use `Restore SDK` button to revert the changes.
 
