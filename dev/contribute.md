@@ -14,7 +14,7 @@ Thank you for contributing to Armory! Armory is an open source project and depen
 
   Every active user helps to spread the word about Armory:
   - [Armory Forums](https://forums.armory3d.org/)
-  - [Discord Channel](https://discordapp.com/invite/axq6qWV)
+  - [Discord Channel](https://discordapp.com/invite/xqrKhGjVJk)
   - Add the hashtag [#armory3d](https://twitter.com/hashtag/armory3d) to your tweets about Armory
 - **[Improve this wiki](#contributing-docs)**:
   
