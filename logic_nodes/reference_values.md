@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.9**.*
+*This reference was built for **Armory 2022.10**.*
 
 ---
 ## Node Categories
@@ -274,6 +274,14 @@ Keeps the value inside the given bound.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClampNode.hx)
 
+### Combine RGBA
+Combines the given RGBA (red, green, blue, and alpha) components to a color value. If any input is `null`, the respective channel of the output color is set to `0.0`.
+
+
+![Combine RGBA node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNCombineColorNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_combine_rgb.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CombineColorNode.hx)
+
 ### Compare
 Compares values.
 
@@ -413,11 +421,11 @@ Splits the given quaternion into X, Y, Z and W.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_separate_quaternion.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateQuaternionNode.hx)
 
-### Separate RGB
-Splits the given color into RGB (red, green and blue).
+### Separate RGBA
+Splits the given color into its RGBA components (red, green, blue, and alpha). If the input color is `null`, the outputs are each set to `0.0`.
 
 
-![Separate RGB node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorNode.jpg)
+![Separate RGBA node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_separate_rgb.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateColorNode.hx)
 
@@ -746,6 +754,14 @@ A rotation, created from one of its possible mathematical representations
 ![Rotation node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNRotationNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_rotation.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotationNode.hx)
+
+### Scene
+Stores the given scene as a variable.
+
+
+![Scene node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/variable/LNSceneNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/variable/LN_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SceneNode.hx)
 
 ### Set Variable
 Sets the value of the given variable.

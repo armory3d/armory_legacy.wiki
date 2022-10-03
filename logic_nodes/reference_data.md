@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.9**.*
+*This reference was built for **Armory 2022.10**.*
 
 ---
 ## Node Categories
@@ -373,10 +373,16 @@ it takes an object and returns true or false if the object is touched at screen 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_raycast_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RaycastObjectNode.hx)
 
 ### Remove Object
-Removes the given object from the scene.
+This node will remove a scene object or a scene object and its children.
 
 
 ![Remove Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNRemoveObjectNode.jpg)
+
+**Inputs:**
+
+- `Object`: Scene object to remove.
+- `Remove Children`: Remove scene object's children too.
+- `Keep Children Transforms`: Scene object's children will maintain current transforms when the scene object is removed, else children transforms revert to scene origin transforms.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_remove_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveObjectNode.hx)
 
@@ -421,6 +427,13 @@ Sets the direct parent (nearest in the hierarchy) of the given object.
 
 
 ![Set Object Parent node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetParentNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object to be parented.
+- `Parent`: New parent object. Use `Get Scene Root` node to unparent object.
+- `Keep Transform`: Keep transform after unparenting from old parent
+- `Parent Inverse`: Preserve object transform after parenting to new object.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_parent.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetParentNode.hx)
 
@@ -562,14 +575,6 @@ Removes the active scene.
 ![Remove Scene Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNRemoveActiveSceneNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_remove_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveActiveSceneNode.hx)
-
-### Scene
-Stores the given scene as a variable.
-
-
-![Scene node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSceneNode.jpg)
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_scene.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SceneNode.hx)
 
 ### Set Scene Active
 Sets the active scene.

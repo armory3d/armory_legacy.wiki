@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.9**.*
+*This reference was built for **Armory 2022.10**.*
 
 ---
 ## Node Categories
@@ -153,6 +153,25 @@ Sets the state of the given UI checkbox.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_checkbox.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetCheckBoxNode.hx)
 
+### Set Canvas Color
+Sets the selected color attribute of the given UI element.
+
+This node does not override theme colors, only colors of individual elements are affected.
+
+
+![Set Canvas Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetColorNode.jpg)
+
+**Inputs:**
+
+- `Element`: The name of the canvas element whose color to set.
+- `Color`: The color to set.
+
+**Options:**
+
+- `Attribute`: The color attribute to set by this node. Not all attributes work for all canvas element types. If in doubt, see [`CanvasScript.hx`](https://github.com/armory3d/armory/blob/main/Sources/armory/ui/Canvas.hx) for details.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetColorNode.hx)
+
 ### Set Canvas Input Text
 Sets the input text of the given UI element.
 
@@ -160,6 +179,14 @@ Sets the input text of the given UI element.
 ![Set Canvas Input Text node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetInputTextNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_input_text.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetInputTextNode.hx)
+
+### Set Canvas Input Text Focus
+Sets the input text focus of the given UI element.
+
+
+![Set Canvas Input Text Focus node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetInputTextFocusNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_input_text_focus.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetInputTextFocusNode.hx)
 
 ### Set Canvas Location
 Sets the location of the given UI element.
@@ -177,13 +204,15 @@ Sets the value of the given UI progress bar.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_progress_bar.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetPBNode.hx)
 
-### Set Canvas Progress Bar Color
+### Set Canvas Progress Bar Color (Deprecated)
+> **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Canvas Color`](#set-canvas-color). 
+
 Sets the color of the given UI element.
 
 
-![Set Canvas Progress Bar Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetProgressBarColorNode.jpg)
+![Set Canvas Progress Bar Color (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetProgressBarColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_progress_bar_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetProgressBarColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_canvas_progress_bar_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetProgressBarColorNode.hx)
 
 ### Set Canvas Rotation
 Sets the rotation of the given UI element.
@@ -217,13 +246,15 @@ Sets the text of the given UI element.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_text.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetTextNode.hx)
 
-### Set Canvas Text Color
-Sets the color of the given UI element.
+### Set Canvas Text Color (Deprecated)
+> **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Canvas Color`](#set-canvas-color). 
+
+Sets the text color of the given UI element.
 
 
-![Set Canvas Text Color node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetTextColorNode.jpg)
+![Set Canvas Text Color (Deprecated) node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetTextColorNode.jpg)
 
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_canvas_text_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetTextColorNode.hx)
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_canvas_text_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetTextColorNode.hx)
 
 ### Set Canvas Visible
 Sets whether the given UI element is visibile.
@@ -411,6 +442,29 @@ Set the SSR post-processing settings.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_set_ssr_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SSRSetNode.hx)
 
 ## Renderpath
+### Create Render Target
+Create a render target and set it as parameter to the specified object material. This image can be then drawn to using `Draw To Material Image Node`. In most cases, the render target needs to be created just once.
+
+**See also:**
+
+- *[`Get Scene Root`](#get-scene-root)*
+- *[`Draw To Material Image Node`](#draw-to-material-image-node)*
+
+
+![Create Render Target node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNCreateRenderTargetNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object whose material parameter should change. Use `Get Scene Root` node to set parameter globally.
+- `Per Object`: - `Enabled`: Set material parameter specific to this object. Global parameter will be ignored.
+  - `Disabled`: Set parameter globally, including this object.
+- `Material`: Material whose parameter to be set.
+- `Node`: Name of the parameter.
+- `Width`: Width of the render target image created.
+- `Height`: Height of the render target image created.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_create_render_target.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CreateRenderTargetNode.hx)
+
 ### Draw Arc
 Draws an arc (part of a circle).
 
@@ -690,6 +744,32 @@ Draws a string.
 - `Out`: Activated after the string has been drawn.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawStringNode.hx)
+
+### Draw To Material Image
+Sets the image render target to draw to. The render target must be created using the `Create Render Target Node` first.
+
+**See also:**
+
+- *[`Create Render Target Node`](#create-render-target-node)*
+
+
+![Draw To Material Image node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawToMaterialImageNode.jpg)
+
+**Inputs:**
+
+- `In`: Executes a 2D draw sequence connected to this node
+- `Object`: Object whose material image should be drawn to. Use `Get Scene Root` node to draw globally (all objects that share this image, and not per-object).
+- `Material`: Material whose image to be drawn to.
+- `Node`: Name of the parameter.
+- `Clear Image`: Clear the image before drawing to it
+
+**Outputs:**
+
+- `Out`: Action output to be connected to other Draw Nodes
+- `Width`: Width of the image
+- `Height`: Height of the image
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_to_material_image.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawToMaterialImageNode.hx)
 
 ### Draw Triangle
 Draws a triangle.
