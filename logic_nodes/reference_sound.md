@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Sound* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.10**.*
+*This reference was built for **Armory 2022.11**.*
 
 ---
 ## Node Categories
@@ -63,6 +63,8 @@ Plays the given sound.
 - `Play`: Plays the sound, or if paused, resumes the playback. The exact behaviour depends on the Retrigger option (see below).
 - `Pause`: Pauses the playing sound. If no sound is playing, nothing happens.
 - `Stop`: Stops the playing sound. If the playback is paused, this will reset the playback position to the start of the sound.
+- `Update Volume`: Updates the volume of the current playback.
+- `Volume`: Volume of the playback. Typically ranges from 0 to 1.
 
 **Outputs:**
 

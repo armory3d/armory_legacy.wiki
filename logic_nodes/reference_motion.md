@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.10**.*
+*This reference was built for **Armory 2022.11**.*
 
 ---
 ## Node Categories
@@ -259,6 +259,24 @@ Makes a NavMesh agent go to location.
 
 
 ![Go to Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNGoToLocationNode.jpg)
+
+**Inputs:**
+
+- `In`: Start navigation.
+- `Object`: The object to navigate. Object must have `NavAgent` trait applied.
+- `Location`: Closest point on the navmesh to navigate to.
+- `Speed`: Rate of movement.
+- `Turn Duration`: Rate of turn.
+- `Height Offset`: Height of the object from the navmesh.
+- `Use Raycast`: Use physics ray cast to get more precise z positioning.
+- `Ray Cast Depth`: Depth of ray cast from the object origin.
+- `Ray Cast Mask`: Ray cast mask for collision detection.
+
+**Outputs:**
+
+- `Out`: Executed immidiately after start of the navigation.
+- `Tick Position`: Executed at every step of navigation translation.
+- `Tick Rotation`: Executed at every step of navigation rotation.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_go_to_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GoToLocationNode.hx)
 
