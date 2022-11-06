@@ -1,4 +1,4 @@
-# Table of Contents:
+# Table of Contents
 - [Introduction](#introduction)
 - [Logic Nodes](#logic-nodes)
   - [Sending events](#sending-events)
