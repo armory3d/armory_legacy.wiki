@@ -19,6 +19,7 @@
   * [Navmesh](navmesh)
   * [Terrain](terrain)
   * [UI Editor](ui_editor)
+  * [Events](Events)
   * [Debug](debug)
 
 * Logic Nodes
