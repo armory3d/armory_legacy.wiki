@@ -12,7 +12,7 @@ Armory SDK can be used on **Windows**, **Linux** and **macOS**. Projects can be 
 
 ### Get Started
 
-- [Download SDK](https://armory3d.org/download.html)
+- [Download SDK](https://armory3d.org/download)
 - [Setup](setup)
 - [Tutorial](playground)
 
