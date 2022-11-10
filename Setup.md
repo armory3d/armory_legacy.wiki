@@ -113,15 +113,17 @@ You can check the install dir by running `which code` or `whereis code` in the t
 
    1. Open the command palette by pressing F1.
 
-   2. Then type `Preferences: Open Settings (JSON)` and click on the option with that label.
+   2. Then type `Preferences: Open User Settings (JSON)` and click on the option with that label.
 
-   3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets (**make sure to replace `<ArmorySDK>` below with your SDK path!**):
+   3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets:
       ```json
-      "haxe.executable": "<ArmorySDK>/Kha/Tools/haxe/haxe-linux64",
+      "haxe.executable": "<ArmorySDK>/Kha/Tools/<OS>/haxe",
       "kha.khaPath": "<ArmorySDK>/Kha",
       "krom.kromPath": "<ArmorySDK>/Krom"
       ```
-      Save the file after adding and modifiying these lines and you're good to go!
+      Replace `<ArmorySDK>` with your SDK path and `<OS>` with the folder in `<ArmorySDK>/Kha/Tools` that matches your operating system. On Windows, you need to append `.exe` to the path.
+
+      Save the file after adding and modifying these lines and you're good to go!
 
 ## Sublime Text
 
