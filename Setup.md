@@ -115,6 +115,8 @@ You can check the install dir by running `which code` or `whereis code` in the t
 
    2. Then type `Preferences: Open User Settings (JSON)` and click on the option with that label.
 
+      > To change the configuration on a per-project basis, select `Preferences: Open Workspace Settings (JSON)` instead.
+
    3. Paste the following three lines at the end of the now opened `settings.json` file inside the brackets:
       ```json
       "haxe.executable": "<ArmorySDK>/Kha/Tools/<OS>/haxe",
