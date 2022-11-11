@@ -6,10 +6,12 @@ Armory is designed to automatically strip away unused features from exported pro
 
 To keep the builds times low:
 - Enable `Khamake Threads` in Armory add-on preferences
+  - Increasing the value of `Khamake Threads` will enable multi-threaded shader/asset compiling if the CPU is capable enough.
+    - If you're unsure how many Khamake Threads your computer supports, enable the `Auto` option to automatically calculate them.
 - Enable `Compilation Server` in Armory add-on preferences
+  - `Compilation Server` will allow Haxe to compile faster. 
 - Enable `Armory Project - Flags - Cache Build`
-
-Increasing the value of `Khamake Threads` will enable multi-threaded shader/asset compiling if the CPU is capable enough. `Compilation Server` will allow Haxe to compile faster. `Cache Build` will allow Armory to reuse data from previous compilation.
+  - `Cache Build` will allow Armory to reuse data from previous compilation
 
 Depending on the CPU, the repeated builds of scenes like the [first_person](https://github.com/armory3d/armory_templates/tree/master/first_person) template should fit into one second.
 
