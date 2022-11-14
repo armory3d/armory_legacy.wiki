@@ -70,7 +70,7 @@
 
 * Remarks
 
-  * [Roadmap](https://github.com/armory3d/armory/projects)
+  * [Roadmap](https://github.com/armory3d/armory/issues/1545)
   * [Project History](history)
   * [Supported Nodes](supported_nodes)
   * [Supported Particles](supported_particles)
