@@ -13,7 +13,7 @@ Armory features a fully dynamic global illumination technique based on a combina
 
 ## Voxel AO
 
-Enable `Armory Render Path - Voxel AO`.
+Enable `Properties - Render - Armory Render Path - Voxel AO`.
 
 The cheapest way of utilizing voxels, usable for **ambient occlusion and shadows**.
 
@@ -25,7 +25,7 @@ The cheapest way of utilizing voxels, usable for **ambient occlusion and shadows
 
 ## Voxel Volume Setup
 
-Locate `Armory Render Path - Voxel AO` panel to configure **voxelization volume**.
+Locate `Properties - Render - Armory Render Path - Voxel AO` panel to configure **voxelization volume**.
 
 - Adjust `Dimensions` to control the volume size. Objects placed out of this volume will not contribute to global illumination. By default, dimensions are set to 16 - meaning a volume of 16x16x16 blender units gets voxelized.
 - Set `Resolution` to specify amount of voxels used for the volume. For performance, keep this at 128 or below.
@@ -38,7 +38,7 @@ Locate `Armory Render Path - Voxel AO` panel to configure **voxelization volume*
 
 ### Ray-traced AO
 
-Set `Armory Render Path - SSGI` to `RTAO`.
+Set `Properties - Render - Armory Render Path - Post Process - SSGI` - `SSAO` to `RTAO`.
 
 **Ambient occlusion** will be traced.
 
@@ -49,17 +49,17 @@ Set `Armory Render Path - SSGI` to `RTAO`.
 
 Small scale **contact shadows** will be traced.
 
-Enable `Armory Render Path - SSRS`.
+Enable `Properties - Render - Armory Render Path - Post Process - SSRS`.
 
-- Increase `Step` in case of artefacts.
+- Increase `Step` in case of artifacts.
 
 ### Ray-traced Reflections
 
 **Local reflections** will be traced.
 
-Enable `Armory Render Path - SSR`.
+Enable `Properties - Render - Armory Render Path - SSR`.
 
-- Increase `Step` in case of artefacts.
+- Increase `Step` in case of artifacts.
 
 ## Baked lighting
 
@@ -69,9 +69,8 @@ Blender has a full path-tracing Cycles engine integrated. For static scenes, you
 - Add objects to be baked or click `Triangle - Add All`.
 - Hit `Bake` to generate lightmaps for all listed objects.
 - Once done, hit `Apply` to restore materials and pack lightmaps.
-- Optionally, set `Armory Render Path - Preset` to `2D/Baked`.
+- Optionally, set `Properties - Render - Armory Render Path - Preset` to `2D/Baked`.
 - Run(F5)! Armory picks up baked materials.
-
 
 - Get [example .blend scene](https://github.com/armory3d/archviz_templates/raw/master/baked.blend).
 
