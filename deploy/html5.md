@@ -55,7 +55,7 @@ Edit the created script and paste in the batch code from below:
 ```py
 @echo off
 
-SET PATH=python;C:\Program Files\Blender\2.93\python\bin
+SET PATH=python;C:\Program Files\Blender\3.3\python\bin
 
 SET EXPORT_DIR=D:\Projects\Armory3D\build_%PROJECT_NAME%\html5
 
