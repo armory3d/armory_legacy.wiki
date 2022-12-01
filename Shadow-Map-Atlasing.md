@@ -32,7 +32,7 @@ Like most modern game engines, Armory employs [shadow maps](https://en.wikipedia
 
 One of the problems with shadow maps is that it's difficult to optimize it for a considerable number of lights in a way that doesn't limit a scene. Newer versions of graphics API(s) offer tools to get around this problem at the cost of losing support of older targets. 
 
-So instead, an alternative is to use a solution called **shadow map atlasing**, which paired with [clustered shading](clustered_shading) allows solving the original problem without updating.
+So instead, an alternative is to use a solution called **shadow map atlasing**, which paired with clustered shading allows solving the original problem without updating.
 
 * ### What is shadow map atlasing and why it was chosen
 
