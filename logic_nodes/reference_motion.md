@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - ***Motion***
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -687,6 +688,32 @@ Applies torque impulse in the given rigid body.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_torque_impulse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyTorqueImpulseNode.hx)
 
+### Convex Cast
+Casts a convex rigid body and get the closest hit point. Also called Convex Sweep Test.
+
+**See also:**
+
+- *[`Mask`](#mask)*
+
+
+![Convex Cast node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNPhysicsConvexCastNode.jpg)
+
+**Inputs:**
+
+- `Convex RB`: A convex Rigid Body object to be used for the sweep test.
+- `From`: The initial location of the convex object.
+- `To`: The final location of the convex object.
+- `Rotation`: Rotation of the Convex RB during sweep test.
+- `Mask`: A bit mask value to specify which objects are considered
+
+**Outputs:**
+
+- `Hit Position`: The hit position in world coordinates
+- `Convex Position`: Position of the convex RB at the time of collision.
+- `Normal`: The surface normal of the hit position relative to the world.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_convex_cast.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PhysicsConvexCastNode.hx)
+
 ### Get RB Contacts
 Returns an array with all objects that are colliding with the given object.
 
@@ -718,6 +745,14 @@ Returns the first object that is colliding with the given object.
 ![Get RB First Contact node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetFirstContactNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_first_contact.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetFirstContactNode.hx)
+
+### Get RB Point Velocity
+Returns the world velocity of the given point along the rigid body.
+
+
+![Get RB Point Velocity node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNGetPointVelocityNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_get_rb_point_velocity.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetPointVelocityNode.hx)
 
 ### Get RB Velocity
 Returns the world velocity of the given rigid body.

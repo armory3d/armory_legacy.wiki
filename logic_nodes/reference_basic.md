@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - **Motion**
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -64,6 +65,27 @@ Calls the given function that was created by the [Function](#function) node.
 ![Call Function node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNCallFunctionNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_call_function.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallFunctionNode.hx)
+
+### Case Index
+Compare the given `Compare` value with the other inputs for equality and return the first match. This is particularly helpful in combination with the `Select` node.
+
+**See also:**
+
+- *[`Select`](#select)*
+
+
+![Case Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNCaseIndexNode.jpg)
+
+**Inputs:**
+
+- `Compare`: the value to be compared
+- `Value`: values for the dynamic comparison
+
+**Outputs:**
+
+- `Index`: the index of the first equal value, or `null` if no equal value was found.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_case_index.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CaseIndexNode.hx)
 
 ### Function
 Creates a reusable function that can be called by the [Call Function](#call-function) node.
@@ -432,6 +454,27 @@ Sends the given event to all objects in the scene.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_send_global_event.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SendGlobalEventNode.hx)
 
 ## Input
+### Cursor In Region
+Detect cursor in specific region.
+
+
+![Cursor In Region node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNCursorInRegionNode.jpg)
+
+**Inputs:**
+
+- `Center X/Y`: The position of the center in pixels.
+- `Width`: Width of the region in pixels.
+- `Height`: Height of the region in pixels.
+- `Angle`: Rotation angle in radians. Rotation is clockwise.
+
+**Outputs:**
+
+- `On Enter`: Activated after the cursor enters the region.
+- `On Exit`: Activated after the cursor exits the region.
+- `Is Inside`: True if inside the region. False otherwise.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_cursor_in_region.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CursorInRegionNode.hx)
+
 ### Gamepad
 Activates the output on the given gamepad event.
 
@@ -786,6 +829,27 @@ Activates the output on the given touch event.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_touch.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MergedSurfaceNode.hx)
 
+### Touch In Region
+Detect touch in specific region.
+
+
+![Touch In Region node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/input/LNTouchInRegionNode.jpg)
+
+**Inputs:**
+
+- `Center X/Y`: The position of the center in pixels.
+- `Width`: Width of the region in pixels.
+- `Height`: Height of the region in pixels.
+- `Angle`: Rotation angle in radians. Rotation is clockwise.
+
+**Outputs:**
+
+- `On Enter`: Activated after the cursor enters the region.
+- `On Exit`: Activated after the cursor exits the region.
+- `Is Inside`: True if inside the region. False otherwise.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/input/LN_touch_in_region.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TouchInRegionNode.hx)
+
 ### Virtual Button
 Activates the output on the given virtual button event.
 
@@ -834,6 +898,14 @@ Evaluates a Haxe expression and returns its output.
 - `Result`: the result of the expression.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ExpressionNode.hx)
+
+### Get Date and Time
+Returns the values of the current date and time.
+
+
+![Get Date and Time node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNGetDateTimeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_get_date_time.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetDateTimeNode.hx)
 
 ### Get Haxe Property
 Returns a property of an Haxe object (via the Reflection API).

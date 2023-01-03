@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - **Motion**
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -346,7 +347,7 @@ TO DO.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_colorgrading_set_shadow_node.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ColorgradingSetShadowNode.hx)
 
 ### Get Bloom Settings
-Returns the bloom post-processing settings.
+Return the current bloom post-processing settings. This node requires `Armory Render Path > Renderer > Realtime postprocess` to be enabled in order to work.
 
 
 ![Get Bloom Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/postprocess/LNBloomGetNode.jpg)
@@ -394,7 +395,7 @@ Returns the SSR post-processing settings.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_get_ssr_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SSRGetNode.hx)
 
 ### Set Bloom Settings
-Set the bloom post-processing settings.
+Set the bloom post-processing settings. This node requires `Armory Render Path > Renderer > Realtime postprocess` to be enabled in order to work.
 
 
 ![Set Bloom Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/postprocess/LNBloomSetNode.jpg)
@@ -589,6 +590,35 @@ Draws a cubic bezier curve with two control points.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_curve.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCurveNode.hx)
 
+### Draw Ellipse
+Draws an ellipse.
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCircle).*
+- *[`kha.graphics2.GraphicsExtension.fillCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillCircle).*
+
+
+![Draw Ellipse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawEllipseNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the ellipse on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the ellipse.
+- `Filled`: Whether the ellipse is filled or only the outline is drawn.
+- `Strength`: The line strength if the ellipse is not filled.
+- `Segments`: How many line segments should be used to draw the ellipse. 0 (default) = automatic.
+- `Center X/Y`: The position of the ellipse's center in pixels.
+- `Width`: Width of the ellipse in pixels.
+- `Height`: Height of the ellipse in pixels.
+- `Angle`: Rotation angle in radians. Rotation is clockwise.
+
+**Outputs:**
+
+- `Out`: Activated after the circle has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_ellipse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawEllipseNode.hx)
+
 ### Draw Image
 Draws an image.
 
@@ -604,8 +634,11 @@ Draws an image.
 - `Draw`: Activate to draw the image on this frame. The input must be (indirectly) called from an `On Render2D` node.
 - `Image`: The filename of the image.
 - `Color`: The color that the image's pixels are multiplied with.
-- `X/Y`: Position of the image, in pixels from the top left corner.
-- `Width/Height`: Size of the image in pixels. The image grows towards the bottom right corner.
+- `Left/Center/Right`: Horizontal anchor point of the image. 0 = Left, 1 = Center, 2 = Right
+- `Top/Middle/Bottom`: Vertical anchor point of the image. 0 = Top, 1 = Middle, 2 = Bottom
+- `X/Y`: Position of the anchor point in pixels.
+- `Width/Height`: Size of the image in pixels.
+- `Angle`: Rotation angle in radians. Image will be rotated cloclwiswe at the anchor point.
 
 **Outputs:**
 
@@ -711,8 +744,11 @@ Draws a rectangle.
 - `Color`: The color of the rectangle.
 - `Filled`: Whether the rectangle is filled or only the outline is drawn.
 - `Strength`: The line strength if the rectangle is not filled.
-- `X/Y`: Position of the rectangle, in pixels from the top left corner.
-- `Width/Height`: Size of the rectangle in pixels. The rectangle grows towards the bottom right corner.
+- `Left/Center/Right`: Horizontal anchor point of the rectangel. 0 = Left, 1 = Center, 2 = Right
+- `Top/Middle/Bottom`: Vertical anchor point of the rectangel. 0 = Top, 1 = Middle, 2 = Bottom
+- `X/Y`: Position of the anchor point in pixels.
+- `Width/Height`: Size of the rectangle in pixels.
+- `Angle`: Rotation angle in radians. Rectangle will be rotated cloclwiswe at the anchor point.
 
 **Outputs:**
 
@@ -744,6 +780,28 @@ Draws a string.
 - `Out`: Activated after the string has been drawn.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawStringNode.hx)
+
+### Draw Text Area String
+Draws a string.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawString()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawString).*
+
+
+![Draw Text Area String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawTextAreaStringNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `String`: The string to draw as a text area.
+- `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
+- `Font Size`: The size of the font in pixels.
+- `Color Font`: The color of the string, supports alpha.
+- `Color Background`: The color background of the text area, supports alpha, if no color is wanted used alpha 0.
+- `X/Y`: Position of the string, in pixels from the top left corner.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_Text_Area_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTextAreaStringNode.hx)
 
 ### Draw To Material Image
 Sets the image render target to draw to. The render target must be created using the `Create Render Target Node` first.
@@ -794,6 +852,47 @@ Draws a triangle.
 - `Out`: Activated after the triangle has been drawn.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_triangle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTriangleNode.hx)
+
+### Pause Active Camera Render
+Pause only the rendering of active camera. The logic behaviour remains active.
+
+
+![Pause Active Camera Render node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNPauseActiveCameraRenderNode.jpg)
+
+**Inputs:**
+
+- `In`: Activate to set property.
+- `Pause`: Pause the rendering when enabled.
+
+**Outputs:**
+
+- `Out`: Activated after property is set.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_pause_active_camera_render.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PauseActiveCameraRenderNode.hx)
+
+### Rotate Render Target
+Rotates the render target.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.rotate()`](http://kha.tech/api/kha/graphics2/Graphics.html#rotate).*
+
+
+![Rotate Render Target node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNRotateRenderTargetNode.jpg)
+
+**Inputs:**
+
+- `In`: Activate to rotate render target. The input must be (indirectly) called from an `On Render2D` node.
+- `Angle`: Angle in radians to rotate.
+- `Center X`: X coordinate to rotate around.
+- `Center Y`: Y coordinate to rotate around.
+- `Revert After`: Revert rotation after all the draw calls are activated from this node.
+
+**Outputs:**
+
+- `Out`: Activated after the render target is rotated.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_rotate_render_target.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RotateRenderTargetNode.hx)
 
 ### Set MSAA Quality
 Sets the MSAA quality.

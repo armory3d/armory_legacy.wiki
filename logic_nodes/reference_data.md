@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - **Motion**
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -704,4 +705,85 @@ Stores the given trait as a variable. If the trait was not found or was not expo
 ![Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNTraitNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TraitNode.hx)
+
+## Network
+### Close Connection
+Close connection on the network
+
+
+![Close Connection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkCloseConnectionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_close_connection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkCloseConnectionNode.hx)
+
+### Create Client
+Network client to connect to an existing host
+
+
+![Create Client node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkClientNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_client.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkClientNode.hx)
+
+### Create Host
+Network host for other clients to connect
+
+
+![Create Host node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkHostNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_host.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkHostNode.hx)
+
+### Host Close Client
+Close a client from a host connection by ID
+
+
+![Host Close Client node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkHostCloseClientNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_host_close_client.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkHostCloseClientNode.hx)
+
+### Host Get IP
+Return an IP from the ID of a connection
+
+
+![Host Get IP node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkHostGetIpNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_host_get_ip.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkHostGetIpNode.hx)
+
+### Http Request
+Network Http Request
+
+
+![Http Request node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkHttpRequestNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_http_request.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkHttpRequestNode.hx)
+
+### Message Parser
+Parses message type from data packet
+
+
+![Message Parser node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkMessageParserNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_message_parser.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkMessageParserNode.hx)
+
+### Network Event
+Triggers an event from the network getting both message data and sender ID
+
+
+![Network Event node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkEventNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_event.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkEventNode.hx)
+
+### Open Connection
+Open connection on the network
+
+
+![Open Connection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkOpenConnectionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_open.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkOpenConnectionNode.hx)
+
+### Send Message
+Send messages directly to a host as a client or to all of the network clients connected to a host send messages directly
+
+
+![Send Message node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/network/LNNetworkSendMessageNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/network/LN_network_send_message.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/NetworkSendMessageNode.hx)
 

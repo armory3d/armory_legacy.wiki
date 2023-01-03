@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - **Motion**
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -100,6 +101,14 @@ Returns the value of the given array at the given index.
 ![Array Get node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetNode.hx)
+
+### Array Get Next
+Returns the next value to be retrieve by looping the array.
+
+
+![Array Get Next node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNextNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get_next.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetNextNode.hx)
 
 ### Array Integer
 Stores an array of integer elements as a variable.
@@ -274,6 +283,14 @@ Keeps the value inside the given bound.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClampNode.hx)
 
+### Combine HSVA
+Combines the given HSVA() components to a color value. If any input is `null`, the respective channel of the output color is set to `0.0`. formula from // https://stackoverflow.com/a/17243070
+
+
+![Combine HSVA node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNCombineColorHSVNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_combine_hsv.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CombineColorHSVNode.hx)
+
 ### Combine RGBA
 Combines the given RGBA (red, green, blue, and alpha) components to a color value. If any input is `null`, the respective channel of the output color is set to `0.0`.
 
@@ -410,6 +427,14 @@ Transforms the given screen coordinates into world coordinates.
 ![Screen to World Space node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNScreenToWorldSpaceNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_screen_to_world_space.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ScreenToWorldSpaceNode.hx)
+
+### Separate HSVA
+Splits the given color into its HSVA components (hue, saturation, value, and alpha). If the input color is `null`, the outputs are each set to `0.0`. formula from: https://axonflux.com/handy-rgb-to-hsl-and-rgb-to-hsv-color-model-c
+
+
+![Separate HSVA node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNSeparateColorHSVNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_separate_hsv.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SeparateColorHSVNode.hx)
 
 ### Separate Quaternion (do not use: quaternions sockets have been 
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Do not use quaternion sockets.
@@ -627,6 +652,14 @@ Returns the floats that are in the given string.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_parse_float.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ParseFloatNode.hx)
 
+### Parse Int
+Returns the Ints that are in the given string.
+
+
+![Parse Int node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNParseIntNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_parse_int.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ParseIntNode.hx)
+
 ### Split String
 Splits the given string.
 
@@ -666,6 +699,14 @@ Returns the length of the given string.
 ![String Length node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNLengthStringNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string_length.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LengthStringNode.hx)
+
+### String Replace
+Replace all ocurrences of string to find in the input String
+
+
+![String Replace node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/string/LNStringReplaceNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/string/LN_string_replace.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/StringReplaceNode.hx)
 
 ### Sub String
 Returns a part of the given string.

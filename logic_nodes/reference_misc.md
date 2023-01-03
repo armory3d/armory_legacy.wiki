@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Misc* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2022.11**.*
+*This reference was built for **Armory 2023.1**.*
 
 ---
 ## Node Categories
@@ -17,6 +17,7 @@
   - [Object](https://github.com/armory3d/armory/wiki/reference_data#object)
   - [Scene](https://github.com/armory3d/armory/wiki/reference_data#scene)
   - [Trait](https://github.com/armory3d/armory/wiki/reference_data#trait)
+  - [Network](https://github.com/armory3d/armory/wiki/reference_data#network)
 - **Motion**
   - [Animation](https://github.com/armory3d/armory/wiki/reference_motion#animation)
   - [Navmesh](https://github.com/armory3d/armory/wiki/reference_motion#navmesh)
@@ -39,6 +40,14 @@
   - [Layout](https://github.com/armory3d/armory/wiki/reference_misc#layout)
 
 ## Miscellaneous
+### Boolean to Int
+Returns an int depending on the respective boolean state.
+
+
+![Boolean to Int node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNIntFromBooleanNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_boolean_to_int.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/IntFromBooleanNode.hx)
+
 ### Boolean to Vector
 Returns a vector depending on the respective boolean state.
 
