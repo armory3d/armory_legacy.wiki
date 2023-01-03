@@ -67,7 +67,7 @@ Calls the given function that was created by the [Function](#function) node.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_call_function.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallFunctionNode.hx)
 
 ### Case Index
-Compare the given `Compare` value with the other inputs for equality and return the first match. This is particularly helpful in combination with the `Select` node.
+Compare the given `Compare` value with the other inputs for equality and return the index of the first match. This is particularly helpful in combination with the `Select` node.
 
 **See also:**
 
