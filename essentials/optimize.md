@@ -17,18 +17,16 @@ Depending on the CPU, the repeated builds of scenes like the [first_person](http
 
 ## Optimize for size
 
-- Enable `Armory Exporter - DCE`
+- Enable `Armory Exporter - DCE` (dead code elimination for the compiler)
 - Disable `Armory Exporter - Compiler Inline`
+- Enable `Armory Exporter - Minify JS`
 - Enable `Armory Exporter - Binary Scene Data`
 - Enable `Armory Exporter - Optimize Data`
 - Enable `Armory Exporter - Asset Compression`
-- If unused, disable `Armory Project - Modules - Audio`
+- Enable `Armory Exporter - Single Data File`
+- If no audio is needed, set: `Armory Project - Modules - Audio - Disabled`
 
 Inspect `Armory Render Path` to ensure features which are not in use are off. Disabling particles, skinning, shadows, decals, translucency or certain post-processing features will bring the size further down.
-
-Use `Armory Exporter - Publish` to export the project. This will allow compiler to perform DCE (dead code elimination).
-
-For Krom/HTML5 targets, use a tool like [jscompress.com](https://jscompress.com/) to minify `krom.js`/`kha.js` files. With all the options tweaked for size, default scene containing a single cube should fit into 240KB/57KB(zip) using a mobile render path.
 
 Armory supports multiple physics engines - see [oimo_module](https://github.com/armory3d/oimo_module) for lightweight alternative to Bullet.
 
