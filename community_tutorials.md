@@ -4,9 +4,9 @@
 
 # Video Tutorials (English)
 
-## [Armory 3D Community Channel](https://www.youtube.com/channel/UCE4OLdXwHgCGudp4IK-w25w)
+## [Armory 3D Community Channel](https://www.youtube.com/@armory.3d)
 
- [![](https://i3.ytimg.com/vi/e9I0ZzHn7gw/hqdefault.jpg)](https://www.youtube.com/watch?v=e9I0ZzHn7gw&list=PLpWSmVIKFXoqJDsiMkXk072UY0TSxHoAR "") 
+ [![](http://i3.ytimg.com/vi/tizOdOpXE6E/hqdefault.jpg)](https://www.youtube.com/@armory.3d "") 
 
 ## [ArmoryBlender](https://www.youtube.com/channel/UC3NhbIAFWseatqDP24wInJg)
 
