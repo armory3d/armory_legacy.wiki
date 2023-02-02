@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.1**.*
+*This reference was built for **Armory 2023.2**.*
 
 ---
 ## Node Categories
@@ -30,6 +30,7 @@
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
   - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
 - **Graphics**
+  - [Draw](https://github.com/armory3d/armory/wiki/reference_graphics#draw)
   - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
   - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
   - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)
@@ -70,6 +71,14 @@ Stores an array of color elements as a variable.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayColorNode.hx)
 
+### Array Concat
+Join arrays.
+
+
+![Array Concat node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayConcatNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_concat.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayConcatNode.hx)
+
 ### Array Contains
 Returns whether the given array contains the given value.
 
@@ -109,6 +118,14 @@ Returns the next value to be retrieve by looping the array.
 ![Array Get Next node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNextNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get_next.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetNextNode.hx)
+
+### Array Index
+Returns the array index of the given value.
+
+
+![Array Index node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayIndexNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_index.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayIndexNode.hx)
 
 ### Array Integer
 Stores an array of integer elements as a variable.
@@ -186,6 +203,14 @@ Resize the array to the given length. For more details, please take a look at th
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_resize.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayResizeNode.hx)
 
+### Array Reverse
+Reverse the items order of the array.
+
+
+![Array Reverse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayReverseNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_reverse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayReverseNode.hx)
+
 ### Array Sample
 Take a sample of n items from an array (boolean option to remove those items from original array)
 
@@ -233,6 +258,14 @@ Creates a shallow copy of the given array in the specified range.
 ![Array Slice node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySliceNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_slice.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySliceNode.hx)
+
+### Array Sort
+Sort the items order of the array by ascending or descending.
+
+
+![Array Sort node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArraySortNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_sort.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArraySortNode.hx)
 
 ### Array Splice
 Removes the given amount of elements from the given array.
@@ -626,6 +659,19 @@ Activate a random output when the input is activated.
 ![Random Output node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomOutputNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomOutputNode.hx)
+
+### Random String
+Generate a random string based on a provided characters list.
+
+
+![Random String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/random/LNRandomStringNode.jpg)
+
+**Inputs:**
+
+- `Length`: The length of the string to generate. If the length is 0 or negative, an empty string is returned.
+- `Characters`: A string containing the characters from which the random generator can choose. For each letter in the output, the generator randomly samples a character in the input string, so the more often a character occurs in the input, the higher is its chance of appearance in each letter of the result. For example, if you provide `aaab` as a character string, approximately 75% percent of the characters in all generated strings are `a`, the remaining 25% are `b`.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/random/LN_random_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RandomStringNode.hx)
 
 ### Random Vector
 Generates a random vector.

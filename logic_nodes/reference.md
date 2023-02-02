@@ -1,7 +1,7 @@
 # Logic Nodes Reference
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.1**.*
+*This reference was built for **Armory 2023.2**.*
 
 ---
 ## Node Categories
@@ -30,6 +30,7 @@
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
   - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
 - **Graphics**
+  - [Draw](https://github.com/armory3d/armory/wiki/reference_graphics#draw)
   - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
   - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
   - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)

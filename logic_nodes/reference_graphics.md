@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.1**.*
+*This reference was built for **Armory 2023.2**.*
 
 ---
 ## Node Categories
@@ -30,6 +30,7 @@
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
   - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
 - ***Graphics***
+  - [Draw](https://github.com/armory3d/armory/wiki/reference_graphics#draw)
   - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
   - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
   - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)
@@ -38,6 +39,394 @@
 - **Misc**
   - [Miscellaneous](https://github.com/armory3d/armory/wiki/reference_misc#miscellaneous)
   - [Layout](https://github.com/armory3d/armory/wiki/reference_misc#layout)
+
+## Draw
+### Draw Arc
+Draws an arc (part of a circle).
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawArc()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawArc).*
+- *[`kha.graphics2.GraphicsExtension.fillArc()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillArc).*
+
+
+![Draw Arc node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawArcNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the arc on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the arc.
+- `Filled`: Whether the arc is filled or only the outline is drawn.
+- `Strength`: The line strength if the arc is not filled.
+- `Segments`: How many line segments should be used to draw the arc. 0 (default) = automatic.
+- `Center X/Y`: The position of the arc's center, in pixels from the top left corner.
+- `Radius`: The radius of the arc in pixels.
+- `Start Angle/End Angle`: The angles in radians where the arc starts/ends, starting right of the arc's center.
+- `Exterior Angle`: Whether the angles describe an exterior angle.
+
+**Outputs:**
+
+- `Out`: Activated after the arc has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_arc.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawArcNode.hx)
+
+### Draw Camera
+Renders the scene from the view of specified cameras and draws the render targets to the screen.
+
+
+![Draw Camera node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawCameraNode.jpg)
+
+**Inputs:**
+
+- `Start`: Evaluate the inputs and start drawing the camera render targets.
+- `Stop`: Stops the rendering and drawing of the camera render targets.
+- `Camera`: The camera from which to render.
+- `X/Y`: Position where the camera's render target is drawn, in pixels from the top left corner.
+- `Width/Height`: Size of the camera's render target in pixels.
+
+**Outputs:**
+
+- `On Start`: Activated after the `Start` input has been activated.
+- `On Stop`: Activated after the `Stop` input has been activated.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_camera.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCameraNode.hx)
+
+### Draw Camera to Texture
+Renders the scene from the view of a specified camera and draws its render target to the diffuse texture of the given material.
+
+
+![Draw Camera to Texture node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawCameraTextureNode.jpg)
+
+**Inputs:**
+
+- `Start`: Evaluate the inputs and start drawing the camera render target.
+- `Stop`: Stops the rendering and drawing of the camera render target.
+- `Camera`: The camera from which to render.
+- `Object`: Object of which to choose the material in the `Material Slot` input.
+- `Material Slot`: Index of the material slot of which the diffuse texture is replaced with the camera's render target.
+
+**Outputs:**
+
+- `On Start`: Activated after the `Start` input has been activated.
+- `On Stop`: Activated after the `Stop` input has been activated.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_camera_texture.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCameraTextureNode.hx)
+
+### Draw Circle
+Draws a circle.
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCircle).*
+- *[`kha.graphics2.GraphicsExtension.fillCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillCircle).*
+
+
+![Draw Circle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawCircleNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the circle on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the circle.
+- `Filled`: Whether the circle is filled or only the outline is drawn.
+- `Strength`: The line strength if the circle is not filled.
+- `Segments`: How many line segments should be used to draw the circle. 0 (default) = automatic.
+- `Center X/Y`: The position of the circle's center, in pixels from the top left corner.
+- `Radius`: The radius of the circle in pixels.
+
+**Outputs:**
+
+- `Out`: Activated after the circle has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_circle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCircleNode.hx)
+
+### Draw Curve
+Draws a cubic bezier curve with two control points.
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawCubicBezier()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCubicBezier).*
+
+
+![Draw Curve node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawCurveNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the curve on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the curve.
+- `Strength`: The line strength.
+- `Segments`: How many line segments should be used to draw the curve.
+- `Start Point X/Y`: The position of starting point of the curve, in pixels from the top left corner.
+- `Control Point 1/2 X/Y`: The position of control points of the curve, in pixels from the top left corner.
+- `End Point X/Y`: The position of end point of the curve, in pixels from the top left corner.
+
+**Outputs:**
+
+- `Out`: Activated after the curve has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_curve.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCurveNode.hx)
+
+### Draw Ellipse
+Draws an ellipse.
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCircle).*
+- *[`kha.graphics2.GraphicsExtension.fillCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillCircle).*
+
+
+![Draw Ellipse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawEllipseNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the ellipse on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the ellipse.
+- `Filled`: Whether the ellipse is filled or only the outline is drawn.
+- `Strength`: The line strength if the ellipse is not filled.
+- `Segments`: How many line segments should be used to draw the ellipse. 0 (default) = automatic.
+- `Center X/Y`: The position of the ellipse's center in pixels.
+- `Width`: Width of the ellipse in pixels.
+- `Height`: Height of the ellipse in pixels.
+- `Angle`: Rotation angle in radians. Rotation is clockwise.
+
+**Outputs:**
+
+- `Out`: Activated after the circle has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_ellipse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawEllipseNode.hx)
+
+### Draw Image
+Draws an image.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawImage()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawImage).*
+
+
+![Draw Image node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawImageNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the image on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Image`: The filename of the image.
+- `Color`: The color that the image's pixels are multiplied with.
+- `Left/Center/Right`: Horizontal anchor point of the image. 0 = Left, 1 = Center, 2 = Right
+- `Top/Middle/Bottom`: Vertical anchor point of the image. 0 = Top, 1 = Middle, 2 = Bottom
+- `X/Y`: Position of the anchor point in pixels.
+- `Width/Height`: Size of the image in pixels.
+- `Angle`: Rotation angle in radians. Image will be rotated cloclwiswe at the anchor point.
+
+**Outputs:**
+
+- `Out`: Activated after the image has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_image.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawImageNode.hx)
+
+### Draw Image Sequence
+Draws a sequence of image (images changing over time). The file names of images used in a sequence need to follow a certain pattern: `<prefix><frame-index>.<extension>`, `<prefix>` is an arbitrary filename that must be constant for the entire sequence, `<frame-index>` corresponds to the frame number of the image in the sequence. `<extension>` is the file extension (without a period ".").
+
+Image file names for a valid 2-frame sequence would for example look like this:
+
+``` myImage1.png myImage2.png ```
+
+
+![Draw Image Sequence node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawImageSequenceNode.jpg)
+
+**Inputs:**
+
+- `Start`: Evaluate the image filenames and start the sequence. If the sequence is currently running, nothing happens. If the sequence has finished and `Loop` is false, this input restarts the sequence.
+- `Stop`: Stops the sequence and its drawing.
+- `Image File Prefix`: See `<prefix>` above.
+- `Image File Extension`: See `<extension>` above.
+- `Color`: The color that the pixels of the images are multiplied with.
+- `X/Y`: Position of the images, in pixels from the top left corner.
+- `Width/Height`: Size of the images in pixels. The images grow towards the bottom right corner.
+- `Start Index`: The first `<frame-index>` of the sequence (inclusive).
+- `End Index`: The last `<frame-index>` of the sequence (inclusive).
+- `Frame Duration`: Duration of a frame in seconds.
+- `Loop`: Whether the sequence starts again from the first frame after the last frame.
+- `Wait For Load`: If true, start the sequence only after all image files have been loaded. If false, the sequence starts immediately, but images that are not yet loaded are not rendered.
+
+**Outputs:**
+
+- `On Start`: Activated after the sequence has started. This output is influenced by the `Wait For Load` input.
+- `On Stop`: Activated if the sequence ends or the `Stop` input is activated. This is not activated when the sequence restarts due to looping.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_image_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawImageSequenceNode.hx)
+
+### Draw Line
+Draws a line.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawLine()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawLine).*
+
+
+![Draw Line node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawLineNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the line on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the line.
+- `Strength`: The line strength.
+- `X1/Y1/X2/Y2`: The position of line's two end points, in pixels from the top left corner.
+
+**Outputs:**
+
+- `Out`: Activated after the line has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_line.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawLineNode.hx)
+
+### Draw Polygon
+Draws a polygon.
+
+**See also:**
+
+- *[`kha.graphics2.GraphicsExtension.drawPolygon()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawPolygon).*
+- *[`kha.graphics2.GraphicsExtension.fillPolygon()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillPolygon).*
+
+
+![Draw Polygon node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawPolygonNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the polygon on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the polygon.
+- `Filled`: Whether the polygon is filled or only the outline is drawn.
+- `Strength`: The line strength if the polygon is not filled.
+- `Origin X/Origin Y`: The origin position of the polygon, in pixels from the top left corner. This position is added to all other points, so they are defined relative to this position.
+- `Xn/Yn`: The position of polygon's points, in pixels from `Origin X`/`Origin Y`.
+
+**Outputs:**
+
+- `Out`: Activated after the polygon has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_polygon.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawPolygonNode.hx)
+
+### Draw Rect
+Draws a rectangle.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawRect()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawRect).*
+- *[`kha.graphics2.Graphics.fillRect()`](http://kha.tech/api/kha/graphics2/Graphics.html#fillRect).*
+
+
+![Draw Rect node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawRectNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the rectangle on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the rectangle.
+- `Filled`: Whether the rectangle is filled or only the outline is drawn.
+- `Strength`: The line strength if the rectangle is not filled.
+- `Left/Center/Right`: Horizontal anchor point of the rectangel. 0 = Left, 1 = Center, 2 = Right
+- `Top/Middle/Bottom`: Vertical anchor point of the rectangel. 0 = Top, 1 = Middle, 2 = Bottom
+- `X/Y`: Position of the anchor point in pixels.
+- `Width/Height`: Size of the rectangle in pixels.
+- `Angle`: Rotation angle in radians. Rectangle will be rotated cloclwiswe at the anchor point.
+
+**Outputs:**
+
+- `Out`: Activated after the rectangle has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_rect.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawRectNode.hx)
+
+### Draw String
+Draws a string.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawString()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawString).*
+
+
+![Draw String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawStringNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `String`: The string to draw.
+- `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
+- `Font Size`: The size of the font in pixels.
+- `Color`: The color of the string.
+- `X/Y`: Position of the string, in pixels from the top left corner.
+
+**Outputs:**
+
+- `Out`: Activated after the string has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawStringNode.hx)
+
+### Draw Text Area String
+Draws a string.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.drawString()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawString).*
+
+
+![Draw Text Area String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawTextAreaStringNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `String`: The string to draw as a text area.
+- `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
+- `Font Size`: The size of the font in pixels.
+- `Color Font`: The color of the string, supports alpha.
+- `Color Background`: The color background of the text area, supports alpha, if no color is wanted used alpha 0.
+- `X/Y`: Position of the string, in pixels from the top left corner.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_Text_Area_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTextAreaStringNode.hx)
+
+### Draw To Material Image
+Sets the image render target to draw to. The render target must be created using the `Create Render Target Node` first.
+
+**See also:**
+
+- *[`Create Render Target Node`](#create-render-target-node)*
+
+
+![Draw To Material Image node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawToMaterialImageNode.jpg)
+
+**Inputs:**
+
+- `In`: Executes a 2D draw sequence connected to this node
+- `Object`: Object whose material image should be drawn to. Use `Get Scene Root` node to draw globally (all objects that share this image, and not per-object).
+- `Material`: Material whose image to be drawn to.
+- `Node`: Name of the parameter.
+- `Clear Image`: Clear the image before drawing to it
+
+**Outputs:**
+
+- `Out`: Action output to be connected to other Draw Nodes
+- `Width`: Width of the image
+- `Height`: Height of the image
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_to_material_image.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawToMaterialImageNode.hx)
+
+### Draw Triangle
+Draws a triangle.
+
+**See also:**
+
+- *[`kha.graphics2.Graphics.fillTriangle()`](http://kha.tech/api/kha/graphics2/Graphics.html#fillTriangle).*
+
+
+![Draw Triangle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/draw/LNDrawTriangleNode.jpg)
+
+**Inputs:**
+
+- `Draw`: Activate to draw the triangle on this frame. The input must be (indirectly) called from an `On Render2D` node.
+- `Color`: The color of the triangle.
+- `Filled`: Whether the triangle is filled or only the outline is drawn.
+- `Strength`: The line strength if the triangle is not filled.
+- `X/Y`: Positions of the vertices of the triangle, in pixels from the top left corner.
+
+**Outputs:**
+
+- `Out`: Activated after the triangle has been drawn.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/draw/LN_draw_triangle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTriangleNode.hx)
 
 ## Canvas
 Note: To get the canvas, be sure that the node(s) and the canvas (UI) is attached to the same object.
@@ -465,393 +854,6 @@ Create a render target and set it as parameter to the specified object material.
 - `Height`: Height of the render target image created.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_create_render_target.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CreateRenderTargetNode.hx)
-
-### Draw Arc
-Draws an arc (part of a circle).
-
-**See also:**
-
-- *[`kha.graphics2.GraphicsExtension.drawArc()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawArc).*
-- *[`kha.graphics2.GraphicsExtension.fillArc()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillArc).*
-
-
-![Draw Arc node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawArcNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the arc on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the arc.
-- `Filled`: Whether the arc is filled or only the outline is drawn.
-- `Strength`: The line strength if the arc is not filled.
-- `Segments`: How many line segments should be used to draw the arc. 0 (default) = automatic.
-- `Center X/Y`: The position of the arc's center, in pixels from the top left corner.
-- `Radius`: The radius of the arc in pixels.
-- `Start Angle/End Angle`: The angles in radians where the arc starts/ends, starting right of the arc's center.
-- `Exterior Angle`: Whether the angles describe an exterior angle.
-
-**Outputs:**
-
-- `Out`: Activated after the arc has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_arc.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawArcNode.hx)
-
-### Draw Camera
-Renders the scene from the view of specified cameras and draws the render targets to the screen.
-
-
-![Draw Camera node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawCameraNode.jpg)
-
-**Inputs:**
-
-- `Start`: Evaluate the inputs and start drawing the camera render targets.
-- `Stop`: Stops the rendering and drawing of the camera render targets.
-- `Camera`: The camera from which to render.
-- `X/Y`: Position where the camera's render target is drawn, in pixels from the top left corner.
-- `Width/Height`: Size of the camera's render target in pixels.
-
-**Outputs:**
-
-- `On Start`: Activated after the `Start` input has been activated.
-- `On Stop`: Activated after the `Stop` input has been activated.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_camera.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCameraNode.hx)
-
-### Draw Camera to Texture
-Renders the scene from the view of a specified camera and draws its render target to the diffuse texture of the given material.
-
-
-![Draw Camera to Texture node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawCameraTextureNode.jpg)
-
-**Inputs:**
-
-- `Start`: Evaluate the inputs and start drawing the camera render target.
-- `Stop`: Stops the rendering and drawing of the camera render target.
-- `Camera`: The camera from which to render.
-- `Object`: Object of which to choose the material in the `Material Slot` input.
-- `Material Slot`: Index of the material slot of which the diffuse texture is replaced with the camera's render target.
-
-**Outputs:**
-
-- `On Start`: Activated after the `Start` input has been activated.
-- `On Stop`: Activated after the `Stop` input has been activated.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_camera_texture.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCameraTextureNode.hx)
-
-### Draw Circle
-Draws a circle.
-
-**See also:**
-
-- *[`kha.graphics2.GraphicsExtension.drawCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCircle).*
-- *[`kha.graphics2.GraphicsExtension.fillCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillCircle).*
-
-
-![Draw Circle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawCircleNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the circle on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the circle.
-- `Filled`: Whether the circle is filled or only the outline is drawn.
-- `Strength`: The line strength if the circle is not filled.
-- `Segments`: How many line segments should be used to draw the circle. 0 (default) = automatic.
-- `Center X/Y`: The position of the circle's center, in pixels from the top left corner.
-- `Radius`: The radius of the circle in pixels.
-
-**Outputs:**
-
-- `Out`: Activated after the circle has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_circle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCircleNode.hx)
-
-### Draw Curve
-Draws a cubic bezier curve with two control points.
-
-**See also:**
-
-- *[`kha.graphics2.GraphicsExtension.drawCubicBezier()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCubicBezier).*
-
-
-![Draw Curve node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawCurveNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the curve on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the curve.
-- `Strength`: The line strength.
-- `Segments`: How many line segments should be used to draw the curve.
-- `Start Point X/Y`: The position of starting point of the curve, in pixels from the top left corner.
-- `Control Point 1/2 X/Y`: The position of control points of the curve, in pixels from the top left corner.
-- `End Point X/Y`: The position of end point of the curve, in pixels from the top left corner.
-
-**Outputs:**
-
-- `Out`: Activated after the curve has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_curve.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawCurveNode.hx)
-
-### Draw Ellipse
-Draws an ellipse.
-
-**See also:**
-
-- *[`kha.graphics2.GraphicsExtension.drawCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawCircle).*
-- *[`kha.graphics2.GraphicsExtension.fillCircle()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillCircle).*
-
-
-![Draw Ellipse node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawEllipseNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the ellipse on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the ellipse.
-- `Filled`: Whether the ellipse is filled or only the outline is drawn.
-- `Strength`: The line strength if the ellipse is not filled.
-- `Segments`: How many line segments should be used to draw the ellipse. 0 (default) = automatic.
-- `Center X/Y`: The position of the ellipse's center in pixels.
-- `Width`: Width of the ellipse in pixels.
-- `Height`: Height of the ellipse in pixels.
-- `Angle`: Rotation angle in radians. Rotation is clockwise.
-
-**Outputs:**
-
-- `Out`: Activated after the circle has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_ellipse.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawEllipseNode.hx)
-
-### Draw Image
-Draws an image.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.drawImage()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawImage).*
-
-
-![Draw Image node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawImageNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the image on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Image`: The filename of the image.
-- `Color`: The color that the image's pixels are multiplied with.
-- `Left/Center/Right`: Horizontal anchor point of the image. 0 = Left, 1 = Center, 2 = Right
-- `Top/Middle/Bottom`: Vertical anchor point of the image. 0 = Top, 1 = Middle, 2 = Bottom
-- `X/Y`: Position of the anchor point in pixels.
-- `Width/Height`: Size of the image in pixels.
-- `Angle`: Rotation angle in radians. Image will be rotated cloclwiswe at the anchor point.
-
-**Outputs:**
-
-- `Out`: Activated after the image has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_image.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawImageNode.hx)
-
-### Draw Image Sequence
-Draws a sequence of image (images changing over time). The file names of images used in a sequence need to follow a certain pattern: `<prefix><frame-index>.<extension>`, `<prefix>` is an arbitrary filename that must be constant for the entire sequence, `<frame-index>` corresponds to the frame number of the image in the sequence. `<extension>` is the file extension (without a period ".").
-
-Image file names for a valid 2-frame sequence would for example look like this:
-
-``` myImage1.png myImage2.png ```
-
-
-![Draw Image Sequence node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawImageSequenceNode.jpg)
-
-**Inputs:**
-
-- `Start`: Evaluate the image filenames and start the sequence. If the sequence is currently running, nothing happens. If the sequence has finished and `Loop` is false, this input restarts the sequence.
-- `Stop`: Stops the sequence and its drawing.
-- `Image File Prefix`: See `<prefix>` above.
-- `Image File Extension`: See `<extension>` above.
-- `Color`: The color that the pixels of the images are multiplied with.
-- `X/Y`: Position of the images, in pixels from the top left corner.
-- `Width/Height`: Size of the images in pixels. The images grow towards the bottom right corner.
-- `Start Index`: The first `<frame-index>` of the sequence (inclusive).
-- `End Index`: The last `<frame-index>` of the sequence (inclusive).
-- `Frame Duration`: Duration of a frame in seconds.
-- `Loop`: Whether the sequence starts again from the first frame after the last frame.
-- `Wait For Load`: If true, start the sequence only after all image files have been loaded. If false, the sequence starts immediately, but images that are not yet loaded are not rendered.
-
-**Outputs:**
-
-- `On Start`: Activated after the sequence has started. This output is influenced by the `Wait For Load` input.
-- `On Stop`: Activated if the sequence ends or the `Stop` input is activated. This is not activated when the sequence restarts due to looping.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_image_sequence.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawImageSequenceNode.hx)
-
-### Draw Line
-Draws a line.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.drawLine()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawLine).*
-
-
-![Draw Line node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawLineNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the line on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the line.
-- `Strength`: The line strength.
-- `X1/Y1/X2/Y2`: The position of line's two end points, in pixels from the top left corner.
-
-**Outputs:**
-
-- `Out`: Activated after the line has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_line.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawLineNode.hx)
-
-### Draw Polygon
-Draws a polygon.
-
-**See also:**
-
-- *[`kha.graphics2.GraphicsExtension.drawPolygon()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#drawPolygon).*
-- *[`kha.graphics2.GraphicsExtension.fillPolygon()`](http://kha.tech/api/kha/graphics2/GraphicsExtension.html#fillPolygon).*
-
-
-![Draw Polygon node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawPolygonNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the polygon on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the polygon.
-- `Filled`: Whether the polygon is filled or only the outline is drawn.
-- `Strength`: The line strength if the polygon is not filled.
-- `Origin X/Origin Y`: The origin position of the polygon, in pixels from the top left corner. This position is added to all other points, so they are defined relative to this position.
-- `Xn/Yn`: The position of polygon's points, in pixels from `Origin X`/`Origin Y`.
-
-**Outputs:**
-
-- `Out`: Activated after the polygon has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_polygon.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawPolygonNode.hx)
-
-### Draw Rect
-Draws a rectangle.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.drawRect()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawRect).*
-- *[`kha.graphics2.Graphics.fillRect()`](http://kha.tech/api/kha/graphics2/Graphics.html#fillRect).*
-
-
-![Draw Rect node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawRectNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the rectangle on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the rectangle.
-- `Filled`: Whether the rectangle is filled or only the outline is drawn.
-- `Strength`: The line strength if the rectangle is not filled.
-- `Left/Center/Right`: Horizontal anchor point of the rectangel. 0 = Left, 1 = Center, 2 = Right
-- `Top/Middle/Bottom`: Vertical anchor point of the rectangel. 0 = Top, 1 = Middle, 2 = Bottom
-- `X/Y`: Position of the anchor point in pixels.
-- `Width/Height`: Size of the rectangle in pixels.
-- `Angle`: Rotation angle in radians. Rectangle will be rotated cloclwiswe at the anchor point.
-
-**Outputs:**
-
-- `Out`: Activated after the rectangle has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_rect.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawRectNode.hx)
-
-### Draw String
-Draws a string.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.drawString()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawString).*
-
-
-![Draw String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawStringNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `String`: The string to draw.
-- `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
-- `Font Size`: The size of the font in pixels.
-- `Color`: The color of the string.
-- `X/Y`: Position of the string, in pixels from the top left corner.
-
-**Outputs:**
-
-- `Out`: Activated after the string has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawStringNode.hx)
-
-### Draw Text Area String
-Draws a string.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.drawString()`](http://kha.tech/api/kha/graphics2/Graphics.html#drawString).*
-
-
-![Draw Text Area String node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawTextAreaStringNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `String`: The string to draw as a text area.
-- `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
-- `Font Size`: The size of the font in pixels.
-- `Color Font`: The color of the string, supports alpha.
-- `Color Background`: The color background of the text area, supports alpha, if no color is wanted used alpha 0.
-- `X/Y`: Position of the string, in pixels from the top left corner.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_Text_Area_string.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTextAreaStringNode.hx)
-
-### Draw To Material Image
-Sets the image render target to draw to. The render target must be created using the `Create Render Target Node` first.
-
-**See also:**
-
-- *[`Create Render Target Node`](#create-render-target-node)*
-
-
-![Draw To Material Image node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawToMaterialImageNode.jpg)
-
-**Inputs:**
-
-- `In`: Executes a 2D draw sequence connected to this node
-- `Object`: Object whose material image should be drawn to. Use `Get Scene Root` node to draw globally (all objects that share this image, and not per-object).
-- `Material`: Material whose image to be drawn to.
-- `Node`: Name of the parameter.
-- `Clear Image`: Clear the image before drawing to it
-
-**Outputs:**
-
-- `Out`: Action output to be connected to other Draw Nodes
-- `Width`: Width of the image
-- `Height`: Height of the image
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_to_material_image.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawToMaterialImageNode.hx)
-
-### Draw Triangle
-Draws a triangle.
-
-**See also:**
-
-- *[`kha.graphics2.Graphics.fillTriangle()`](http://kha.tech/api/kha/graphics2/Graphics.html#fillTriangle).*
-
-
-![Draw Triangle node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/renderpath/LNDrawTriangleNode.jpg)
-
-**Inputs:**
-
-- `Draw`: Activate to draw the triangle on this frame. The input must be (indirectly) called from an `On Render2D` node.
-- `Color`: The color of the triangle.
-- `Filled`: Whether the triangle is filled or only the outline is drawn.
-- `Strength`: The line strength if the triangle is not filled.
-- `X/Y`: Positions of the vertices of the triangle, in pixels from the top left corner.
-
-**Outputs:**
-
-- `Out`: Activated after the triangle has been drawn.
-
-**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/renderpath/LN_draw_triangle.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/DrawTriangleNode.hx)
 
 ### Pause Active Camera Render
 Pause only the rendering of active camera. The logic behaviour remains active.

@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.1**.*
+*This reference was built for **Armory 2023.2**.*
 
 ---
 ## Node Categories
@@ -30,6 +30,7 @@
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
   - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
 - **Graphics**
+  - [Draw](https://github.com/armory3d/armory/wiki/reference_graphics#draw)
   - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
   - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
   - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)
@@ -64,6 +65,18 @@ Returns the field of view (FOV) of the given camera.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraFovNode.hx)
 
+### Get Camera Start End
+Returns the Start & End of the given camera.
+
+**See also:**
+
+- *[`Set Camera Start & End`](#set-camera-start-&-end)*
+
+
+![Get Camera Start End node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraStartEndNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_start_end.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraStartEndNode.hx)
+
 ### Set Camera Active
 Sets the active camera.
 
@@ -87,6 +100,18 @@ Sets the field of view (FOV) of the given camera.
 ![Set Camera FOV node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraFovNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraFovNode.hx)
+
+### Set Camera Start End
+Sets the Start & End of the given camera.
+
+**See also:**
+
+- *[`Get Camera Start & End`](#get-camera-start-&-end)*
+
+
+![Set Camera Start End node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraStartEndNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_start_end.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraStartEndNode.hx)
 
 ## Material
 ### Get Object Material
@@ -529,6 +554,14 @@ Searches for a collection of objects with the given name and outputs the collect
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_get_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetGroupNode.hx)
 
+### Get Object Collection
+Get Object collection.
+
+
+![Get Object Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNGetObjectGroupNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_get_object_collection.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetObjectGroupNode.hx)
+
 ### Get Scene Active
 Returns the active scene.
 
@@ -671,6 +704,14 @@ Removes the given trait.
 ![Remove Trait node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNRemoveTraitNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_remove_trait.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveTraitNode.hx)
+
+### Remove Trait from Object
+Remove trait from the given object.
+
+
+![Remove Trait from Object node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/trait/LNRemoveTraitObjectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/trait/LN_remove_trait_from_object.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveTraitObjectNode.hx)
 
 ### Resume Trait (Deprecated)
 > **DEPRECATED.** This node is deprecated and will be removed in future versions of Armory. Please use the following node(s) instead: [`Set Trait Paused`](#set-trait-paused). 

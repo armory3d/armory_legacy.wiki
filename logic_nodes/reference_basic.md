@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.1**.*
+*This reference was built for **Armory 2023.2**.*
 
 ---
 ## Node Categories
@@ -30,6 +30,7 @@
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
   - [Variable](https://github.com/armory3d/armory/wiki/reference_values#variable)
 - **Graphics**
+  - [Draw](https://github.com/armory3d/armory/wiki/reference_graphics#draw)
   - [Canvas](https://github.com/armory3d/armory/wiki/reference_graphics#canvas)
   - [Postprocess](https://github.com/armory3d/armory/wiki/reference_graphics#postprocess)
   - [Renderpath](https://github.com/armory3d/armory/wiki/reference_graphics#renderpath)
@@ -217,6 +218,19 @@ Terminates the currently executing loop (only one loop is executed at once).
 ![Loop Break node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNLoopBreakNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_loop_break.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LoopBreakNode.hx)
+
+### Loop Continue
+continues to the next loop.
+
+**See also:**
+
+- *[`Loop`](#loop)*
+- *[`While`](#while)*
+
+
+![Loop Continue node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNLoopContinueNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_loop_continue.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LoopContinueNode.hx)
 
 ### Merge
 Activates the output when at least one connected input is activated. If multiple inputs are active, the behaviour is specified by the `Execution Mode` option.
