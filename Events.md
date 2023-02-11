@@ -11,6 +11,8 @@
 Armory is equipped with an event system that makes it possible to send notifications (called *events*) from one part of the application to another. 
 
 Each event has a name used to identify it (you can choose every name you want), and other parts of the application can listen to events with a certain name and then react accordingly to them. For example, in a racing game, every time the player's car enters the next lap, the [trait](https://github.com/armory3d/armory/wiki/traits) responsible for counting the laps could be configured to send an event called `next_lap` to the trait controlling the user interface (UI), which then updates the lap displayed on the screen. In order to do that, the UI trait needs to be configured to *listen* to events with the name `next_lap`.
+
+_*Image below for illustration purposes (non event nodes exits for learning purposes only and cannot be found in Armory 3D)._
 ![](https://i.postimg.cc/G22Vp5yb/illu-v1.jpg)
 > **Terminology used in this article**
 > 
