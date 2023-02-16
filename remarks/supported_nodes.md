@@ -72,6 +72,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Shader to RGB | `SHADERTORGB` | ❌ | |
 | Vector Math | `VECT_MATH` | ✔ | Modulo operator behaves differently in Blender/Armory with negative numbers |
 | Wavelength | `WAVELENGTH` | ✔ | |
+| Map Range | `MAP_RANGE` | ✔ | Remaps a value from a range to a target range |
 
 ### Color
 | Node name | Blender Identifier | Supported | Additional information |
