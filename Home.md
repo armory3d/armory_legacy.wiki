@@ -4,8 +4,6 @@
 
 Build games in Blender - Armory is a game engine with full Blender integration, turning it into a complete game development tool.
 
-*Armory is not production ready yet, please consider reading through this manual before you start. We are always looking for more feedback - let us know about the issues you are facing at [GitHub](https://github.com/armory3d/armory/issues).*
-
 ---
 
 Armory SDK can be used on **Windows**, **Linux** and **macOS**. Projects can be deployed to desktop, web, mobile and consoles.
