@@ -17,10 +17,10 @@
         <a href="#snorkel-explorer">Snorkel Explorer</a>
       </li>
       <li>
-        <a href="#car-escape">Car Escape</a>
+        <a href="#vibe-car-armory3d">Vibe Car Armory3D</a>
       </li>
       <li>
-        <a href="#vibe-car-armory3d">Vibe Car Armory3D</a>
+        <a href="#car-escape">Car Escape</a>
       </li>
       <li>
         <a href="#cubuesque">Cubuesque</a>
@@ -29,19 +29,16 @@
         <a href="#different-shape-3d">Different Shape 3D</a>
       </li>
       <li>
-        <a href="#obstacle-roads">Obstacle Roads!</a>
+        <a href="#candy-rush">Candy Rush</a>
       </li>
       <li>
-        <a href="#retro-asteroid">Retro Asteroid</a>
+        <a href="#ring-of-yang">Ring of Yang</a>
       </li>
       <li>
         <a href="#space-ship-ping-pong">Space Ship Ping Pong</a>
       </li>
       <li>
-        <a href="#candy-rush">Candy Rush</a>
-      </li>
-      <li>
-        <a href="#ring-of-yang">Ring of Yang</a>
+        <a href="#obstacle-roads">Obstacle Roads!</a>
       </li>
     </ul>
   </li>
@@ -93,6 +90,20 @@
   <p><b>Author:</b> <i>porchman</i></p>
   <p><b>Link:</b> <a href="https://porchman.itch.io/snorkel-explorer">itch.io</a> | <a href="https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237">Forum</a></p>
 </blockquote>
+<!-- Vibe Car Armory3D -->
+<blockquote>
+  <h3>Vibe Car Armory3D</h3>
+  <img src="https://img.itch.zone/aW1nLzcxMTIzNTIuanBn/original/M2O3ZP.jpg" width="256" alt="Vibe Car Armory3D Screenshot" />
+  <p><b>Author:</b> <i>Rocket</i></p>
+  <p><b>Link:</b> <a href="https://rockettt.itch.io/vibecar">itch.io</a></p>
+</blockquote>
+<!-- Car Escape -->
+<blockquote>
+  <h3>Car Escape</h3>
+  <img src="https://user-images.githubusercontent.com/24539931/158144659-bbbee448-020f-4cc1-acc3-6628469bfca1.jpg" width="256" alt="Car Escape Screenshot" />
+  <p><b>Author:</b> <i>Hreez</i></p>
+  <p><b>Link:</b> <a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05">DriveToWeb</a></p>
+</blockquote>
 <!-- Cubuesque-->
 <blockquote>
   <h3>Cubuesque</h3>
@@ -103,11 +114,11 @@
 <!-- Different Shape 3D -->
 <blockquote>
   <h3>Different Shape 3D</h3>
-  <img src="https://dzynek.pl/images/armory3d/DifferentShape3D/Screenshot_1.png" width="256" alt="Different Shape 3D Screenshot" />
+  <img src="https://img.itch.zone/aW1nLzYxNjk1NTIucG5n/315x250%23c/Us%2FFwH.png" width="256" alt="Different Shape 3D Screenshot" />
   <p><b>Author:</b> <i>Dzynek</i></p>
   <p><b>Link:</b> <a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></p>
 </blockquote>
-<!-- Ring of Yang -->
+<!-- Candy Rush -->
 <blockquote>
   <h3>Candy Rush</h3>
   <img src="https://img.itch.zone/aW1hZ2UvMTkyMjA2NS8xMTM2OTQyNi5qcGc=/original/eFKkr3.jpg" width="256" alt="Candy Rush Screenshot" />
@@ -121,26 +132,12 @@
   <p><b>Author:</b> <i>Exceptional_3D</i></p>
   <p><b>Link:</b> <a href="https://exceptional3d.itch.io/ring-of-yang">itch.io</a></p>
 </blockquote>
-<!-- Car Escape -->
+<!-- Space Ship Ping Pong-->
 <blockquote>
-  <h3>Car Escape</h3>
-  <img src="https://user-images.githubusercontent.com/24539931/158144659-bbbee448-020f-4cc1-acc3-6628469bfca1.jpg" width="256" alt="Car Escape Screenshot" />
-  <p><b>Author:</b> <i>Hreez</i></p>
-  <p><b>Link:</b> <a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05">DriveToWeb</a></p>
-</blockquote>
-<!-- Vibe Car Armory3D -->
-<blockquote>
-  <h3>Vibe Car Armory3D</h3>
-  <img src="https://img.itch.zone/aW1nLzcxMTIzNTIuanBn/original/M2O3ZP.jpg" width="256" alt="Vibe Car Armory3D Screenshot" />
-  <p><b>Author:</b> <i>Rocket</i></p>
-  <p><b>Link:</b> <a href="https://rockettt.itch.io/vibecar">itch.io</a></p>
-</blockquote>
-<!-- Retro Asteroid -->
-<blockquote>
-  <h3>Retro Asteroid</h3>
-  <img src="https://dzynek.pl/images/games/RetroAsteroid.jpg" width="256" alt="Retro Asteroid Screenshot" />
-  <p><b>Author:</b> <i>Dzynek</i></p>
-  <p><b>Link:</b> <a href="https://dzynek.pl/games-online/22-retro-asteroid-armory3d">Website</a></p>
+  <h3>Space Ship Ping Pong</h3>
+  <img src="https://i.imgur.com/Y5yqQhw.png" width="256" alt="Space Ship Ping Pong Screenshot" />
+  <p><b>Author:</b> <i>officernickwilde</i></p>
+  <p><b>Link:</b> <a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></p>
 </blockquote>
 <!-- Obstacle Roads!-->
 <blockquote>
@@ -148,13 +145,6 @@
   <img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="256" alt="Obstacle Roads! Screenshot" />
   <p><b>Author:</b> <i>GA Development</i></p>
   <p><b>Link:</b> <a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></p>
-</blockquote>
-<!-- Space Ship Ping Pong-->
-<blockquote>
-  <h3>Space Ship Ping Pong</h3>
-  <img src="https://i.imgur.com/Y5yqQhw.png" width="256" alt="Space Ship Ping Pong Screenshot" />
-  <p><b>Author:</b> <i>officernickwilde</i></p>
-  <p><b>Link:</b> <a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></p>
 </blockquote>
 <h2 id="community-game-jam-entries">Community game jam entries</h2>
 <!-- Community game jam entries -->
