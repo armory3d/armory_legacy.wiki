@@ -38,6 +38,9 @@
         <a href="#space-ship-ping-pong">Space Ship Ping Pong</a>
       </li>
       <li>
+        <a href="#candy-rush">Candy Rush</a>
+      </li>
+      <li>
         <a href="#ring-of-yang">Ring of Yang</a>
       </li>
     </ul>
@@ -103,6 +106,13 @@
   <img src="https://dzynek.pl/images/armory3d/DifferentShape3D/Screenshot_1.png" width="256" alt="Different Shape 3D Screenshot" />
   <p><b>Author:</b> <i>Dzynek</i></p>
   <p><b>Link:</b> <a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></p>
+</blockquote>
+<!-- Ring of Yang -->
+<blockquote>
+  <h3>Candy Rush</h3>
+  <img src="https://img.itch.zone/aW1hZ2UvMTkyMjA2NS8xMTM2OTQyNi5qcGc=/original/eFKkr3.jpg" width="256" alt="Candy Rush Screenshot" />
+  <p><b>Author:</b> <i>Exceptional_3D</i></p>
+  <p><b>Link:</b> <a href="https://armory-3d.itch.io/candy-rush">itch.io</a></p>
 </blockquote>
 <!-- Ring of Yang -->
 <blockquote>
