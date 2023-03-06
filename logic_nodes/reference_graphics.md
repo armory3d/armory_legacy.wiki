@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.2**.*
+*This reference was built for **Armory 2023.3**.*
 
 ---
 ## Node Categories
@@ -368,6 +368,7 @@ Draws a string.
 
 **Inputs:**
 
+- `Length`: length of the text area string can be determined by the amount of lines desired or the amount of characters in a line.
 - `Draw`: Activate to draw the string on this frame. The input must be (indirectly) called from an `On Render2D` node.
 - `String`: The string to draw as a text area.
 - `Font File`: The filename of the font (including the extension). If empty and Zui is _enabled_, the default font is used. If empty and Zui is _disabled_, nothing is rendered.
@@ -494,6 +495,14 @@ Returns the value of the given UI slider.
 ![Get Canvas Slider node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasGetSliderNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_get_canvas_slider.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasGetSliderNode.hx)
+
+### Get Canvas Text
+Sets the text of the given UI element.
+
+
+![Get Canvas Text node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasGetTextNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_get_canvas_text.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasGetTextNode.hx)
 
 ### Get Canvas Visible
 Returns whether the given UI element is visible.

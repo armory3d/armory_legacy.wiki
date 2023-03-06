@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.2**.*
+*This reference was built for **Armory 2023.3**.*
 
 ---
 ## Node Categories
@@ -156,10 +156,26 @@ Plays the given action.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_play_action.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PlayActionNode.hx)
 
 ### Play Action From
-Plays action starting from the given frame.
+Plays animation action, that starts from given frame, and ends at given frame.
 
 
 ![Play Action From node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNPlayActionFromNode.jpg)
+
+**Inputs:**
+
+- `In`: Activates the node logic.
+- `Object`: States object/armature to run the animation action on.
+- `Action`: States animation action to be played.
+- `Start Frame`: Sets frame the animation should start at.
+- `End Frame`: Sets frame the animation should end at. HINT: Set to "-1" if you want the total frames length of the animation.
+- `Blend`: Sets rate to blend multiple animations together.
+- `Speed`: Sets rate the animation plays at.
+- `Loop`: Sets whether the animation should rewind itself after finishing.
+
+**Outputs:**
+
+- `Out`: Executes whenever the node is run.
+- `Done`: Executes whenever the played animation is finished. (Only triggers if looping is false.)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_play_action_from.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PlayActionFromNode.hx)
 
@@ -314,6 +330,14 @@ Appends transform to the given object.
 ![Append Transform node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNAppendTransformNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_append_transform.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/AppendTransformNode.hx)
+
+### Get Object Dimension
+Returns the dimension of the given object.
+
+
+![Get Object Dimension node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/transform/LNGetDimensionNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/transform/LN_get_object_dimension.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetDimensionNode.hx)
 
 ### Get Object Location
 Get the location of the given object in world coordinates.
@@ -629,7 +653,7 @@ Applies force in the given rigid body at the given position.
 - `Force`: the force vector
 - `Force On Local Axis`: if `true`, interpret the force vector as in object space
 - `Location`: the location where to apply the force
-- `Location On Local Axis`: if `true`, use the location relative to the objects location, otherwise use world coordinates
+- `Relative Location`: if `true`, use the location relative to the objects location, otherwise use world coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_force_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyForceAtLocationNode.hx)
 
@@ -669,7 +693,7 @@ Applies impulse in the given rigid body at the given position.
 - `Impulse`: the impulse vector
 - `Impulse On Local Axis`: if `true`, interpret the impulse vector as in object space
 - `Location`: the location where to apply the impulse
-- `Location On Local Axis`: if `true`, use the location relative to the objects location, otherwise use world coordinates
+- `Relative Location`: if `true`, use the location relative to the objects location, otherwise use world coordinates
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_apply_impulse_at_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ApplyImpulseAtLocationNode.hx)
 

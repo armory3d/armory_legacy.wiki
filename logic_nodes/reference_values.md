@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.2**.*
+*This reference was built for **Armory 2023.3**.*
 
 ---
 ## Node Categories
@@ -71,6 +71,14 @@ Stores an array of color elements as a variable.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayColorNode.hx)
 
+### Array Compare
+Compare arrays.
+
+
+![Array Compare node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayCompareNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_compare.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayCompareNode.hx)
+
 ### Array Concat
 Join arrays.
 
@@ -87,6 +95,30 @@ Returns whether the given array contains the given value.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_contains.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayInArrayNode.hx)
 
+### Array Count
+Returns an array with the item counts of the given array.
+
+
+![Array Count node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayCountNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_count.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayCountNode.hx)
+
+### Array Display
+Returns the length of the given array.
+
+
+![Array Display node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayDisplayNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_display.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayDisplayNode.hx)
+
+### Array Distinct
+Returns the Distinct and Duplicated items of the given array.
+
+
+![Array Distinct node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayDistinctNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_distinct.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayDistinctNode.hx)
+
 ### Array Dynamic
 Stores the given array as a variable.
 
@@ -94,6 +126,14 @@ Stores the given array as a variable.
 ![Array Dynamic node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayNode.hx)
+
+### Array Filter
+Returns the length of the given array.
+
+
+![Array Filter node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayFilterNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_filter.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayFilterNode.hx)
 
 ### Array Float
 Stores an array of float elements as a variable.
@@ -118,6 +158,14 @@ Returns the next value to be retrieve by looping the array.
 ![Array Get Next node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetNextNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get_next.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetNextNode.hx)
+
+### Array Get Previous/Next
+Returns the previous or next value to be retrieve by looping the array according to the boolean condition.
+
+
+![Array Get Previous/Next node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/array/LNArrayGetPreviousNextNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_get_PreviousNext.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayGetPreviousNextNode.hx)
 
 ### Array Index
 Returns the array index of the given value.
@@ -602,6 +650,14 @@ Mathematical operations on vectors.
 ![Vector Math node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMathNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_vector_math.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorMathNode.hx)
+
+### Vector Move Towards
+Add a constant value to the given vector until it reach the target vector.
+
+
+![Vector Move Towards node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorMoveTowardsNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_vector_move_towards.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorMoveTowardsNode.hx)
 
 ### World to Screen Space
 Transforms the given world coordinates into screen coordinates.

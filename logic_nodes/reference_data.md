@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.2**.*
+*This reference was built for **Armory 2023.3**.*
 
 ---
 ## Node Categories
@@ -53,6 +53,14 @@ Returns the active camera.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ActiveCameraNode.hx)
 
+### Get Camera Aspect
+Returns the aspect of the given camera.
+
+
+![Get Camera Aspect node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraAspectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_aspect.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraAspectNode.hx)
+
 ### Get Camera FOV
 Returns the field of view (FOV) of the given camera.
 
@@ -64,6 +72,14 @@ Returns the field of view (FOV) of the given camera.
 ![Get Camera FOV node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraFovNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraFovNode.hx)
+
+### Get Camera Ortho Scale
+Returns the scale of the given camera.
+
+
+![Get Camera Ortho Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraScaleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraScaleNode.hx)
 
 ### Get Camera Start End
 Returns the Start & End of the given camera.
@@ -77,6 +93,14 @@ Returns the Start & End of the given camera.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_start_end.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraStartEndNode.hx)
 
+### Get Camera Type
+Returns the camera Type: 0 : Perspective 1 : Ortographic .
+
+
+![Get Camera Type node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNGetCameraTypeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_get_camera_type.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetCameraTypeNode.hx)
+
 ### Set Camera Active
 Sets the active camera.
 
@@ -88,6 +112,14 @@ Sets the active camera.
 ![Set Camera Active node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraNode.hx)
+
+### Set Camera Aspect
+Sets the aspect of the given camera.
+
+
+![Set Camera Aspect node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraAspectNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_aspect.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraAspectNode.hx)
 
 ### Set Camera FOV
 Sets the field of view (FOV) of the given camera.
@@ -101,6 +133,14 @@ Sets the field of view (FOV) of the given camera.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_fov.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraFovNode.hx)
 
+### Set Camera Ortho Scale
+Sets the aspect of the given camera.
+
+
+![Set Camera Ortho Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraScaleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraScaleNode.hx)
+
 ### Set Camera Start End
 Sets the Start & End of the given camera.
 
@@ -112,6 +152,14 @@ Sets the Start & End of the given camera.
 ![Set Camera Start End node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraStartEndNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_start_end.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraStartEndNode.hx)
+
+### Set Camera Type
+Sets the camera type.
+
+
+![Set Camera Type node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/camera/LNSetCameraTypeNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/camera/LN_set_camera_type.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetCameraTypeNode.hx)
 
 ## Material
 ### Get Object Material
