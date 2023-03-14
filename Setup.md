@@ -111,7 +111,7 @@ You can check the install dir by running `which code` or `whereis code` in the t
 
 **6. Finally, to make sure the *Kha Extension Pack* uses the correct versions of Haxe, Kha and Krom:**
 
-   1. Open the command palette by pressing F1.
+   1. In VS Code, open the command palette by pressing <kbd>F1</kbd>.
 
    2. Then type `Preferences: Open User Settings (JSON)` and click on the option with that label.
 
