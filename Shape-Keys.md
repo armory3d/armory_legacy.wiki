@@ -3,6 +3,7 @@
 ## Enabling Shape Keys
 
 To enable shape keys export in Armory, set the `Shape Key` option in the Armory render path settings to `On`. Shape keys will not be exported if this option is set to `Off`
+![](https://postimg.cc/d7GmmzyZ)
 
 ## Shape key usage
 
