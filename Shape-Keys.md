@@ -3,8 +3,9 @@
 ## Enabling Shape Keys
 
 To enable shape keys export in Armory, set the `Shape Key` option in the Armory render path settings to `On`. Shape keys will not be exported if this option is set to `Off`
-![](https://postimg.cc/d7GmmzyZ)
+![https://i.postimg.cc/cJb9ZW1h/shapekey.png](https://i.postimg.cc/cJb9ZW1h/shapekey.png)
 
+An introductory video into shape keys for Armory 3D [Using shape keys in Armory 3D](https://youtu.be/N0E-WMIHsrI)
 ## Shape key usage
 
 Armory supports a maximum of 32 shape keys per object. Currently only `Relative` shape keys are supported. Individual shape keys can be muted in Blender. Muted shape keys are not exported. Shape keys can also be used with displacement and skinning.
