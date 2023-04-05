@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.3**.*
+*This reference was built for **Armory 2023.4**.*
 
 ---
 ## Node Categories
@@ -892,6 +892,14 @@ Calls the given static Haxe function and optionally passes arguments to it.
 - `Result`: the result of the function.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_call_haxe_static.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CallHaxeStaticNode.hx)
+
+### Clear Console
+Clears the system console.
+
+
+![Clear Console node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/native/LNClearConsoleNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/native/LN_clear_console.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClearConsoleNode.hx)
 
 ### Detect Mobile Browser
 Determines the mobile browser or not (works only for web browsers).

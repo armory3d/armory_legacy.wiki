@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.3**.*
+*This reference was built for **Armory 2023.4**.*
 
 ---
 ## Node Categories
@@ -739,6 +739,34 @@ Casts a convex rigid body and get the closest hit point. Also called Convex Swee
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_convex_cast.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PhysicsConvexCastNode.hx)
 
+### Convex Cast On
+Casts a convex rigid body and get the closest hit point. Also called Convex Sweep Test.
+
+**See also:**
+
+- *[`Mask`](#mask)*
+
+
+![Convex Cast On node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNPhysicsConvexCastOnNode.jpg)
+
+**Inputs:**
+
+- `In`: Input trigger
+- `Convex RB`: A convex Rigid Body object to be used for the sweep test.
+- `From`: The initial location of the convex object.
+- `To`: The final location of the convex object.
+- `Rotation`: Rotation of the Convex RB during sweep test.
+- `Mask`: A bit mask value to specify which objects are considered
+
+**Outputs:**
+
+- `Out`: Output after hit
+- `Hit Position`: The hit position in world coordinates
+- `Convex Position`: Position of the convex RB at the time of collision.
+- `Normal`: The surface normal of the hit position relative to the world.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_convex_cast_on.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/PhysicsConvexCastOnNode.hx)
+
 ### Get RB Contacts
 Returns an array with all objects that are colliding with the given object.
 
@@ -927,6 +955,32 @@ Casts a physics ray and returns the first object that is hit by this ray.
 - `Normal`: the surface normal of the hit position relative to the world
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_ray_cast.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CastPhysicsRayNode.hx)
+
+### Ray Cast On
+Casts a physics ray and returns the first object that is hit by this ray.
+
+**See also:**
+
+- *[`Mask`](#mask)*
+
+
+![Ray Cast On node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/physics/LNCastPhysicsRayOnNode.jpg)
+
+**Inputs:**
+
+- `In`: Input trigger
+- `From`: the location from where to start the ray, in world coordinates
+- `To`: the target location of the ray, in world coordinates
+- `Mask`: a bit mask value to specify which objects are considered
+
+**Outputs:**
+
+- `Out`: Output after hit
+- `RB`: the object that was hit
+- `Hit`: the hit position in world coordinates
+- `Normal`: the surface normal of the hit position relative to the world
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/physics/LN_ray_cast_on.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CastPhysicsRayOnNode.hx)
 
 ### Remove RB
 Removes the rigid body from the given object.
