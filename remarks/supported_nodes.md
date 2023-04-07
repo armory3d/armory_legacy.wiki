@@ -18,6 +18,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Emission | `EMISSION` | ✔ | |
 | Glass BSDF | `BSDF_GLASS` | 🔵 | |
 | Holdout | `HOLDOUT` | ❌ | |
+| Toon BSDF | `BSDF_TOON` | ❌ | |
 | Translucent BSDF | `BSDF_TRANSLUCENT` | 🔵 | |
 | Transparent BSDF | `BSDF_TRANSPARENT` | ✔ | |
 | Velvet BSDF | `BSDF_VELVET` | 🔵 | |
