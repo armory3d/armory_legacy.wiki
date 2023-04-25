@@ -1,11 +1,11 @@
 # Supported Nodes
 
-While the plan is to support all of the nodes, not all of them work yet. Currently Armory implements the following ones.
+While the goal is to support all of Blender's material nodes, not all of them are supported in Armory. The current state of support is indicated in below tables.
 
-> *The following tables are not yet complete, please look at [blender/arm/material/cycles_nodes](https://github.com/armory3d/armory/tree/master/blender/arm/material/cycles_nodes) for detailed information.*
+> *For further in-depth information about Armory's shader node support, please consult [`blender/arm/material/node_meta.py`](https://github.com/armory3d/armory/blob/main/blender/arm/material/node_meta.py) as well as the node parsing functions referenced in that module.*
 
 **Legend**:
-✔ Full support 🔵 Not fully implemented ❌ Not supported/Will not be supported
+✔ Full support 🔵 Not fully implemented ❌ Not supported / will not be supported
 
 ### Shader
 | Node name | Blender Identifier | Supported | Additional information |
@@ -19,6 +19,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Glass BSDF | `BSDF_GLASS` | 🔵 | |
 | Holdout | `HOLDOUT` | ❌ | |
 | Toon BSDF | `BSDF_TOON` | ❌ | |
+| Anisotropic BSDF | `BSDF_ANISOTROPIC` | ❌ | Equivalent to Glossy BSDF |
 | Translucent BSDF | `BSDF_TRANSLUCENT` | 🔵 | |
 | Transparent BSDF | `BSDF_TRANSPARENT` | ✔ | |
 | Velvet BSDF | `BSDF_VELVET` | 🔵 | |
@@ -36,6 +37,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Camera Data | `CAMERA` | ✔ | |
 | Fresnel | `FRESNEL` | ✔ | |
 | Geometry | `NEW_GEOMETRY` | 🔵 | All outputs supported except for `Pointiness` and `Random Per Island` |
+| Hair Info| `HAIR_INFO` | ❌ | Using default output values |
 | Layer Weight | `LAYER_WEIGHT` | ✔ | |
 | Light Path | `LIGHT_PATH` | ❌ | Using preconfigured values (no raytracing) |
 | Object Info | `OBJECT_INFO` | 🔵 | All outputs supported except for `Color` |
@@ -47,6 +49,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Value | `VALUE` | ✔ | |
 | Vertex Color | `VERTEX_COLOR` | ✔ | |
 | Volume Info | `VOLUME_INFO` | ❌ | |
+| Wireframe | `WIREFRAME` | ❌ | |
 
 ### Output
 | Node name | Blender Identifier | Supported | Additional information |
@@ -81,6 +84,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Bright Contrast | `BRIGHTCONTRAST` | ✔ | |
 | Gamma | `GAMMA` | ✔ | |
 | Hue/Saturation | `HUE_SAT ` | ✔ | |
+| Light Falloff | `LIGHT_FALLOFF` | 🔵 | Follows Eevee's incomplete implementation of the node |
 | Invert | `INVERT` | ✔ | |
 | MixRGB | `MIX_RGB` | 🔵 | Some blend types default to `Mix` |
 | RGB Curves | `CURVE_RGB` | 🔵 | |
@@ -96,6 +100,7 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Magic Texture | `TEX_MAGIC` | 🔵 | |
 | Musgrave Texture | `TEX_MUSGRAVE` | 🔵 | |
 | Noise Texture | `TEX_NOISE` | ✔ | |
+| Point Density | `TEX_POINTDENSITY` | ❌ | |
 | Sky Texture | `TEX_SKY` | 🔵 | World shader only. Supported sky models: `Hosek/Wilkie` and `Nishita`. `Preetham` will use `Hosek/Wilkie` . |
 | Voronoi Texture | `TEX_VORONOI` | 🔵 | |
 | Wave Texture | `TEX_WAVE` | 🔵 | |
@@ -108,7 +113,9 @@ While the plan is to support all of the nodes, not all of them work yet. Current
 | Normal | `NORMAL` | ✔ | |
 | Normal Map| `NORMAL_MAP` | ✔ | |
 | Mapping | `MAPPING` | 🔵 | 'Normal' mapping type is not supported yet |
-| Vector Curves| `CURVE_VEC` | ✔ | |
+| Vector Curves | `CURVE_VEC` | ✔ | |
+| Vector Rotate | `VECTOR_ROTATE` | ✔ | |
+| Vector Transform | `VECT_TRANSFORM` | ❌ | |
 
 ## Armory material nodes
 
