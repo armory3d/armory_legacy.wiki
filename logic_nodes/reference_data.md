@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
-*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
+*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.4**.*
+*This reference was built for **Armory 2023.5**.*
 
 ---
 ## Node Categories
@@ -25,6 +25,7 @@
   - [Physics](https://github.com/armory3d/armory/wiki/reference_motion#physics)
 - **Values**
   - [Array](https://github.com/armory3d/armory/wiki/reference_values#array)
+  - [Map](https://github.com/armory3d/armory/wiki/reference_values#map)
   - [Math](https://github.com/armory3d/armory/wiki/reference_values#math)
   - [Random](https://github.com/armory3d/armory/wiki/reference_values#random)
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
@@ -667,13 +668,15 @@ Sets the active scene.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/scene/LN_set_scene_active.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetSceneNode.hx)
 
 ### Spawn Collection
-Spawns a new instance of the selected collection. Each spawned instance has an empty owner object to control the instance as a whole (like Blender uses it for collection instances).
+Spawns a new instance of the selected `collection` from the given `scene`. If the `scene` is empty or null, the current active scene is used. Each spawned instance has an empty owner object to control the instance as a whole (like Blender uses it for collection instances).
 
 
 ![Spawn Collection node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/scene/LNSpawnCollectionNode.jpg)
 
 **Inputs:**
 
+- `Scene`: Scene in which the collection belongs.
+- `Collection`: Collection to be spawned.
 - `In`: activates the node.
 - `Transform`: the transformation of the instance that should be spawned. Please note that the collection's instance offset is also taken into account.
 

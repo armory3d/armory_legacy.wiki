@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Sound* nodes
-*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
+*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.4**.*
+*This reference was built for **Armory 2023.5**.*
 
 ---
 ## Node Categories
@@ -25,6 +25,7 @@
   - [Physics](https://github.com/armory3d/armory/wiki/reference_motion#physics)
 - **Values**
   - [Array](https://github.com/armory3d/armory/wiki/reference_values#array)
+  - [Map](https://github.com/armory3d/armory/wiki/reference_values#map)
   - [Math](https://github.com/armory3d/armory/wiki/reference_values#math)
   - [Random](https://github.com/armory3d/armory/wiki/reference_values#random)
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)

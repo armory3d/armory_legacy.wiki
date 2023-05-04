@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
-*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
+*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.4**.*
+*This reference was built for **Armory 2023.5**.*
 
 ---
 ## Node Categories
@@ -25,6 +25,7 @@
   - [Physics](https://github.com/armory3d/armory/wiki/reference_motion#physics)
 - **Values**
   - [Array](https://github.com/armory3d/armory/wiki/reference_values#array)
+  - [Map](https://github.com/armory3d/armory/wiki/reference_values#map)
   - [Math](https://github.com/armory3d/armory/wiki/reference_values#math)
   - [Random](https://github.com/armory3d/armory/wiki/reference_values#random)
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
@@ -776,6 +777,14 @@ Returns the lens texture settings.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_get_lenstexture_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LenstextureGetNode.hx)
 
+### Get Letterbox Settings
+Returns the letterbox post-processing settings.
+
+
+![Get Letterbox Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/postprocess/LNLetterboxGetNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_get_letterbox_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LetterboxGetNode.hx)
+
 ### Get SSAO Settings
 Returns the SSAO post-processing settings.
 
@@ -823,6 +832,14 @@ Set the lens texture settings.
 ![Set Lenstexture node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/postprocess/LNLenstextureSetNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_lenstexture_set.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LenstextureSetNode.hx)
+
+### Set Letterbox Settings
+Set the letterbox post-processing settings.
+
+
+![Set Letterbox Settings node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/postprocess/LNLetterboxSetNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/postprocess/LN_set_letterbox_settings.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/LetterboxSetNode.hx)
 
 ### Set SSAO Settings
 Set the SSAO post-processing settings.

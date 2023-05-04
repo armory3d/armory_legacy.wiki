@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
-*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/master/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/master/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
+*This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.4**.*
+*This reference was built for **Armory 2023.5**.*
 
 ---
 ## Node Categories
@@ -25,6 +25,7 @@
   - [Physics](https://github.com/armory3d/armory/wiki/reference_motion#physics)
 - ***Values***
   - [Array](https://github.com/armory3d/armory/wiki/reference_values#array)
+  - [Map](https://github.com/armory3d/armory/wiki/reference_values#map)
   - [Math](https://github.com/armory3d/armory/wiki/reference_values#math)
   - [Random](https://github.com/armory3d/armory/wiki/reference_values#random)
   - [String](https://github.com/armory3d/armory/wiki/reference_values#string)
@@ -343,6 +344,63 @@ Stores an array of vector elements as a variable.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/array/LN_array_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ArrayVectorNode.hx)
 
+## Map
+### Clear Map
+Clear Map
+
+
+![Clear Map node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNClearMapNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_clear_map.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ClearMapNode.hx)
+
+### Create Map
+Create Map
+
+
+![Create Map node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNCreateMapNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_create_map.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CreateMapNode.hx)
+
+### Get Map Value
+Get Map Value
+
+
+![Get Map Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNGetMapValueNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_get_map_value.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetMapValueNode.hx)
+
+### Map Key Exists
+Map Key Exists
+
+
+![Map Key Exists node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNMapKeyExistsNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_map_key_exists.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MapKeyExistsNode.hx)
+
+### Map Loop
+Map Loop
+
+
+![Map Loop node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNMapLoopNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_map_loop.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MapLoopNode.hx)
+
+### Remove Map Key
+Remove Map Key
+
+
+![Remove Map Key node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNRemoveMapKeyNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_remove_map_key.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RemoveMapKeyNode.hx)
+
+### Set Map Value
+Set Map Value
+
+
+![Set Map Value node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/map/LNSetMapValueNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/map/LN_set_map_value.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetMapValueNode.hx)
+
 ## Math
 ### Bitwise Math
 Perform bitwise math on integer values.
@@ -636,10 +694,14 @@ Tween a vector value.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_tween_vector.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/TweenVectorNode.hx)
 
 ### Vector Clamp
-Keeps the vector value inside the given range.
+Clamp the vector's value inside the given range and return the result as a new vector.
 
 
 ![Vector Clamp node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNVectorClampToSizeNode.jpg)
+
+**Options:**
+
+- `Clamping Mode`: Whether to clamp the length of the vector or the value of each individual component.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_vector_clamp.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/VectorClampToSizeNode.hx)
 
