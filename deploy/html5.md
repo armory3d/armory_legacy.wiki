@@ -78,18 +78,11 @@ If you have changed your port value than enter `localhost:%PORT_NUMBER%` instead
 
 ## Debug on mobile devices
 
-### Chrome
+You can debug an application running in the browser on your mobile device using devtools on your host machine.
 
-1. Connect your device via [USB debugging](https://developer.chrome.com/docs/devtools/remote-debugging/)  
-2. Open `chrome://inspect/#devices` in chrome on your host machine
+1. Connect your device via USB debugging ([chrome](https://developer.chrome.com/docs/devtools/remote-debugging/), [firefox](https://developer.mozilla.org/en-US/docs/Tools/about:debugging))
+2. Open the device inspect menu on your host computer ([chrome](chrome://inspect/#devices), [firefox](about:debugging))
 3. Configure port fowarding: `8040` → `localhost:8040`
 4. Press **Play** in blender/armory to start the project on your host machine 
 5. Open http://localhost:8040/build_[projectname]/debug/html5/ on your mobile device
 
-### Firefox
-
-1. Connect your device via [USB debugging](https://developer.mozilla.org/en-US/docs/Tools/about:debugging)  
-2. Open `about:debugging` in firefox on your host machine
-3. Configure port fowarding: `8040` → `localhost:8040`
-4. Press **Play** in blender/armory to start the project on your host machine 
-5. Open http://localhost:8040/build_[projectname]/debug/html5/ on your mobile device
