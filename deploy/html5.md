@@ -86,3 +86,34 @@ You can debug an application running in the browser on your mobile device using 
 4. Press **Play** in blender/armory to start the project on your host machine 
 5. Open http://localhost:8040/build_[projectname]/debug/html5/ on your mobile device
 
+## Custom browser player launch options
+
+By default armory launches the default browser set by your operating system when the **Play** command ist run.
+You can override this behaviour be setting a custtom launch command using the `ARMORY_PLAY_HTML5` envrionment variable.
+The string value of this variable is a template which gets tranformed using the following parameters:
+- `host` The hostname of the webserver providing the application (default=localhost)
+- `port` The port of the webserver (default=8040)
+- `width` The width of the application window
+- `height` The height of the application window
+- `url` The full url used to launch
+- `path` The path part of the url
+- `dir` The build directory
+- `browser` The name of the default browser
+
+Set the default launch command:
+```sh
+export ARMORY_PLAY_HTML5='$BROWSER $url'
+export ARMORY_PLAY_HTML5='$BROWSER http://$host:$port/$path'
+export ARMORY_PLAY_HTML5='$BROWSER http://$host:$port/$dir/debug/html5'
+```
+
+Launch chrome in application mode and open the devtools:
+```sh
+export ARMORY_PLAY_HTML5='chrome --app=$url --new-window --window-size=$width,$height --auto-open-devtools-for-tabs'
+```
+List of chrome command line switched: https://peter.sh/experiments/chromium-command-line-switches/
+
+Launch fireforx in new window and open devtools
+```sh
+export ARMORY_PLAY_HTML5='firefox --new-window --window-size $width $height $url --devtools'
+```
