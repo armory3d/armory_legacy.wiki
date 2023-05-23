@@ -76,7 +76,7 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Shader to RGB | `SHADERTORGB` | ❌ | |
 | Vector Math | `VECT_MATH` | ✔ | Modulo operator behaves differently in Blender/Armory with negative numbers |
 | Wavelength | `WAVELENGTH` | ✔ | |
-| Map Range | `MAP_RANGE` | 🔵 | Only supports `Float` data type, no support for `Clamp` option |
+| Map Range | `MAP_RANGE` | 🔵 | Only supports `Float` data type |
 
 ### Color
 | Node name | Blender Identifier | Supported | Additional information |
