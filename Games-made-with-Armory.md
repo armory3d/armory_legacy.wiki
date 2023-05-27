@@ -40,6 +40,9 @@
       <li>
         <a href="#obstacle-roads">Obstacle Roads!</a>
       </li>
+      <li>
+        <a href="#open-race-game">Open Race Game</a>
+      </li>
     </ul>
   </li>
   <li>
@@ -145,6 +148,12 @@
   <img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="256" alt="Obstacle Roads! Screenshot" />
   <p><b>Author:</b> <i>GA Development</i></p>
   <p><b>Link:</b> <a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></p>
+</blockquote>
+<blockquote>
+  <h3>Open Race Game</h3>
+  <img src="https://img.itch.zone/aW1nLzExOTEyMTkxLmpwZw==/315x250%23c/jKOCtP.jpg" width="256" alt="Open Race Game Screenshot" />
+  <p><b>Author:</b> <i>QuantumCoderQC</i></p>
+  <p><b>Link:</b> <a href="https://quantumcoderqc.itch.io/armory3d-open-race-game">itch.io</a></p>
 </blockquote>
 <h2 id="community-game-jam-entries">Community game jam entries</h2>
 <!-- Community game jam entries -->
