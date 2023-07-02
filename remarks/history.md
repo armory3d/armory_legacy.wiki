@@ -40,3 +40,5 @@
  - 2021 / June - Armory 2021.06 is released with Blender 2.9 support
 
  - 2022 / September - Armory 2022.09 is released with Blender 3.3 support
+
+ - 2023 / June - Armory 2023.07 is released with Blender 3.6 support
