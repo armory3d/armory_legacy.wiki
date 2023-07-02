@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Data* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.5**.*
+*This reference was built for **Armory 2023.7**.*
 
 ---
 ## Node Categories
@@ -543,6 +543,13 @@ Sets whether the given object is visible.
 
 
 ![Set Object Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/object/LNSetVisibleNode.jpg)
+
+**Inputs:**
+
+- `Object`: Object whose property to be set.
+- `Visible`: Visibility.
+- `Children`: Set the visibility of the children too. Visibility is set only to the immediate children.
+- `Recursive`: If enabled, visibility of all the children in the tree is set. Ignored if `Children` is disabled.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/object/LN_set_object_visible.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetVisibleNode.hx)
 
