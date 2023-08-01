@@ -106,7 +106,7 @@ It is possible to retrieve additional light and scene data via [uniforms](https:
 | `_cameraLook` | `vec3` | Normalized look vector of the active camera in world coordinates |
 | `_cameraUp` | `vec3` | Normalized up vector of the active camera in world coordinates |
 | `_cameraRight` | `vec3` | Normalized right vector of the active camera in world coordinates |
-| `_fieldOfView` | `vec3` | Field of view of the active camera |
+| `_fieldOfView` | `float` | Field of view of the active camera |
 | `_viewMatrix` | `mat4` | View matrix of the active camera |
 | `_transposeViewMatrix` | `mat4` | View matrix of the active camera with rows and columns 0-2 (3x3) transposed |
 | `_projectionMatrix` | `mat4` | Projection matrix of the active camera |
