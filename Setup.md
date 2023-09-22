@@ -123,7 +123,7 @@ You can check the install dir by running `which code` or `whereis code` in the t
       "kha.khaPath": "<ArmorySDK>/Kha",
       "krom.kromPath": "<ArmorySDK>/Krom"
       ```
-      Replace `<ArmorySDK>` with your SDK path and `<OS>` with the folder in `<ArmorySDK>/Kha/Tools` that matches your operating system. On Windows, you need to append `.exe` to the path.
+      Replace `<ArmorySDK>` with your SDK path and `<OS>` with the folder in `<ArmorySDK>/Kha/Tools` that matches your operating system. On Windows, you need to append `.exe` to the `haxe.executable` path.
 
       Save the file after adding and modifying these lines and you're good to go!
 
