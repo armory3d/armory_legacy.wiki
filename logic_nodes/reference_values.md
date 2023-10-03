@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Values* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.7**.*
+*This reference was built for **Armory 2023.10**.*
 
 ---
 ## Node Categories
@@ -510,6 +510,14 @@ Mathematical operations on values.
 ![Math Expression node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathExpressionNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_math_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MathExpressionNode.hx)
+
+### Math Term
+Formula for symbolic Math
+
+
+![Math Term node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/math/LNMathTermNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/math/LN_math_term.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/MathTermNode.hx)
 
 ### Matrix Math
 Multiplies matrices.
