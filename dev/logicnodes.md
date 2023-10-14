@@ -63,13 +63,31 @@ import arm.nodes_logic
 
 # Extend from ArmLogicTreeNode so that the node is recognized as a logic node
 class TestNode(ArmLogicTreeNode):
-    """Test node"""
+    """Here you can write a detailed description of the node.
+    You can even use Markdown syntax here.
+
+    If the node is not part of a custom node library but part of Armory's standard nodes,
+    this docstring comment is displayed in the node reference manual.
+
+    There are special "@" attributes to highlight certain node properties in the reference:
+
+    @input Input Socket Name: Description of the input socket with the name "Input Socket Name"
+    @output Output Socket Name: Description of the output socket with the name "Output Socket Name"
+    @option Option Name: Description of a node option/setting with the name "Option Name"
+    @see Link or reference to additional resources about this node
+    @seeNode Node Label (automatically links to the node with the given node label)
+
+    You can use multiple "@" attributes for the same attribute type, e.g. multiple "@input"s for multiple sockets.
+    """
     bl_idname = 'LNTestNode'
+
+    # The node's label that's displayed in the node header and in the "Add Node" menu
     bl_label = 'Test'
 
-    # Use this as a tooltip in the add node menu.
-    # If `bl_description` does not exist, the docstring of this node is used instead.
-    bl_description = 'This is a test node'
+    # The tooltip of node node in the "Add Node" menu.
+    # If `bl_description` does not exist, the docstring of this node (see above) is automatically used instead.
+    # If the docstring is long and detailed, it might be useful to manually set a shorter description here.
+    bl_description = 'Short description of this node'
 
     # The category in which this node is listed in the user interface
     arm_category = 'Custom Nodes'
