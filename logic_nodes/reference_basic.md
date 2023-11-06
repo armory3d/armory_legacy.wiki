@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Basic* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.10**.*
+*This reference was built for **Armory 2023.11**.*
 
 ---
 ## Node Categories
@@ -346,6 +346,22 @@ Upon activation through the `In` input, this node checks whether the given value
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_value_changed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/ValueChangedNode.hx)
 
+### Wait for All Inputs
+Activate the output when all inputs have been activated at least once since the node's initialization. Use This node for parallel flows. Inputs don't need to be active at the same point in time.
+
+
+![Wait for All Inputs node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/logic/LNWaitForNode.jpg)
+
+**Inputs:**
+
+- `Input[0-n]`: list of inputs to be activated
+
+**Outputs:**
+
+- `Output`: output triggered when all inputs are activated
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/logic/LN_wait_for.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/WaitForNode.hx)
+
 ### While True
 Loops while the condition is `true`.
 
@@ -397,6 +413,14 @@ Activates the output on the first frame of execution of the logic tree.
 ![On Init node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnInitNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_init.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnInitNode.hx)
+
+### On Remove
+Activates the output when logic tree is removed
+
+
+![On Remove node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/event/LNOnRemoveNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/event/LN_on_remove.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/OnRemoveNode.hx)
 
 ### On Render2D
 Registers a 2D rendering callback to activate its output on each frame after the frame has been drawn and other non-2D render callbacks have been executed.

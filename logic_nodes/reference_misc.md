@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Misc* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.10**.*
+*This reference was built for **Armory 2023.11**.*
 
 ---
 ## Node Categories
@@ -152,6 +152,31 @@ Output for a node group.
 ![Group Output Node node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNGroupOutputsNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_group_output.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GroupOutputsNode.hx)
+
+### Regular Expression
+The first argument is a string with a regular expression pattern, the second one is a string with flags.
+
+
+![Regular Expression node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/miscellaneous/LNRegularExpressionNode.jpg)
+
+**Inputs:**
+
+- `RegExp Pattern`: regular expression patterns such as
+
+  . any character * repeat zero-or-more + repeat one-or-more ? optional zero-or-one [A-Z0-9] character ranges [^ ] character not-in-range (...) parenthesis to match groups of characters ^ beginning of the string (beginning of a line in multiline matching mode) $ end of the string (end of a line in multiline matching mode) | "OR" statement.
+- `RegExp Flags`: possible flags are the following
+
+  i case insensitive matching g global replace or split, see below m multiline matching, ^ and $ represent the beginning and end of a line s the dot . will also match newlines (not supported by C# and JavaScript versions before ES2018) u use UTF-8 matching (Neko and C++ targets only)
+- `String`: String to match, split or replace
+- `Replace`: String to use when replace
+
+**Outputs:**
+
+- `Matched`: array containing list of matched patterns
+- `Split`: array string of string splits using the pattern
+- `Replace`: new string with the pattern replaced
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/miscellaneous/LN_regular_expression.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/RegularExpressionNode.hx)
 
 ### Set Debug Console Settings
 Sets the debug console settings.

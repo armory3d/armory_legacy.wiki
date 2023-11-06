@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Motion* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.10**.*
+*This reference was built for **Armory 2023.11**.*
 
 ---
 ## Node Categories
@@ -115,6 +115,14 @@ Returns the information about the current tilesheet of the given object.
 
 
 ![Get Tilesheet State node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNGetTilesheetStateNode.jpg)
+
+**Outputs:**
+
+- `Active Tilesheet`: Current active tilesheet.
+- `Active Action`: Current action in the tilesheet.
+- `Frame`: Frame offset with 0 as the first frame of the active action.
+- `Absolute Frame`: Absolute frame index in this tilesheet.
+- `Is Paused`: Tilesheet action paused.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_get_tilesheet_state.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/GetTilesheetStateNode.hx)
 
@@ -232,6 +240,14 @@ Sets the current action playback speed of the given object.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_action_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetActionSpeedNode.hx)
 
+### Set Active Tilesheet
+Set the active tilesheet.
+
+
+![Set Active Tilesheet node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetActiveTilesheetNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_active_tilesheet.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetActiveTilesheetNode.hx)
+
 ### Set Bone FK IK Only
 Set particular bone to be animated by Forward kinematics or Inverse kinematics only. All other animations will be ignored
 
@@ -256,6 +272,18 @@ Sets the speed of the given particle source.
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_particle_speed.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetParticleSpeedNode.hx)
 
+### Set Tilesheet Frame
+Set the frame of the current tilesheet action.
+
+
+![Set Tilesheet Frame node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/animation/LNSetTilesheetFrameNode.jpg)
+
+**Inputs:**
+
+- `Frame`: Frame offset to set with 0 as the first frame of the active action.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_tilesheet_frame.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTilesheetFrameNode.hx)
+
 ### Set Tilesheet Paused
 Sets the tilesheet paused state of the given object.
 
@@ -265,6 +293,20 @@ Sets the tilesheet paused state of the given object.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/animation/LN_set_tilesheet_paused.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetTilesheetPausedNode.hx)
 
 ## Navmesh
+### Crowd Go to Location
+Makes a NavCrowd agent go to location.
+
+
+![Crowd Go to Location node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/navmesh/LNCrowdGoToLocationNode.jpg)
+
+**Inputs:**
+
+- `In`: Start navigation.
+- `Object`: The object to navigate. Object must have `NavCrowd` trait applied.
+- `Location`: Closest point on the navmesh to navigate to.
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/navmesh/LN_crowd_go_to_location.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CrowdGoToLocationNode.hx)
+
 ### Get Agent Data
 Gets the speed and turn duration of the agent
 

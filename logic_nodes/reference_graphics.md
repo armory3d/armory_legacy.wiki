@@ -1,7 +1,7 @@
 # Logic Nodes Reference: *Graphics* nodes
 *This reference was generated automatically. Please do not edit the page directly, instead change the docstrings of the nodes in their [Python files](https://github.com/armory3d/armory/tree/main/blender/arm/logicnode) or the [generator script](https://github.com/armory3d/armory_tools/blob/main/mkdocs/make_node_reference.py) and [open a pull request](https://github.com/armory3d/armory/wiki/contribute#creating-a-pull-request). Thank you for contributing!*
 
-*This reference was built for **Armory 2023.10**.*
+*This reference was built for **Armory 2023.11**.*
 
 ---
 ## Node Categories
@@ -657,7 +657,7 @@ Sets the text color of the given UI element.
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/deprecated/LN_set_canvas_text_color.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/CanvasSetTextColorNode.hx)
 
 ### Set Canvas Visible
-Sets whether the given UI element is visibile.
+Sets whether the given UI element is visible.
 
 
 ![Set Canvas Visible node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNCanvasSetVisibleNode.jpg)
@@ -679,6 +679,16 @@ Sets the scale of the entire UI Canvas.
 ![Set Global Canvas Scale node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNSetGlobalCanvasScaleNode.jpg)
 
 **Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_global_canvas_scale.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetGlobalCanvasScaleNode.hx)
+
+### Set Global Canvas Visibility
+Set whether the active canvas is visible.
+
+Note that elements of invisible canvases are not rendered and computed, so it is not possible to interact with those elements on the screen
+
+
+![Set Global Canvas Visibility node](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/canvas/LNSetGlobalCanvasVisibilityNode.jpg)
+
+**Sources:** [Python](https://github.com/armory3d/armory/blob/main/blender/arm/logicnode/canvas/LN_set_global_canvas_visibility.py) | [Haxe](https://github.com/armory3d/armory/blob/main/Sources/armory/logicnode/SetGlobalCanvasVisibilityNode.hx)
 
 ## Postprocess
 ### Colorgrading Get Global
