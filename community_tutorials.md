@@ -6,7 +6,11 @@
 
 ## [Armory 3D Community Channel](https://www.youtube.com/@armory.3d)
 
- [![](http://i3.ytimg.com/vi/tizOdOpXE6E/hqdefault.jpg)](https://www.youtube.com/@armory.3d "") 
+[![](http://i3.ytimg.com/vi/tizOdOpXE6E/hqdefault.jpg)](https://www.youtube.com/@armory.3d "")
+
+## [SIMPLE CUBE](https://www.youtube.com/@_SIMPLECUBE_)
+
+[![](http://i3.ytimg.com/vi/PwIXcFC-orM/hqdefault.jpg)](https://www.youtube.com/@_SIMPLECUBE_ "")
 
 ## [ArmoryBlender](https://www.youtube.com/channel/UC3NhbIAFWseatqDP24wInJg)
 
@@ -37,6 +41,12 @@
 | Beginner Game Development with Armory3D |
 | --- |
 | [![](https://i3.ytimg.com/vi/b39aC6vN2Lo/hqdefault.jpg)](https://www.youtube.com/watch?v=b39aC6vN2Lo&list=PLEji91IwVP3sNAMr2h8bLH9TokLcNxpzj "") |
+
+# Video Tutorials (Russian)
+
+## [Simple Cube Rus](https://www.youtube.com/@SimpleCubeRus)
+
+[![](http://i3.ytimg.com/vi/3aV5ImGFFP0/hqdefault.jpg)](https://www.youtube.com/@SimpleCubeRus "")
 
 # Video Tutorials (Portuguese)
 
