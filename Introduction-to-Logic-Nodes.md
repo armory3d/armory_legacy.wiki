@@ -171,7 +171,7 @@ By default, indiviual [variable nodes](#variable-sockets) have a unique identity
 
 Variable nodes share their values by linking them to the same *tree variable*. Each tree variable has a unique name, a color, and a data type that is identical to the type of the variable nodes linked to it. Variable nodes can only be linked to tree variables of the same type.
 
-Tree variables are managed in the `Tree Variables` panel of the `Armory` tab in the node editor's sidebar (default shortcut: `N`):
+Tree variables are managed in the `Tree Variables` panel of the `Armory` tab in the node editor's sidebar (default shortcut: <kbd>N</kbd>):
 
 ![Tree Variables panel](https://github.com/armory3d/armory_wiki_images/raw/master/logic_nodes/_introduction/tree_variables_panel_annotated.png)
 
