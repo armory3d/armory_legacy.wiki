@@ -7,7 +7,7 @@ The Armory engine is distributed as a Blender add-on & external SDK.
 1. **[Download](https://www.blender.org/download/lts/3-6) the latest Blender 3.6.x LTS version.**<br />
 **NOTE:** Blender 3.3 LTS and earlier versions are no longer supported and not compatible with Armory.
 
-2. **[Download](https://armory3d.org/download) and unpack the Armory SDK.**
+2. **[Download](https://armory3d.org/engine/download) and unpack the Armory SDK.**
 
    > ## **"Where should I unpack the SDK?"**
    >
