@@ -9,6 +9,8 @@ Aliasing has a big impact on the image quality. To fight it, Armory comes pre-eq
 - [Temporal AA](#taa)
 - [Super sampling](#super-sampling)
 
+### No AA compared to TAA
+
 ![](https://github.com/armory3d/armory_wiki_images/raw/master/graphics/aa/noaa_taa.jpg)
 
 ### No AA
