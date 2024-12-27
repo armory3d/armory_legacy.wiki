@@ -2,7 +2,9 @@
 
 ## Console SDK
 
-If you have access to the PS4, Xbox One or Switch console SDK, contact us to get access to the Kha backends. Due to the nature of console development, a proof that you are a registered Microsoft / Nintendo / Sony developer is required. Afterwards, the Kha console backends are provided for free.
+If you have access to the PS4/PS5, Xbox (One/S/X) or Switch console SDK, contact us to get access to the Kha backends. 
+
+Due to the nature of console development, a proof that you are a registered Microsoft / Nintendo / Sony developer is required. Afterwards, the Kha console backends are provided for free.
 
 
 ## Xbox (Universal Windows Platform)
