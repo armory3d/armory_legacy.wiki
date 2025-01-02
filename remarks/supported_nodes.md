@@ -17,14 +17,14 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Glossy BSDF | `BSDF_GLOSSY` | ✔ | |
 | Emission | `EMISSION` | ✔ | |
 | Glass BSDF | `BSDF_GLASS` | 🔵 | |
-| Holdout | `HOLDOUT` | ❌ | |
+| Holdout | `HOLDOUT` |  🔵  | |
 | Toon BSDF | `BSDF_TOON` | ❌ | |
-| Anisotropic BSDF | `BSDF_ANISOTROPIC` | ❌ | Equivalent to Glossy BSDF |
+| Anisotropic BSDF | `BSDF_ANISOTROPIC` |  🔵  | Equivalent to Glossy BSDF |
 | Translucent BSDF | `BSDF_TRANSLUCENT` | 🔵 | |
 | Transparent BSDF | `BSDF_TRANSPARENT` | ✔ | |
 | Velvet BSDF | `BSDF_VELVET` | 🔵 | |
 | Subsurface Scattering | `SUBSURFACE_SCATTERING` | 🔵 | |
-| Refraction BSDF | `BSDF_REFRACTION` | ❌ | |
+| Refraction BSDF | `BSDF_REFRACTION` |  🔵  | |
 | Specular | `EEVEE_SPECULAR` | ❌ | |
 | Principled Volume | `PRINCIPLED_VOLUME` | ❌ | |
 | Volume Absorption | `VOLUME_ABSORPTION` | ❌ | |
@@ -37,9 +37,9 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Camera Data | `CAMERA` | ✔ | |
 | Fresnel | `FRESNEL` | ✔ | |
 | Geometry | `NEW_GEOMETRY` | 🔵 | All outputs supported except for `Pointiness` and `Random Per Island` |
-| Hair Info| `HAIR_INFO` | ❌ | Using default output values |
+| Hair Info| `HAIR_INFO` |  🔵  | Using default output values |
 | Layer Weight | `LAYER_WEIGHT` | ✔ | |
-| Light Path | `LIGHT_PATH` | ❌ | Using preconfigured values (no raytracing) |
+| Light Path | `LIGHT_PATH` |  🔵  | Using preconfigured values (no raytracing) |
 | Object Info | `OBJECT_INFO` | 🔵 | All outputs supported except for `Color` |
 | Particle Info | `PARTICLE_INFO` | 🔵 | GPU Particles. All outputs supported except for `Random`, `Size` and `Angular Velocity` |
 | RGB | `RGB` | ✔ | |
@@ -49,7 +49,7 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Value | `VALUE` | ✔ | |
 | Vertex Color | `VERTEX_COLOR` | ✔ | |
 | Volume Info | `VOLUME_INFO` | ❌ | |
-| Wireframe | `WIREFRAME` | ❌ | |
+| Wireframe | `WIREFRAME` |  🔵  | |
 
 ### Output
 | Node name | Blender Identifier | Supported | Additional information |
@@ -100,7 +100,7 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Magic Texture | `TEX_MAGIC` | 🔵 | |
 | Musgrave Texture | `TEX_MUSGRAVE` | 🔵 | |
 | Noise Texture | `TEX_NOISE` | ✔ | |
-| Point Density | `TEX_POINTDENSITY` | ❌ | |
+| Point Density | `TEX_POINTDENSITY` |  🔵  | |
 | Sky Texture | `TEX_SKY` | 🔵 | World shader only. Supported sky models: `Hosek/Wilkie` and `Nishita`. `Preetham` will use `Hosek/Wilkie` . |
 | Voronoi Texture | `TEX_VORONOI` | 🔵 | |
 | Wave Texture | `TEX_WAVE` | 🔵 | |
@@ -115,7 +115,7 @@ While the goal is to support all of Blender's material nodes, not all of them ar
 | Mapping | `MAPPING` | 🔵 | 'Normal' mapping type is not supported yet |
 | Vector Curves | `CURVE_VEC` | ✔ | |
 | Vector Rotate | `VECTOR_ROTATE` | ✔ | |
-| Vector Transform | `VECT_TRANSFORM` | ❌ | |
+| Vector Transform | `VECT_TRANSFORM` |  🔵  | |
 
 ## Armory material nodes
 
