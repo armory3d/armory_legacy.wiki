@@ -36,7 +36,7 @@ Each logic node consists of two parts:
 
    **Helpful links:**
    - [Armory Haxe logic node files](https://github.com/armory3d/armory/tree/master/Sources/armory/logicnode)
-   - [Armory API documentation](https://armory3d.org/api/armory/logicnode/LogicNode.html) (out-of-date)
+   - [Armory API documentation](https://api.armory3d.org/armory/logicnode/index.html)
 
 ## Create a library
 
