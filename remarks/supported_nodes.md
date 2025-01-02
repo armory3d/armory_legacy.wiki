@@ -2,7 +2,7 @@
 
 While the goal is to support all of Blender's material nodes, not all of them are supported in Armory. The current state of support is indicated in below tables.
 
-> *For further in-depth information about Armory's shader node support, please consult [`blender/arm/material/node_meta.py`](https://github.com/armory3d/armory/blob/main/blender/arm/material/node_meta.py) as well as the node parsing functions referenced in that module.*
+> *For further in-depth information about Armory's shader node support, please consult [`blender/arm/material/node_meta.py`](https://github.com/armory3d/armory/blob/main/armory/blender/arm/material/node_meta.py) as well as the node parsing functions referenced in that module.*
 
 **Legend**:
 ✔ Full support 🔵 Not fully implemented ❌ Not supported / will not be supported
