@@ -18,7 +18,7 @@ Kha isn't just an API or a library; it is a toolset that includes a build system
 
 ### Kha Targets
 
-Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are C, with Kinc, Armorcore, WebAssembly, and HashLink (HL).
+Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are Kinc, Armorcore, WebAssembly, and HashLink (HL).
 
 #### Kinc
 
