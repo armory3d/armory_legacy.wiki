@@ -34,7 +34,7 @@ Kha isn't just an API or a library; it is a toolset that includes a build system
 
 ### Kha Targets
 
-Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are Kinc, Armorcore, WebAssembly, and HashLink (HL).
+Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are Kinc, Armorcore, Web, and HashLink (HL).
 
 #### Kinc
 
@@ -64,7 +64,7 @@ The difference between the C and HashLink targets is that they have a different 
 
 ## Armory3D
 
-[Armory](https://armory3d.org) is a [Blender](https://blender.org) plugin that allows you to create Kha games with Blender. Armory takes your blender scenes and automatically exports all of the objects to the Armory format and and structures the export as a Kha game. It builds a workflow that allows you to go instantly from Blender to your game without having to deal with an Asset import/export workflow. Everything you make in Blender can instantly go into your game.
+[Armory](https://armory3d.org) is a [Blender](https://blender.org) plugin that allows you to create Kha games with Blender. Armory takes your blender scenes and automatically exports all of the objects to the Armory format and structures the export as a Kha game. It builds a workflow that allows you to go instantly from Blender to your game without having to deal with an Asset import/export workflow. Everything you make in Blender can instantly go into your game.
 
 The Armory Blender plugin is written in Python, but includes a number of Haxe sources that are used in your game such as the code to setup Physics bodies and other interactions similar to how they behave in Blender.
 
