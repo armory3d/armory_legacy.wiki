@@ -18,7 +18,7 @@ Kha isn't just an API or a library; it is a toolset that includes a build system
 
 ### Kha Targets
 
-Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are C, with Kinc, Krom, WebAssembly, and HashLink (HL).
+Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones we are most interested in are C, with Kinc, Armorcore, WebAssembly, and HashLink (HL).
 
 #### Kinc
 
@@ -26,7 +26,7 @@ Out of Kha's many [targets](https://github.com/Kode/Kha/wiki/Features), the ones
 
 It implements the whole Kha API for native targets and can be used to publish games to Windows, Linux, MacOS, and game consoles.
 
-[Khamake](https://github.com/Kode/khamake) is used similar to CMake to generate Linux ( Makefile/Code::Blocks ), Windows ( Visual Studio ), and MacOS ( XCode ) projects that you can compile using the platform's native tools.
+[Khamake](https://github.com/Kode/khamake) is used similarly to CMake to generate Linux ( Makefile/Code::Blocks ), Windows ( Visual Studio ), and MacOS ( XCode ) projects that you can compile using the platform's native tools.
 
 #### Armorcore
 
@@ -36,7 +36,7 @@ Because Haxe can compile to Javascript *very* quickly, Armorcore allows you to b
 
 #### Web
 
-Kha can publish games for web in seconds. The performance in browsers is supposed to be about 20% slower than Armorcore, and there are some graphics features such as Tessellation that that are not supported in Web ( WebGL ).
+Kha can publish games on the web in seconds. The performance in browsers is supposed to be about 20% slower than Armorcore, and there are some graphics features such as Tessellation that are not supported in Web ( WebGL ).
 
 #### HashLink ( HL )
 
