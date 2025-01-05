@@ -4,7 +4,7 @@ Armory is built on several different technologies. Here is an overview of the di
 
 ## Haxe
 
-[Haxe](https://haxe.org) is a high level, cross-platform programming language that compiles to many other different [languages](https://haxe.org/documentation/introduction/compiler-targets.html). The targets of most importance to Armory games are the C (HL/C, see [HashLink](#hashlink--hl-) target and the JavaScript targets. Haxe is a strictly typed language that is well suited for large projects and has been used by many companies and individuals to create games and many other kinds of software.
+[Haxe](https://haxe.org) is a high level, cross-platform programming language that compiles to many other different [languages](https://haxe.org/documentation/introduction/compiler-targets.html). The targets of most importance to Armory games are the C (HL/C, see [HashLink](#hashlink--hl-)) target and the JavaScript targets. Haxe is a strictly typed language that is well suited for large projects and has been used by many companies and individuals to create games and many other kinds of software.
 
 Haxe is the primary programming language used to write most Armory games with Logic Nodes being another option for gameplay logic. C, C++, and JavaScript are also involved in different components. See [Kha Targets](#kha-targets). 
 
