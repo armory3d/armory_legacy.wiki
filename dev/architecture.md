@@ -8,11 +8,27 @@ Armory is built on several different technologies. Here is an overview of the di
 
 Haxe is the primary programming language used to write most Armory games with Logic Nodes being another option for gameplay logic. C, C++, and JavaScript are also involved in different components. See [Kha Targets](#kha-targets). 
 
+## Iron
+
+[Iron](https://github.com/armory3d/iron) gives you a high-level interface to useful features for building games. 
+
+Iron is a game engine built on top of Kha and implemented as a collection of Haxe libraries. 
+
+It handles both the render and content pipelines and lets you develop a custom visual engine on top of it.
+
+Iron is the core of Armory3D and, along with other libraries developed in tandem, allows you to create advanced 3D games with Haxe.
+
 ## Kha
 
-[Kha](https://github.com/Kode/Kha) is a framework for writing cross-platform games with Haxe. It is an abstraction layer that allows you to separate your game from the platform that it runs on. Kha gives you a common API to graphics, audio, input, and networking, for a large collection of [platforms](https://github.com/Kode/Kha/wiki/Features#supported-platforms) and Graphics APIs. You can publish Kha games to Web, Mobile, Desktop, and Consoles while supporting OpenGL, WebGL, DirectX, Vulcan, and Metal graphics APIs.
+[Kha](https://github.com/Kode/Kha) is a framework for writing cross-platform games with Haxe.  
+It gives you a way to interact with low-level graphics and input in a standardized way across all platforms.
 
-All Armory games *are* Kha games. Armory blends are exported to Kha games before they are run and the generated Kha game is compiled for your target platform using Kha.
+It is an abstraction layer that allows you to separate your game from the platform that it runs on. Kha gives you a common API to graphics, audio, input, and networking, for a large collection of [platforms](https://github.com/Kode/Kha/wiki/Features#supported-platforms) and Graphics APIs. 
+
+You can publish Kha games to Web, Mobile, Desktop, and Consoles while supporting OpenGL, WebGL, DirectX, Vulcan, and Metal graphics APIs.
+
+All Armory games *are* Kha games.  
+Armory blends are exported to Kha games before they are run and the generated Kha game is compiled for your target platform using Kha.
 
 Kha isn't just an API or a library; it is a toolset that includes a build system for Kha games called [khamake](https://github.com/Kode/khamake), and a shader cross-compiler, [Krafix](https://github.com/Kode/krafix), that allows its support for multiple graphics APIs.
 
@@ -45,16 +61,6 @@ In Armory, HashLink is used to generate C code for compiling native binaries for
 
 The HashLink target is very similar to the C target of Kha and uses Kinc for all of the core functionality just like the C target. 
 The difference between the C and HashLink targets is that they have a different garbage collector and method of generating the code.
-
-## Iron
-
-While Kha gives you a way to interact with low level graphics and input in a standardized way across all platforms, [Iron](https://github.com/armory3d/iron) gives you a higher level interface to useful features for building games. 
-
-Iron is a game engine built on top of Kha and implemented as a collection of Haxe libraries. From the website:
-
-> Iron handles render & content pipelines and lets you develop a custom visual engine on top of it.
-
-Iron is the core of Armory3D and, along with other libraries developed in tandem, allows you to create advanced 3D games with Haxe.
 
 ## Armory3D
 
