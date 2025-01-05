@@ -32,11 +32,11 @@ It implements the whole Kha API for native targets and can be used to publish ga
 
 Armorcore is essentially the Kinc library with complete bindings to Javascript using quickjs. 
 
-Because Haxe can compile to Javascript *very* quickly, Armorcore allows you to build and run your game in seconds as opposed to waiting for a lengthy C build. Armorcore also features a built-in debugger that can be utilized in the VSCode (Krom) extension. 
+Because Haxe can compile to Javascript *very* quickly, Armorcore allows you to build and run your game in seconds as opposed to waiting for a lengthy C build.
 
 #### Web
 
-Kha can publish games on the web in seconds. The performance in browsers is supposed to be about 20% slower than Armorcore, and there are some graphics features such as Tessellation that are not supported in Web ( WebGL ).
+Kha can publish games on the web in seconds. The performance in browsers is supposed to be about 20% slower than Armorcore, and some graphics features such as Tessellation are not supported in Web ( WebGL ).
 
 #### HashLink ( HL )
 
