@@ -43,6 +43,9 @@
       <li>
         <a href="#open-race-game">Open Race Game</a>
       </li>
+      <li>
+        <a href="#pawer-nap">Pawer Nap</a>
+      </li>
     </ul>
   </li>
   <li>
@@ -154,6 +157,12 @@
   <img src="https://img.itch.zone/aW1nLzExOTEyMTkxLmpwZw==/315x250%23c/jKOCtP.jpg" width="256" alt="Open Race Game Screenshot" />
   <p><b>Author:</b> <i>QuantumCoderQC</i></p>
   <p><b>Link:</b> <a href="https://quantumcoderqc.itch.io/armory3d-open-race-game">itch.io</a></p>
+</blockquote>
+<blockquote>
+  <h3>Pawer Nap</h3>
+  <img src="https://img.itch.zone/aW1nLzE1OTE2MDk2LnBuZw==/315x250%23c/Frbxnt.png" width="256" alt="Pawer Nap Screenshot" />
+  <p><b>Authors:</b> <i>moisesjpelaez, owlmoss, schllnbrgs</i></p>
+  <p><b>Link:</b> <a href="https://moisesjpelaez.itch.io/pawer-nap">itch.io</a></p>
 </blockquote>
 <h2 id="community-game-jam-entries">Community game jam entries</h2>
 <!-- Community game jam entries -->
