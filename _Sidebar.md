@@ -1,7 +1,7 @@
- 
+
 * Getting Started
 
-  * [Setup](setup)  it is not working
+  * [Setup](setup)
   * [Troubleshooting](troubleshooting)
   * [Playground tutorial](playground)
   * [Tanks tutorial](tanks)
