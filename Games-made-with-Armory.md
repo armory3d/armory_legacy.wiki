@@ -170,7 +170,7 @@
 <blockquote>
   <h3>Tiny Tools</h3>
   <img src="https://img.itch.zone/aW1nLzI0ODcyMzQ5LmpwZw==/315x250%23c/AStg9R.jpg" width="256" alt="Tiny Tools Screenshot" />
-  <p><b>Authors:</b> <i>moisesjpelaez, owlmoss, dastacio, amatrine, les</i></p>
+  <p><b>Authors:</b> <i>amatrine, dastacio, les, moisesjpelaez, owlmoss</i></p>
   <p><b>Link:</b> <a href="https://moisesjpelaez.itch.io/tiny-tools">itch.io</a></p>
 </blockquote>
 <h2 id="community-game-jam-entries">Community game jam entries</h2>
